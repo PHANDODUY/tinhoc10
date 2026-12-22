@@ -1,255 +1,489 @@
-# AI1|Con người giữ vai trò gì khi dùng AI?|AI|Ứng dụng gợi ý video tiếp theo cho em. Ai đang quyết định: em hay máy?
-G Nêu được ba vai trò của con người với hệ thống AI
-G Giải thích được vì sao con người cần kiểm soát AI
-G Chỉ ra được việc nào không nên giao cho AI
+# AI1|Con người giữ vai trò gì khi dùng AI?|robot|nv-cafe+robot+brain+phone+hand|Ứng dụng gợi ý video tiếp theo cho em. Ai đang quyết định: em hay máy?
+G Biết ba vai trò của con người với AI
+G Giải thích được vì sao phải kiểm soát AI
+G Biết việc nào không nên giao cho AI
+== [Khởi động] Hôm nay em dùng AI mấy lần? {phone}
+! Mở khoá bằng khuôn mặt, gợi ý video, lọc thư rác, dịch tự động. Em đã gặp mấy thứ?
+= Tất cả đều có thể dùng AI. Ta gặp AI nhiều hơn mình nghĩ.
+== AI là gì, nói cho dễ hiểu
+> AI (trí tuệ nhân tạo) là công nghệ giúp máy làm những việc vốn cần trí óc con người, như nhìn, nghe, hiểu chữ, đoán và gợi ý.
+< [calc] Phần mềm thường :: Người viết sẵn **từng quy tắc** ;; Cùng đầu vào thì cùng kết quả ;; Ví dụ: máy tính bỏ túi
+< [brain] AI học từ dữ liệu :: Máy **tự tìm quy luật** từ nhiều ví dụ ;; Kết quả là phỏng đoán, có lúc sai ;; Ví dụ: nhận ra khuôn mặt
+== AI đi từ đâu tới? {rocket}
++ [ask] 1950 :: Alan Turing hỏi: máy có biết suy nghĩ không?
++ [label] 1956 :: Hội thảo Dartmouth, cái tên “trí tuệ nhân tạo” ra mắt
++ [trophy] 1997 :: Deep Blue thắng vua cờ Kasparov
++ [game] 2016 :: AlphaGo thắng kì thủ cờ vây Lee Sedol
++ [chat] 2022 :: ChatGPT ra mắt, ai cũng trò chuyện được với AI
 == Bốn từ cần biết trước
-* Dữ liệu :: Các ví dụ dùng để dạy máy.
-* Thuật toán :: Các bước để máy học từ dữ liệu.
-* Mô hình AI :: Thứ thu được sau khi học, nhận đầu vào và tạo đầu ra.
-* Hệ thống AI :: Mô hình cùng phần mềm, thiết bị và con người vận hành.
+* [disk] Dữ liệu :: Các ví dụ dùng để dạy máy.
+* [list] Thuật toán :: Các bước giúp máy học từ ví dụ.
+* [brain] Mô hình AI :: “Bộ não” có được sau khi học.
+* [gear] Hệ thống AI :: Mô hình cộng với phần mềm, thiết bị và người vận hành.
 == Ba vai trò của con người
-> Hình dung một trợ lí AI hỗ trợ học tập trong trường.
-| Vai trò | Làm gì | Trong ví dụ
-| Người sử dụng | Đặt mục đích, nhập yêu cầu, kiểm tra kết quả | Học sinh hỏi bài
-| Người vận hành | Giữ hệ thống chạy ổn định, xử lí sự cố | Người quản trị cấp tài khoản
-| Người tuỳ chỉnh | Điều chỉnh để hợp với nhu cầu | Giáo viên nạp tài liệu môn học
-== Vì sao con người phải kiểm soát AI?
-* An toàn :: AI sai trong y tế, giao thông có thể gây hại thật.
-* Công bằng :: Dữ liệu lệch dẫn đến đối xử lệch.
-* Quyền lợi con người :: Người bị ảnh hưởng cần được giải thích và khiếu nại.
-== Giao việc nào cho AI?
-< Có thể giao, rồi kiểm tra :: Gợi ý ý tưởng, dàn bài ;; Tóm tắt văn bản dài ;; Sắp xếp ảnh theo chủ đề
-< Con người phải quyết định :: Chẩn đoán và chữa bệnh ;; Đánh giá, kỉ luật một học sinh ;; Việc ảnh hưởng tới quyền của người khác
-! AI đưa ra gợi ý. Con người đưa ra quyết định và chịu trách nhiệm.
-? Cô giáo nạp đề cương môn Tin vào trợ lí AI và dặn “chỉ gợi ý, không đưa đáp án”. Cô đang giữ vai trò nào?
+> Ví dụ: một trợ lí AI giúp học bài trong trường.
+| Vai trò | Làm gì | Trong trường
+| Người sử dụng | Đặt câu hỏi, kiểm tra kết quả | Học sinh
+| Người vận hành | Giữ cho hệ thống chạy tốt | Người quản trị cấp tài khoản
+| Người tuỳ chỉnh | Chỉnh cho hợp nhu cầu | Giáo viên nạp tài liệu môn học
+== AI giỏi gì, con người giỏi gì?
+| | AI | Con người
+| Tốc độ | Đọc hàng nghìn trang rất nhanh | Chậm hơn nhiều
+| Sức bền | Làm lặp lại không mệt | Cần nghỉ ngơi
+| Hiểu hoàn cảnh | Dễ hiểu sai ý ngầm, chuyện đùa | Hiểu cảm xúc, bối cảnh
+| Trách nhiệm | Không chịu trách nhiệm được | Chịu trách nhiệm trước người khác
+== Vì sao phải kiểm soát AI?
+* [shield] An toàn :: AI sai trong y tế, giao thông có thể gây hại thật.
+* [scale] Công bằng :: Học từ dữ liệu lệch thì đối xử cũng lệch.
+* [user] Quyền con người :: Người bị ảnh hưởng cần được giải thích.
+== Con người giữ tay lái bằng cách nào?
+* [check] Duyệt trước :: AI chỉ đề xuất, người bấm đồng ý thì mới làm.
+* [eye] Giám sát :: AI tự chạy, người theo dõi và can thiệp khi cần.
+* [stop] Dừng được :: Luôn có nút tắt, có cách làm bằng tay thay thế.
+N Việc càng ảnh hưởng lớn tới con người thì càng cần **duyệt trước**.
+== Việc nào giao cho AI?
+< [robot] Giao được, rồi kiểm tra lại :: Gợi ý dàn bài ;; Tóm tắt văn bản dài ;; Xếp ảnh theo chủ đề
+< [user] Con người phải quyết định :: Chữa bệnh ;; Kỉ luật một học sinh ;; Việc ảnh hưởng quyền lợi người khác
+! AI gợi ý. Con người quyết định và chịu trách nhiệm.
+? Cô giáo nạp đề cương môn Tin vào trợ lí AI và dặn nó “chỉ gợi ý, không đưa đáp án”. Cô đang giữ vai trò nào?
 a Người tuỳ chỉnh
 a Người sử dụng cuối
 a Người vận hành máy chủ
-a Dữ liệu huấn luyện
-E Cô điều chỉnh hệ thống để phù hợp với lớp học.
-? Trường hợp nào cần con người quyết định cuối cùng?
+a Dữ liệu để dạy máy
+E Cô chỉnh hệ thống cho hợp với lớp mình.
+? Việc nào cần con người quyết định cuối cùng?
 a Xét học bổng cho học sinh
 a Gợi ý từ đồng nghĩa
-a Tự động chỉnh sáng ảnh
+a Chỉnh sáng ảnh
 a Xếp nhạc theo thể loại
-E Quyết định này ảnh hưởng trực tiếp đến quyền lợi của một người.
-R Ba vai trò: sử dụng, vận hành, tuỳ chỉnh
-R Kiểm soát AI vì an toàn, công bằng, quyền lợi con người
-R Con người chịu trách nhiệm về quyết định
-# AI2|Đạo đức và pháp luật khi dùng AI|§|Dùng AI viết hộ bài rồi nộp tên mình. Vượt đèn vàng hay đèn đỏ?
-G Kể tên được các luật bảo vệ người dùng trên không gian số
-G Nêu được ví dụ hành vi vi phạm khi dùng AI
-G Nhận biết được ba vấn đề đạo đức của AI
-== Bốn luật cần biết tên
+E Việc này ảnh hưởng trực tiếp đến quyền lợi của một người.
+?? Các câu sau đúng hay sai?
+s AI luôn đúng vì máy không bao giờ nhầm.
+d Người dùng AI phải kiểm tra lại kết quả.
+d Học từ dữ liệu lệch thì AI có thể đối xử không công bằng.
+s Khi AI gợi ý sai, không ai phải chịu trách nhiệm.
+E AI đưa ra phỏng đoán nên có lúc sai. Người dùng kết quả đó vẫn chịu trách nhiệm.
+== [Vận dụng] Giành lại quyền chọn {hand}
+! Em xem video theo gợi ý suốt một tiếng mà không định trước. Làm sao để mình là người quyết định?
+= Ví dụ: đặt giờ trước khi xem, tắt tự động phát, tự tìm chủ đề mình cần.
+R Ba vai trò: sử dụng, vận hành, tuỳ chỉnh.
+R Kiểm soát AI để an toàn, công bằng, giữ quyền của con người.
+R Người dùng AI chịu trách nhiệm về quyết định của mình.
+# AI2|Đạo đức và pháp luật khi dùng AI|scale|nv-khoanh+light+scale+robot+law|Nhờ AI viết hộ bài rồi nộp tên mình. Đèn xanh, đèn vàng hay đèn đỏ?
+G Kể được bốn luật liên quan
+G Biết việc nào nên làm, việc nào không
+G Biết phải làm gì khi bị giả mạo hình ảnh
+== [Khởi động] Đoạn video này là thật hay giả? {film}
+! Một video người nổi tiếng khuyên em gửi tiền để “nhân đôi”. Em có tin không?
+= Đừng tin vội. AI ghép được cả khuôn mặt lẫn giọng nói. Hãy kiểm tra ở kênh chính thức.
+== Bốn dấu hiệu để nghi ngờ
+* [eye] Hình lạ :: Môi không khớp tiếng, tay hoặc tóc bị méo.
+* [stopwatch] Hối thúc :: “Chỉ hôm nay”, “chuyển ngay kẻo lỡ”.
+* [money] Hứa lời lớn :: Nhân đôi tiền, trúng thưởng, nhận quà.
+* [ask] Nguồn mơ hồ :: Không có trên kênh chính thức của người đó.
+N AI ngày càng khéo, nhìn bằng mắt chưa chắc phát hiện được. Cách chắc nhất là **kiểm tra nguồn**.
+== [Hoạt động] Đèn giao thông khi dùng AI để học
+* [check] Xanh: cứ làm :: Hỏi khái niệm khó, nhờ ra đề để luyện tập.
+* [ask] Vàng: hỏi thầy cô :: Nhờ góp ý bài viết, tạo ảnh cho bài nộp.
+* [cross] Đỏ: đừng làm :: Nộp bài AI viết như bài mình, ghép mặt bạn vào ảnh.
+N Mỗi trường, mỗi thầy cô có thể đặt quy định riêng. Hãy hỏi trước.
+== [Hoạt động] Việc này đèn gì?
+> Cả lớp giơ bìa xanh, vàng hoặc đỏ.
+* [=1] Nhờ AI giảng lại bài Toán em nghỉ học
+* [=2] Chép nguyên bài văn AI viết để nộp
+* [=3] Nhờ AI vẽ hình cho bài thuyết trình
+* [=4] Dùng AI ghép mặt bạn cho vui
+* [=5] Nhờ AI ra đề Tin để tự luyện
+* [=6] Nhờ AI sửa câu cho bài viết của mình
+= Xanh: 1 và 5. Vàng, phải hỏi hoặc ghi rõ: 3 và 6. Đỏ: 2 và 4.
+== Bốn luật nên biết tên
 | Luật | Bảo vệ em ở điểm nào
-| An ninh mạng | Cấm dùng AI giả mạo hình ảnh, giọng nói trái pháp luật
-| Dữ liệu | Quy tắc chung về thu thập, quản lí, sử dụng dữ liệu số
-| Bảo vệ dữ liệu cá nhân | Quyền được biết, đồng ý, rút lại đồng ý, yêu cầu xoá
-| Trí tuệ nhân tạo | Quyền biết mình đang tương tác với AI; nội dung mô phỏng người thật phải gắn nhãn
+| An ninh mạng | Cấm giả mạo hình ảnh, giọng nói để làm việc xấu
+| Dữ liệu | Quy định chung về thu thập và sử dụng dữ liệu số
+| Bảo vệ dữ liệu cá nhân | Em có quyền biết, đồng ý, yêu cầu xoá thông tin của mình
+| Trí tuệ nhân tạo | Em có quyền biết mình đang nói chuyện với AI
 N Luật Trí tuệ nhân tạo của Việt Nam (số 134/2025/QH15) có hiệu lực từ 01/3/2026.
-== Đèn giao thông khi dùng AI để học
-* Xanh: nên làm :: Hỏi giải thích khái niệm, nhờ ra đề luyện tập.
-* Vàng: hỏi và khai báo :: Nhờ góp ý bài viết, tạo ảnh minh hoạ cho bài nộp.
-* Đỏ: không làm :: Nộp bài AI viết như bài của mình, ghép mặt bạn vào ảnh.
-N Quy định cụ thể do trường và thầy cô của em đặt ra.
+== Quyền của em với dữ liệu cá nhân {id}
+* [info] Được biết :: Ai thu thập, để làm gì.
+* [toggle] Đồng ý hoặc từ chối :: Đồng ý rồi vẫn rút lại được.
+* [pen] Xem và chỉnh sửa :: Sai thì yêu cầu sửa.
+* [trash] Yêu cầu xoá :: Khi không còn muốn cho dùng nữa.
+N Theo Luật Bảo vệ dữ liệu cá nhân, có hiệu lực từ 01/01/2026.
 == Ba vấn đề đạo đức của AI
-* Thiên vị dữ liệu :: Dữ liệu thiếu một nhóm người, kết quả bất lợi cho nhóm đó.
-* Xâm phạm riêng tư :: Thu thập, dùng dữ liệu khi chưa được đồng ý.
-* Thiếu minh bạch :: Người dùng không biết vì sao có kết quả, hay không biết đó là AI.
-== Khai báo khi dùng AI trong bài học
-+ Công cụ nào :: Tên công cụ AI
-+ Dùng để làm gì :: Tìm ý, sửa lỗi hay tạo ảnh
-+ Em đã kiểm tra gì :: Nguồn, số liệu, lập luận
-+ Phần nào là của em :: Nêu rõ đóng góp cá nhân
-== Khi hình ảnh của em bị giả mạo
-+ Giữ bằng chứng :: Chụp màn hình, lưu đường dẫn
-+ Không tự đối đầu :: Tránh chia sẻ lại nội dung
-+ Báo nền tảng :: Yêu cầu gỡ bỏ
-+ Nói với người lớn :: Cha mẹ, thầy cô, cơ quan công an. Tổng đài trẻ em: 111
-? Việc nào vừa sai về đạo đức vừa có thể vi phạm pháp luật?
-a Dùng AI ghép giọng bạn để trêu và đăng lên mạng
+* [scale] Thiên vị :: Dữ liệu thiếu một nhóm người thì nhóm đó chịu thiệt.
+* [hide] Xâm phạm riêng tư :: Lấy dữ liệu khi chưa được đồng ý.
+* [box] Thiếu minh bạch :: Không biết vì sao máy trả lời như vậy.
+== Bản quyền khi dùng AI
+< [thumb] Nên :: Ghi rõ có dùng AI ở phần nào ;; Dùng ảnh, nhạc có giấy phép ;; Tự viết lại bằng lời của mình
+< [thumbdown] Không nên :: Bắt AI nhái đúng tranh của một hoạ sĩ rồi đăng là của mình ;; Đưa cả cuốn sách có bản quyền vào AI ;; Nhận bài AI làm là bài mình
+== Dùng AI thì nói rõ
++ [robot] Dùng công cụ nào? :: Ghi tên công cụ
++ [target] Để làm gì? :: Tìm ý, sửa lỗi hay vẽ ảnh
++ [search] Đã kiểm tra gì? :: Nguồn, số liệu
++ [user] Phần nào của em? :: Ghi rõ phần mình làm
+== Khi ai đó dùng AI ghép ảnh của em
++ [cam] Giữ bằng chứng :: Chụp màn hình, lưu đường dẫn
++ [hand] Bình tĩnh :: Không cãi nhau, không chia sẻ thêm
++ [flag] Báo cáo :: Yêu cầu nền tảng gỡ xuống
++ [users] Nói với người lớn :: Bố mẹ, thầy cô, công an, Tổng đài 111
+? Việc nào vừa sai đạo đức vừa có thể phạm luật?
+a Dùng AI giả giọng bạn để trêu rồi đăng lên mạng
 a Nhờ AI giải thích hệ nhị phân
-a Khai báo đã dùng AI tìm ý
+a Ghi rõ đã dùng AI để tìm ý
 a Nhờ AI ra 10 câu trắc nghiệm để tự luyện
-E Giả giọng người khác xâm phạm quyền của họ và có thể vi phạm quy định pháp luật.
-? AI tuyển dụng chấm điểm thấp cho một nhóm vì dữ liệu cũ thiếu họ. Đó là vấn đề gì?
-a Thiên vị dữ liệu
+E Giả giọng người khác là xâm phạm quyền của họ.
+? AI chấm hồ sơ xin việc cho điểm thấp một nhóm người vì dữ liệu cũ thiếu họ. Đó là vấn đề gì?
+a Thiên vị
 a Lỗi cú pháp
-a Mất kết nối mạng
+a Mất mạng
 a Vi phạm bản quyền phần mềm
-E Máy học lại sự mất cân bằng có sẵn trong dữ liệu.
-R Bốn luật: An ninh mạng, Dữ liệu, Bảo vệ dữ liệu cá nhân, Trí tuệ nhân tạo
-R Thiên vị, xâm phạm riêng tư, thiếu minh bạch là ba vấn đề lớn
-R Dùng AI thì khai báo và tự kiểm tra
-# AI3|AI quanh ta: phân loại, dự đoán và tạo sinh|A→B|Lọc thư rác, báo mưa, vẽ tranh. Ba việc này có dùng cùng một loại AI không?
-G Liệt kê được các nhóm ứng dụng AI
-G Phân biệt được AI tạo sinh với AI phân loại, dự đoán
-G Đề xuất được một vấn đề ở trường có thể dùng AI
-== AI đang làm gì quanh em?
-* Nhận dạng :: Mở khoá bằng khuôn mặt, đọc biển số.
-* Phân loại :: Lọc thư rác.
-* Dự đoán :: Dự báo mưa, thời gian đến nơi.
-* Gợi ý :: Video, bài hát, sản phẩm.
-* Tạo sinh :: Viết văn bản, vẽ tranh, làm nhạc.
-* Điều khiển tự động :: Robot hút bụi, xe tự hành.
-== Dạy máy phân loại
-> Bấm vào khung để đặt một điểm mới. Máy gán nhãn dựa vào ba điểm đã biết ở gần nhất.
+E Máy học theo sự chênh lệch có sẵn trong dữ liệu.
+?? Các câu sau đúng hay sai?
+d Trước khi đăng ảnh bạn lên công cụ AI, phải hỏi bạn.
+s Ghép mặt người khác vào video để đùa thì không sao.
+d Em có quyền biết mình đang nói chuyện với AI hay với người.
+s Ghi “có dùng AI” làm bài của em bị mất giá trị.
+E Đùa cũng có thể xâm phạm hình ảnh của người khác. Nói rõ cách dùng AI cho thấy em trung thực.
+== [Vận dụng] Nội quy dùng AI của lớp em {doc}
+! Mỗi nhóm viết ba điều: một điều nên làm, một điều cần hỏi trước, một điều không được làm.
+: 5
+R Xanh thì làm, vàng thì hỏi, đỏ thì dừng.
+R Ba vấn đề lớn: thiên vị, xâm phạm riêng tư, thiếu minh bạch.
+R Dùng AI thì nói rõ và tự kiểm tra.
+# AI3|AI quanh ta: phân loại, dự đoán và tạo sinh|nodes|nv-chi+robot+nodes+mail+rain|Lọc thư rác, báo mưa, vẽ tranh. Ba việc này có cùng một loại AI không?
+G Kể được các việc AI đang làm
+G Phân biệt AI tạo sinh với AI phân loại, dự đoán
+G Nghĩ ra được một việc ở trường có thể nhờ AI
+== [Khởi động] Ai làm được việc nào? {robot}
+! Lọc thư rác. Đoán ngày mai có mưa. Vẽ con mèo cưỡi xe đạp. Việc nào tạo ra thứ hoàn toàn mới?
+= Chỉ vẽ tranh. Hai việc còn lại là **phân loại** và **dự đoán**.
+== Sáu việc AI đang làm quanh em
+* [scan] Nhận dạng :: Mở khoá bằng khuôn mặt.
+* [mail] Phân loại :: Lọc thư rác.
+* [rain] Dự đoán :: Báo mưa, báo giờ đến nơi.
+* [star] Gợi ý :: Video, bài hát, món hàng.
+* [palette] Tạo sinh :: Viết chữ, vẽ tranh, làm nhạc.
+* [car] Điều khiển :: Robot hút bụi, xe tự lái.
+== Máy nhìn ra con mèo thế nào? {cat}
++ [grid] Ảnh là các con số :: Mỗi điểm ảnh là một mã màu
++ [curve] Tìm nét :: Cạnh, góc, đường cong
++ [shapes] Ghép nét :: Tai nhọn, mắt tròn, ria mép
++ [chart] Cho điểm :: Mèo 92%, chó 6%, thỏ 2%
++ [cat] Trả lời :: Chọn nhãn có điểm cao nhất
+N Các con số trên là ví dụ. Máy không “hiểu” con mèo, chỉ thấy ảnh này **giống** những ảnh mèo đã học.
+== [Hoạt động] Dạy máy phân loại
+> Bấm vào khung để đặt một điểm mới. Máy nhìn ba điểm gần nhất rồi đoán nhãn.
 @ knn
-== AI tạo sinh khác AI phân loại, dự đoán
-| Tiêu chí | Phân loại, dự đoán | Tạo sinh
-| Đầu ra | Một nhãn hoặc một con số | Nội dung mới
-| Câu hỏi | “Đây là gì?”, “Sẽ là bao nhiêu?” | “Hãy tạo cho tôi…”
-| Ví dụ | Thư này là thư rác | Viết thư mời họp lớp
-| Cách kiểm tra | So với đáp án đúng | Đọc, đối chiếu nguồn, đánh giá
-== AI tạo sinh có thể bịa thông tin
-> Mô hình ngôn ngữ tạo câu trả lời nghe hợp lí dựa trên quy luật đã học. Nó không đảm bảo câu trả lời là đúng.
-! Nghe trôi chảy không có nghĩa là đúng.
-== Tìm vấn đề ở trường có thể dùng AI
-+ Vấn đề thật :: Căng tin thừa thức ăn mỗi ngày
-+ AI giúp gì :: Dự đoán số suất ăn
-+ Dữ liệu cần :: Số suất bán, thời tiết, lịch học
-+ Lưu ý :: Không cần thu thập ai ăn gì
+== Hai kiểu AI khác nhau thế nào?
+< [sort] Phân loại, dự đoán :: Trả lời: “Đây là gì?”, “Sẽ là bao nhiêu?” ;; Cho ra một nhãn hoặc một con số ;; Ví dụ: thư này là thư rác
+< [palette] Tạo sinh :: Làm theo: “Hãy tạo cho tôi ...” ;; Cho ra nội dung mới ;; Ví dụ: viết thư mời họp lớp
+== Ba loại AI, ba kiểu câu trả lời
+| Loại | Câu trả lời | Ví dụ ở trường
+| Phân loại | Một nhãn | Ảnh rác này là giấy hay nhựa?
+| Dự đoán | Một con số | Mai căng tin cần nấu bao nhiêu suất?
+| Tạo sinh | Nội dung mới | Viết lời mời dự ngày hội đọc sách
+N Một ứng dụng có thể dùng nhiều loại cùng lúc. Trợ lí giọng nói vừa nhận ra tiếng nói, vừa tạo câu trả lời.
+== AI tạo sinh làm được những gì?
+* [text] Chữ :: Viết, tóm tắt, dịch, giải thích bài.
+* [image] Hình :: Vẽ tranh từ lời mô tả.
+* [headphones] Âm thanh :: Đọc văn bản, soạn nhạc.
+* [film] Video :: Dựng đoạn phim ngắn.
+* [code] Mã :: Viết và giải thích chương trình.
+* [chat] Trò chuyện :: Hỏi đáp nhiều lượt.
+== AI tạo sinh có thể nói sai rất tự tin {warn}
+! Nghe trôi chảy chưa chắc đã đúng.
+N AI ghép từ theo quy luật đã học, chứ không tra cứu sự thật. Luôn kiểm tra lại.
+== Vì sao AI bịa mà vẫn nghe hợp lí?
++ [books] Học từ rất nhiều văn bản :: Tìm xem từ nào hay đi với từ nào
++ [text] Đoán từ tiếp theo :: “Mặt trời mọc ở hướng ...”
++ [link] Ghép thành câu :: Câu trôi chảy, đúng ngữ pháp
++ [warn] Có thể sai sự thật :: Máy không tự biết là mình sai
+N Hiện tượng này gọi là **ảo giác** của AI. Tên sách, con số, trích dẫn là chỗ hay bị bịa nhất.
 ? Công cụ nào là AI tạo sinh?
-a Công cụ vẽ tranh từ mô tả bằng chữ
-a Bộ lọc thư rác
+a Vẽ tranh từ lời mô tả
+a Lọc thư rác
 a Dự báo nhiệt độ ngày mai
 a Camera đếm xe
-E Nó tạo ra nội dung mới, còn ba công cụ kia đưa ra nhãn hoặc con số.
-? Ứng dụng xem ảnh lá cây rồi trả lời “khoẻ” hoặc “bị bệnh” làm bài toán gì?
+E Nó tạo ra thứ mới. Ba công cụ kia cho ra nhãn hoặc con số.
+? Ứng dụng xem ảnh lá cây rồi trả lời “khoẻ” hoặc “bị bệnh”. Đó là việc gì?
 a Phân loại
 a Tạo sinh
 a Nén ảnh
 a Điều khiển tự động
-E Đầu ra là một trong các nhãn có sẵn.
-R Sáu nhóm: nhận dạng, phân loại, dự đoán, gợi ý, tạo sinh, điều khiển
-R Tạo sinh tạo nội dung mới, phân loại gán nhãn
-R Chọn vấn đề thật trước, chọn AI sau
-# AI4|Viết câu lệnh cho AI và kiểm chứng kết quả|:-)|Cùng một công cụ, vì sao bạn em nhận được câu trả lời hay hơn?
-G Viết được câu lệnh (prompt) rõ ràng
-G Cải thiện được câu lệnh qua nhiều lần thử
-G Kiểm chứng được kết quả AI đưa ra
-== Một câu lệnh tốt cần gì?
-> Bật từng thành phần để xem câu lệnh rõ dần lên.
+E Câu trả lời là một trong các nhãn có sẵn.
+?? Các câu sau đúng hay sai?
+d Dự báo số khách ngày mai là việc dự đoán.
+s Lọc thư rác là AI tạo sinh.
+d Cùng một câu hỏi, AI tạo sinh có thể trả lời khác nhau.
+s Câu trả lời càng trôi chảy thì càng chính xác.
+E Lọc thư rác là phân loại. Trôi chảy chỉ là cách viết, muốn biết đúng sai phải tra nguồn.
+== [Vận dụng] Nhờ AI giảm thức ăn thừa ở căng tin
++ [target] Vấn đề :: Mỗi ngày thừa nhiều suất ăn
++ [chart] AI làm gì? :: Dự đoán số suất cần nấu
++ [disk] Cần dữ liệu gì? :: Số suất đã bán, thời tiết, lịch học
++ [shield] Lưu ý :: Không cần ghi lại ai ăn món gì
+R Phân loại gán nhãn, dự đoán cho con số, tạo sinh làm ra cái mới.
+R AI tạo sinh có thể nói sai, phải kiểm tra.
+R Tìm vấn đề thật trước, rồi mới chọn AI.
+# AI4|Viết câu lệnh cho AI và kiểm chứng kết quả|chat|nv-doc+chat+robot+search+check|Cùng một công cụ, vì sao bạn em nhận được câu trả lời hay hơn?
+G Viết được câu lệnh rõ ràng cho AI
+G Biết sửa câu lệnh để có kết quả tốt hơn
+G Biết kiểm tra điều AI trả lời
+== [Khởi động] Nhờ bạn mua đồ {cart}
+! “Mua giùm mình cái gì đó ăn nhé!” Bạn em sẽ mua gì về?
+= Chẳng ai biết. Nhờ AI cũng vậy: nói càng rõ, kết quả càng đúng ý.
+== [Hoạt động] Một câu lệnh tốt có gì?
+> Bật từng phần và xem câu lệnh rõ dần lên.
 @ prompt
-== Mơ hồ và cụ thể
-< Câu lệnh mơ hồ :: “Viết về máy tính” ;; Không rõ cho ai ;; Không rõ dài bao nhiêu
-< Câu lệnh cụ thể :: “Giải thích hệ nhị phân cho học sinh lớp 10” ;; “Trong 150 từ, có một ví dụ đời thường” ;; “Kết thúc bằng hai câu hỏi tự kiểm tra”
-== Hỏi, xem, sửa, hỏi lại
-+ Viết lần 1 :: Nêu nhiệm vụ rõ ràng
-+ Đọc kết quả :: Thiếu gì, thừa gì?
-+ Bổ sung :: Thêm bối cảnh, ví dụ, giới hạn
-+ Lặp lại :: Đến khi đạt yêu cầu
-== Kiểm chứng trước khi dùng
-* Số liệu :: Tra lại ở nguồn chính thức.
-* Tên và trích dẫn :: Sách, bài báo đó có thật không?
-* Mã chương trình :: Chạy thử với nhiều bộ dữ liệu.
-* Thời điểm :: Thông tin có thể đã cũ.
-== Không đưa gì vào câu lệnh?
-* Thông tin định danh :: Số căn cước, địa chỉ, số điện thoại.
-* Mật khẩu, mã OTP :: Của em hoặc người khác.
-* Chuyện riêng của bạn bè :: Kèm tên, ảnh khi chưa được phép.
-! Hãy hỏi AI như hỏi một người chưa biết gì về em, nhưng đừng kể điều em không muốn lộ.
+== Năm phần của một câu lệnh tốt
+| Phần | Tự hỏi | Ví dụ
+| Vai trò | AI đóng vai ai? | Bạn là gia sư Tin học
+| Nhiệm vụ | Cần làm gì? | Giải thích vòng lặp while
+| Bối cảnh | Cho ai, đã biết gì? | Học sinh lớp 10, vừa học xong for
+| Định dạng | Trình bày thế nào? | Ba gạch đầu dòng và một đoạn mã
+| Giới hạn | Dài bao nhiêu, tránh gì? | Dưới 150 từ, không dùng từ khó
+N Không cần đủ cả năm phần mỗi lần. Quan trọng nhất là **nhiệm vụ** và **bối cảnh**.
+== Câu lệnh mơ hồ và câu lệnh rõ
+< [cloud] Mơ hồ :: “Viết về máy tính” ;; Viết cho ai? ;; Dài bao nhiêu?
+< [target] Rõ ràng :: “Giải thích hệ nhị phân cho học sinh lớp 10” ;; “Trong 150 từ, có một ví dụ đời thường” ;; “Cuối bài thêm hai câu hỏi”
+== Hỏi, đọc, sửa, hỏi lại
++ [pen] Hỏi lần 1 :: Nói rõ cần gì
++ [eye] Đọc :: Thiếu gì, thừa gì?
++ [plus] Bổ sung :: Thêm ví dụ, thêm giới hạn
++ [loop] Hỏi lại :: Đến khi vừa ý
+== Câu lệnh mẫu để học bài
+| Em muốn | Gõ thử
+| Hiểu khái niệm | Giải thích biến cục bộ bằng một ví dụ đời thường cho học sinh lớp 10
+| Tự luyện | Ra 5 câu trắc nghiệm về range(), chờ em trả lời rồi mới chữa
+| Tìm lỗi | Chỉ ra chỗ sai trong đoạn mã này, đừng viết lại hộ em
+| Ôn thi | Hỏi em từng câu về bài mạng máy tính, câu sau khó hơn câu trước
+== Để AI học cùng, đừng để AI học hộ
+< [muscle] Học cùng :: Tự làm trước, rồi nhờ góp ý ;; Hỏi “vì sao”, “còn cách nào khác” ;; Kết quả: em làm được khi không có AI
+< [sleepy] Học hộ :: Dán đề, chép đáp án ;; Không đọc lại, không kiểm tra ;; Kết quả: vào phòng thi là quên sạch
+== Kiểm tra trước khi dùng
+* [chart] Số liệu :: Tra lại ở trang chính thức.
+* [book] Tên sách, tên người :: Có thật không?
+* [code] Mã chương trình :: Chạy thử vài lần.
+* [clock] Thời điểm :: Thông tin có thể đã cũ.
+== Kiểm chứng trong ba bước
++ [scissors] Tách ra :: Gạch chân số liệu, tên người, ngày tháng
++ [search] Tra lại :: Tìm ít nhất hai nguồn đáng tin
++ [check] Quyết định :: Đúng thì dùng, không thấy nguồn thì bỏ
+N Nguồn đáng tin: sách giáo khoa, trang của cơ quan nhà nước, trường đại học, báo chính thống.
+== Đừng đưa vào câu lệnh
+* [id] Thông tin cá nhân :: Số căn cước, địa chỉ, số điện thoại.
+* [key] Mật khẩu, mã OTP :: Của em hay của ai cũng vậy.
+* [hide] Chuyện của bạn bè :: Kèm tên, kèm ảnh khi chưa hỏi.
 ? Câu lệnh nào tốt nhất để ôn bài?
 a Tạo 5 câu trắc nghiệm về vòng lặp for trong Python cho lớp 10, kèm giải thích
 a Cho câu hỏi đi
 a Python
 a Làm bài giúp em
-E Câu lệnh nêu rõ số lượng, chủ đề, đối tượng và yêu cầu đầu ra.
-? AI đưa ra tên một cuốn sách để tham khảo. Em làm gì trước khi trích dẫn?
-a Tra xem cuốn sách có tồn tại và đúng nội dung không
-a Trích ngay vì AI có tên tác giả
+E Nó nói rõ số lượng, chủ đề, cho ai và cần kèm giải thích.
+? AI giới thiệu một cuốn sách. Trước khi ghi vào bài, em làm gì?
+a Tra xem sách có thật và đúng nội dung không
+a Ghi luôn vì có tên tác giả
 a Hỏi lại AI “có chắc không” là đủ
 a Đổi tên sách cho lạ
-E AI tạo sinh có thể bịa ra tài liệu không có thật.
-R Nhiệm vụ, bối cảnh, yêu cầu, định dạng
-R Cải thiện câu lệnh qua nhiều vòng
-R Tự kiểm chứng và giữ kín dữ liệu cá nhân
-# AI5|Dữ liệu tốt làm nên AI tốt|csv|Dạy máy nhận biết mèo chỉ bằng ảnh mèo trắng. Gặp mèo đen, máy nói gì?
-G Giải thích được vai trò của dữ liệu với AI
-G Nêu được tiêu chí của dữ liệu tốt
-G Phát hiện được dữ liệu lệch
+E AI có thể bịa ra cuốn sách không tồn tại.
+?? Các câu sau đúng hay sai?
+d Nói rõ người đọc là ai giúp AI trả lời hợp hơn.
+s Câu lệnh càng ngắn thì kết quả càng tốt.
+s AI trả lời “tôi chắc chắn” thì không cần kiểm tra.
+d Có thể yêu cầu AI chỉ gợi ý, không đưa đáp án.
+E Ngắn mà mơ hồ thì AI phải đoán. AI có thể tỏ ra chắc chắn ngay cả khi sai.
+== [Vận dụng] Sửa câu lệnh này {pen}
+! “Giúp em học Tin.” Hãy viết lại cho rõ: cần gì, cho ai, dài bao nhiêu, trình bày thế nào?
+= Ví dụ: “Giải thích biến trong Python cho học sinh lớp 10, dưới 100 từ, kèm một đoạn mã ngắn.”
+R Nói rõ: cần gì, cho ai, dài bao nhiêu, trình bày thế nào.
+R Đọc, bổ sung rồi hỏi lại.
+R Tự kiểm tra và giữ kín thông tin cá nhân.
+# AI5|Dữ liệu tốt làm nên AI tốt|disk|nv-nghi+cat+image+disk+brain|Dạy máy nhận ra mèo chỉ bằng ảnh mèo trắng. Gặp mèo đen, máy nói gì?
+G Hiểu vì sao AI cần dữ liệu
+G Biết dữ liệu tốt là thế nào
+G Nhận ra dữ liệu bị lệch
+== [Khởi động] Chỉ ôn một dạng bài {book}
+! Em chỉ luyện bài cộng. Đề thi lại ra bài nhân. Kết quả sẽ thế nào?
+= Làm không được. AI cũng vậy: học cái gì thì biết cái đó.
 == Máy học từ ví dụ
-+ Thu thập :: Ảnh rác giấy, nhựa, kim loại
-+ Gán nhãn :: Con người ghi đúng loại cho từng ảnh
-+ Huấn luyện :: Máy tìm quy luật chung
-+ Thử nghiệm :: Kiểm tra trên ảnh chưa từng thấy
++ [cam] Thu thập :: Chụp ảnh giấy, nhựa, kim loại
++ [pen] Gán nhãn :: Người ghi đúng tên từng loại
++ [brain] Huấn luyện :: Máy tìm ra quy luật
++ [flask] Thử :: Đưa ảnh mới xem máy đoán đúng không
+== Dữ liệu có nhiều dạng
+* [table] Bảng số :: Điểm thi, nhiệt độ, số suất ăn.
+* [text] Chữ :: Tin nhắn, bài báo, bình luận.
+* [image] Hình ảnh :: Ảnh chụp, ảnh y tế, ảnh vệ tinh.
+* [mic] Âm thanh :: Giọng nói, tiếng máy, tiếng chim.
+N Dạng nào cuối cùng cũng được đổi thành **số** thì máy mới học được, như em đã học ở các bài 3 đến 6.
+== [Hoạt động] Thử làm người gán nhãn
+> Mỗi nhóm tự ghi nhãn cho 6 câu bình luận: khen, chê hay không rõ?
+* [=1] “Ứng dụng xịn quá!”
+* [=2] “Hay ghê, mở lên là treo máy.”
+* [=3] “Đang tải.”
+* [=4] “Tạm được.”
+* [=5] “Trả tiền lại đây!”
+* [=6] “Cười xỉu với tính năng này.”
+= Câu 2, 4 và 6 dễ gây tranh cãi. Người còn chưa thống nhất thì máy càng dễ học sai.
 == Dữ liệu tốt có bốn dấu hiệu
-* Đủ :: Nhiều ví dụ cho mỗi loại.
-* Đúng :: Nhãn chính xác, ít lỗi.
-* Đa dạng :: Nhiều góc chụp, ánh sáng, vùng miền.
-* Hợp pháp :: Được phép dùng, tôn trọng riêng tư.
-== Dữ liệu lệch, kết quả lệch
-> Mô hình nhận dạng rác (số liệu minh hoạ).
-| Loại rác | Số ảnh để học | Tỉ lệ nhận đúng
-| Chai nhựa | 1 000 | 95%
+* [layers] Đủ :: Mỗi loại có nhiều ví dụ.
+* [check] Đúng :: Nhãn ghi chính xác.
+* [globe] Đa dạng :: Nhiều góc chụp, nhiều ánh sáng, nhiều vùng miền.
+* [scale] Hợp pháp :: Được phép dùng, không lộ riêng tư.
+== Dữ liệu lệch thì kết quả lệch
+> Ví dụ minh hoạ: máy nhận dạng rác.
+| Loại rác | Số ảnh để học | Đoán đúng
+| Chai nhựa | 1000 | 95%
 | Giấy | 900 | 92%
 | Pin cũ | 20 | 40%
-N Sửa bằng cách bổ sung ảnh pin cũ, không phải chỉ đổi thuật toán.
-== Tách dữ liệu học và dữ liệu thử
-< Dữ liệu huấn luyện :: Máy được xem và học ;; Thường chiếm phần lớn ;; Giống bài tập có lời giải
-< Dữ liệu kiểm tra :: Máy chưa từng thấy ;; Dùng để đánh giá thật ;; Giống đề thi
+= Máy đoán pin cũ kém vì học quá ít ảnh. Cần chụp thêm ảnh pin.
+== Để riêng một phần để thử
+< [book] Dữ liệu để học :: Máy được xem trước ;; Giống bài tập có lời giải
+< [doc] Dữ liệu để thử :: Máy chưa thấy bao giờ ;; Giống đề thi
 ! Dữ liệu vào sai thì kết quả ra sai.
-? AI nhận dạng giọng nói kém với giọng miền Trung. Nguyên nhân dễ gặp nhất?
-a Dữ liệu huấn luyện có quá ít giọng miền Trung
-a Máy tính thiếu pin
+== Tính xem máy đoán đúng bao nhiêu
+> So nhãn thật với nhãn máy đoán của 5 ảnh thử.
+```
+that = ["nhựa", "giấy", "pin", "nhựa", "giấy"]
+may  = ["nhựa", "giấy", "nhựa", "nhựa", "giấy"]
+dung = 0
+for i in range(len(that)):
+    if that[i] == may[i]:
+        dung = dung + 1
+print("Đúng", dung, "trên", len(that))
+print("Tỉ lệ:", dung / len(that) * 100, "%")
+```
+== Học vẹt và học hiểu
+< [books] Học vẹt :: Đoán đúng hết ảnh đã học ;; Gặp ảnh mới thì sai ;; Do ví dụ ít hoặc quá giống nhau
+< [brain] Học hiểu :: Đoán khá tốt cả ảnh mới ;; Tìm được điểm chung ;; Nhờ ví dụ nhiều và đa dạng
+? AI nghe giọng miền Trung hay bị sai. Vì sao?
+a Dữ liệu để học có quá ít giọng miền Trung
+a Máy tính sắp hết pin
 a Người miền Trung nói sai
 a Mạng quá nhanh
-E Mô hình hoạt động kém với những nhóm ít xuất hiện trong dữ liệu.
-? Vì sao không dùng luôn dữ liệu huấn luyện để chấm điểm mô hình?
-a Vì mô hình có thể chỉ ghi nhớ, không chứng tỏ làm tốt với dữ liệu mới
+E Nhóm nào ít có mặt trong dữ liệu thì máy đoán kém với nhóm đó.
+? Vì sao không dùng luôn dữ liệu đã học để chấm điểm cho máy?
+a Vì máy có thể chỉ học thuộc
 a Vì dữ liệu đó đã bị xoá
 a Vì tốn điện
 a Vì luật cấm
-E Giống như thi lại đúng đề đã được chữa.
-R Dữ liệu cần đủ, đúng, đa dạng, hợp pháp
-R Dữ liệu lệch dẫn đến AI thiên vị
-R Đánh giá mô hình bằng dữ liệu chưa từng thấy
-# AI6|Cấu tạo một hệ thống AI và xử lí sự cố|sys|Cổng trường tự nhận diện học sinh. Bên trong cần những gì để nó hoạt động?
-G Mô tả được các thành phần của một hệ thống AI
-G Phân tích được một sự cố
-G Trình bày được ý tưởng hệ thống AI đơn giản
-== Các thành phần của hệ thống AI
-+ Thiết bị vào :: Camera, micro, cảm biến
-+ Dữ liệu :: Thu thập, làm sạch
-+ Mô hình :: Đưa ra kết quả
-+ Ứng dụng :: Hiện cho người dùng
-+ Con người :: Giám sát, phản hồi
-== Mổ xẻ: thùng rác phân loại thông minh
-| Thành phần | Trong thùng rác
-| Thiết bị vào | Camera chụp vật bỏ vào
-| Dữ liệu | Ảnh các loại rác đã gán nhãn
-| Mô hình | Phân loại: giấy, nhựa, kim loại
-| Hành động | Mở đúng ngăn
-| Con người | Kiểm tra ngăn sai, bổ sung ảnh mới
-== Sự cố có thể nằm ở đâu?
-* Đầu vào :: Camera bẩn, ánh sáng yếu.
-* Dữ liệu :: Thiếu loại rác mới.
-* Mô hình :: Nhầm hai loại giống nhau.
-* Người dùng :: Bỏ hai vật cùng lúc.
-== Khi hệ thống AI gặp sự cố
-+ Dừng hoặc chuyển tay :: Con người làm thay
-+ Ghi lại :: Khi nào, kết quả sai là gì
-+ Tìm nguyên nhân :: Kiểm tra từng thành phần
-+ Khắc phục, thông báo :: Sửa và báo người bị ảnh hưởng
-+ Rút kinh nghiệm :: Cập nhật quy trình
-== Dự án nhóm: ý tưởng AI cho trường em
-* Vấn đề :: Ai gặp khó khăn gì?
-* AI làm gì :: Phân loại, dự đoán hay tạo sinh?
-* Dữ liệu :: Lấy từ đâu, có xin phép không?
-* Rủi ro :: Sai thì ai bị ảnh hưởng, ai xử lí?
-N Trình bày trong 3 phút, mỗi ý một slide.
-? Cổng nhận diện khuôn mặt báo sai liên tục vào buổi tối. Nên kiểm tra gì trước?
-a Ánh sáng và chất lượng ảnh từ camera
+E Giống như cho thi lại đúng đề đã chữa, không biết được máy có hiểu bài không.
+?? Các câu sau đúng hay sai?
+d Nhãn ghi sai thì máy học sai theo.
+s Có thật nhiều ảnh giống hệt nhau là đủ tốt.
+d Dữ liệu để thử phải là thứ máy chưa từng thấy.
+s Ảnh khuôn mặt của bạn bè thì cứ lấy dùng thoải mái.
+E Dữ liệu cần đa dạng chứ không chỉ nhiều. Ảnh khuôn mặt là dữ liệu cá nhân, phải được đồng ý.
+== [Vận dụng] Dạy máy nhận ra mèo {cam}
+! Em sẽ chụp những bức ảnh nào để máy nhận ra được mọi con mèo?
+= Mèo nhiều màu, nhiều tư thế, trong nhà, ngoài trời, ban ngày, ban đêm. Thêm cả ảnh chó để so sánh.
+== [Vận dụng] Lên kế hoạch thu thập dữ liệu
+> Nhóm em muốn máy phân biệt ba loại rác ở sân trường.
++ [target] Cần nhãn gì? :: Giấy, nhựa, kim loại
++ [cam] Chụp bao nhiêu? :: Mỗi loại số ảnh gần bằng nhau
++ [sun] Chụp thế nào? :: Sáng, tối, gần, xa, bị móp
++ [shield] Lưu ý :: Không để lọt khuôn mặt vào ảnh
++ [scissors] Chia ra :: Khoảng 8 phần để học, 2 phần để thử
+: 10
+R Dữ liệu cần đủ, đúng, đa dạng, hợp pháp.
+R Dữ liệu lệch thì AI thiên vị.
+R Thử máy bằng dữ liệu nó chưa từng thấy.
+# AI6|Cấu tạo một hệ thống AI và xử lí sự cố|gear|nv-may+gear+cam+server+robot|Cổng trường tự nhận ra học sinh. Bên trong cần những gì để nó chạy được?
+G Kể được các phần của một hệ thống AI
+G Tìm được chỗ hỏng khi có sự cố
+G Trình bày được ý tưởng AI của nhóm
+== [Khởi động] Mổ xẻ chiếc cổng thông minh {school}
+! Cổng trường nhận ra học sinh rồi tự mở. Nó cần những bộ phận nào?
+= Camera để nhìn, dữ liệu khuôn mặt, mô hình để nhận ra, động cơ mở cổng và người trông coi.
+== Năm phần của một hệ thống AI
++ [cam] Thiết bị :: Camera, micro, cảm biến
++ [disk] Dữ liệu :: Ví dụ để máy học
++ [brain] Mô hình :: Đưa ra câu trả lời
++ [monitor] Ứng dụng :: Hiện kết quả hoặc hành động
++ [users] Con người :: Trông coi, sửa sai
+== Đi theo một bức ảnh qua cổng trường
++ [cam] Chụp :: Camera chụp khuôn mặt
++ [grid] Đổi thành số :: Ảnh thành dãy số
++ [brain] So khớp :: Giống bạn nào nhất?
++ [chart] Cho điểm tin cậy :: Ví dụ 97%
++ [door] Hành động :: Đủ điểm thì mở cổng
+N Tất cả diễn ra trong khoảng một giây.
+== Khi nào mở cổng, khi nào gọi bác bảo vệ?
+> AI cho điểm tin cậy, còn con người đặt ra mốc.
+```
+diem = float(input("Điểm tin cậy: "))
+if diem >= 0.95:
+    print("Mở cổng")
+elif diem >= 0.7:
+    print("Mời quét thẻ học sinh")
+else:
+    print("Gọi bác bảo vệ")
+<<0.82
+```
+N Đặt mốc thấp thì dễ nhận nhầm người lạ. Đặt mốc cao thì hay từ chối nhầm học sinh.
+== Ví dụ: thùng rác tự phân loại
+| Phần | Trong thùng rác
+| Thiết bị | Camera chụp vật vừa bỏ vào
+| Dữ liệu | Ảnh các loại rác đã ghi tên
+| Mô hình | Đoán: giấy, nhựa hay kim loại
+| Ứng dụng | Mở đúng ngăn
+| Con người | Kiểm tra ngăn bị sai, thêm ảnh mới
+== Hỏng ở đâu?
+* [cam] Thiết bị :: Camera bẩn, chỗ đặt quá tối.
+* [disk] Dữ liệu :: Thiếu loại rác mới.
+* [brain] Mô hình :: Nhầm hai thứ giống nhau.
+* [user] Người dùng :: Bỏ hai món cùng lúc.
+== [Hoạt động] Tập làm bác sĩ AI {doctor}
+> Triệu chứng này do phần nào? Thảo luận theo cặp trong 3 phút.
+| Triệu chứng | Phần nên xem trước
+| Trời mưa là cổng không nhận ra ai | Thiết bị: camera, ánh sáng
+| Học sinh mới chuyển tới không vào được | Dữ liệu: chưa có ảnh của bạn
+| Hai anh em sinh đôi bị nhầm | Mô hình: khó phân biệt
+| Nhận đúng người mà cổng không mở | Ứng dụng hoặc động cơ cổng
+== Khi AI làm sai: bốn bước
++ [hand] Dừng lại :: Để con người làm thay
++ [pen] Ghi lại :: Sai lúc nào, sai thế nào
++ [search] Tìm nguyên nhân :: Xem lại từng phần
++ [horn] Sửa và báo :: Xin lỗi, báo cho người bị ảnh hưởng
+== Ghi nhật kí sự cố
+| Mục | Ví dụ
+| Lúc nào? | Thứ Hai, 6 giờ 45
+| Chuyện gì? | Cổng từ chối 12 học sinh
+| Ảnh hưởng ai? | Các bạn vào lớp trễ
+| Nguyên nhân | Đèn cổng bị hỏng, ảnh quá tối
+| Đã làm gì? | Mở cổng bằng tay, thay đèn, báo với cả trường
+N Ghi lại để lần sau xử lí nhanh hơn, không phải để đổ lỗi cho ai.
+? Cổng nhận khuôn mặt chỉ báo sai vào buổi tối. Nên xem gì trước?
+a Ánh sáng và ảnh từ camera
 a Tên của học sinh
 a Màu sơn cổng trường
 a Số trang sách giáo khoa
-E Lỗi chỉ xảy ra khi tối cho thấy vấn đề có thể nằm ở đầu vào.
-? Việc đầu tiên khi hệ thống AI ra kết quả sai gây ảnh hưởng tới người khác?
-a Dừng hoặc chuyển cho con người xử lí
+E Chỉ sai khi trời tối, vậy khả năng cao là ảnh chụp không rõ.
+? AI vừa ra kết quả sai làm ảnh hưởng tới người khác. Việc đầu tiên là gì?
+a Dừng lại, để con người xử lí
 a Giấu lỗi đi
 a Đợi máy tự sửa
-a Xoá toàn bộ dữ liệu
-E Ưu tiên ngăn thiệt hại lan rộng, sau đó mới tìm nguyên nhân.
-R Thiết bị vào, dữ liệu, mô hình, ứng dụng, con người
-R Tìm lỗi theo từng thành phần
-R Luôn có phương án để con người tiếp quản
+a Xoá hết dữ liệu
+E Ngăn thiệt hại trước, tìm nguyên nhân sau.
+?? Các câu sau đúng hay sai?
+d Hệ thống AI gồm cả con người vận hành.
+s Mô hình tốt thì camera mờ cũng không sao.
+d Phải luôn có cách làm bằng tay khi AI hỏng.
+s Điểm tin cậy 97% nghĩa là chắc chắn đúng.
+E Ảnh đầu vào kém thì mô hình tốt cũng đoán sai. 97% vẫn còn khả năng sai.
+== [Vận dụng] Dự án nhóm: AI cho trường em
+* [target] Vấn đề :: Ai đang gặp khó khăn gì?
+* [robot] AI làm gì? :: Phân loại, dự đoán hay tạo sinh?
+* [disk] Dữ liệu :: Lấy từ đâu, đã xin phép chưa?
+* [warn] Rủi ro :: Nếu sai thì ai bị ảnh hưởng?
+N Mỗi nhóm trình bày trong 3 phút, mỗi ý một slide.
+== [Vận dụng] Chấm điểm dự án của nhóm bạn {trophy}
+| Tiêu chí | Câu hỏi khi chấm | Điểm
+| Vấn đề | Có thật, có ai cần không? | 3
+| Cách dùng AI | Chọn đúng loại AI chưa? | 3
+| Dữ liệu | Có lấy được, có hợp pháp không? | 2
+| Rủi ro | Đã nghĩ tới lúc AI sai chưa? | 2
+N Sau khi chấm, mỗi nhóm nói một lời khen và một góp ý cho nhóm bạn.
+R Năm phần: thiết bị, dữ liệu, mô hình, ứng dụng, con người.
+R Có sự cố thì kiểm tra lần lượt từng phần.
+R Luôn có người sẵn sàng làm thay AI.

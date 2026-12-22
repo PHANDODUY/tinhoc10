@@ -1,128 +1,249 @@
-# 8|Mạng máy tính trong cuộc sống hiện đại|www|Nếu Internet mất trong một ngày, việc nào của em bị dừng lại đầu tiên?
-G So sánh được mạng LAN và Internet
-G Nêu được những thay đổi mà Internet mang lại
-G Trình bày được khái niệm điện toán đám mây và IoT
-== LAN và Internet
-| Tiêu chí | LAN | Internet
-| Phạm vi | Nhà, trường, toà nhà | Toàn cầu
-| Cách kết nối | Trực tiếp qua thiết bị như switch, Wi-Fi | Qua nhà cung cấp dịch vụ (ISP)
-| Sở hữu | Cá nhân hoặc tổ chức | Không thuộc riêng ai
-== Dữ liệu đi qua mạng như thế nào?
-> Bấm gửi để xem một tin nhắn được chia thành các gói, đi qua bộ định tuyến rồi ghép lại.
+# 8|Mạng máy tính trong cuộc sống hiện đại|globe|nv-may+globe+wifi+chat+cloud|Nếu mất Internet một ngày, việc gì của em phải dừng đầu tiên?
+G Phân biệt được mạng LAN và Internet
+G Kể được Internet đã thay đổi cuộc sống ra sao
+G Hiểu “đám mây” là gì qua ví dụ
+== [Khởi động] Điện thoại của em vào Internet bằng cách nào? {phone}
+! Qua wifi, qua 4G, 5G, hay cả hai?
+= Cả hai. Ở nhà thường dùng wifi, ra đường dùng 4G hoặc 5G.
+== LAN và Internet khác nhau thế nào? {globe}
+> Nhiều mạng nhỏ nối với nhau thành mạng diện rộng (**WAN**). Internet là mạng diện rộng phủ cả thế giới.
+| So sánh | LAN (mạng cục bộ) | Internet
+| Phạm vi | Một nhà, một trường, một công ty | Toàn cầu
+| Cách kết nối | Dây mạng hoặc wifi, qua hub, switch | Qua router và nhà cung cấp dịch vụ
+| Chủ sở hữu | Có: gia đình, cơ quan | Không của riêng ai
+| Mất Internet thì sao? | Máy trong mạng vẫn thấy nhau, vẫn in được | Không vào được trang web
+== Ba thiết bị nối mạng
+* [server] Hub và switch :: Nối các máy trong cùng một LAN. Hub gửi cho tất cả, switch gửi đúng máy cần nhận.
+* [compass] Router :: Người chỉ đường. Nhận ra dữ liệu cần ra ngoài thì chuyển qua cổng Internet.
+* [wifi] Bộ phát wifi :: Cho điện thoại, laptop vào mạng không cần dây.
+N [nerd] **Em có biết?** Cục phát wifi ở nhà thường là ba trong một: vừa là router, vừa là switch, vừa phát wifi. Vì vậy nó có cả cổng LAN và cổng Internet.
+== [Hoạt động] Tin nhắn đi qua mạng ra sao?
+> Bấm gửi. Tin nhắn được chia thành nhiều gói nhỏ, đi qua các bộ định tuyến rồi ghép lại.
 @ net
 == Internet đã thay đổi điều gì?
-* Học tập :: Lớp học trực tuyến, học liệu mở, tự học mọi lúc.
-* Làm việc :: Họp từ xa, cùng sửa một tài liệu.
-* Giao tiếp :: Mạng xã hội, gọi video.
-* Mặt trái :: Tin giả, nghiện mạng, lộ thông tin cá nhân.
-== Điện toán đám mây
-> Dịch vụ đám mây cho thuê tài nguyên máy tính qua Internet, dùng bao nhiêu trả bấy nhiêu.
-* Thuê phần mềm (SaaS) :: Gmail, Google Docs, Canva
-* Thuê nền tảng (PaaS) :: Môi trường để viết và chạy ứng dụng
-* Thuê hạ tầng (IaaS) :: Máy chủ ảo, ổ đĩa lưu trữ
-== Đám mây có lợi gì?
-* Linh hoạt :: Dùng mọi nơi, trên mọi thiết bị có mạng.
-* Tiết kiệm :: Không phải mua và bảo trì máy chủ.
-* An toàn dữ liệu :: Có sao lưu, hỏng máy vẫn còn tệp.
-N Đổi lại, em phụ thuộc vào kết nối mạng và phải tin tưởng nhà cung cấp.
-? Mạng Wi-Fi trong nhà em thuộc loại nào?
+* [cap] Học tập :: Kho bài giảng khổng lồ, lớp học trực tuyến, ôn thi mọi lúc mọi nơi.
+* [laptop] Làm việc :: Họp từ xa, nhiều người cùng sửa một tệp.
+* [chat] Giao tiếp :: Gọi video, nhắn tin, kết nối bạn bè ở xa.
+* [game] Giải trí :: Nghe nhạc, xem phim, chơi game cùng nhau.
+* [health] Sức khoẻ :: Đặt lịch khám, theo dõi nhịp tim, hỏi bác sĩ từ xa.
+* [warn] Mặt trái :: Tin giả, nghiện mạng, lộ thông tin cá nhân.
+== [Hoạt động] Mua hay thuê?
+> Ổ cứng của An đã đầy ảnh. An không mua ổ mới mà thuê chỗ chứa trên mạng.
+* [disk] Mua ổ cứng :: Trả tiền một lần. Hỏng hay mất thì mất ảnh.
+* [cloud] Thuê trên mạng :: Dùng ít trả ít. Có mạng là xem được, trên máy nào cũng được.
+= An đang dùng dịch vụ đám mây.
+== Điện toán đám mây là gì?
+> Là **thuê tài nguyên máy tính qua Internet**, dùng bao nhiêu trả bấy nhiêu.
+* [doc] Thuê phần mềm (SaaS) :: Dùng ngay: Gmail, Google Docs, Canva.
+* [code] Thuê nền tảng (PaaS) :: Có sẵn chỗ để viết và chạy ứng dụng.
+* [server] Thuê hạ tầng (IaaS) :: Thuê máy chủ, thuê ổ đĩa.
+== Vì sao nhiều người chọn đám mây? {cloud}
+* [globe] Dùng ở đâu cũng được :: Chỉ cần có mạng và tài khoản. Máy hỏng, dữ liệu vẫn còn.
+* [shield] Ổn định, an toàn :: Nhà cung cấp có đội ngũ chuyên nghiệp và máy chủ dự phòng.
+* [coin] Tiết kiệm :: Không phải mua máy, chỉ trả theo mức dùng. Nhiều dịch vụ miễn phí cho cá nhân.
+N Đổi lại, em phải có Internet và phải giữ kĩ mật khẩu tài khoản.
+== [Hoạt động] Có phải dịch vụ đám mây không?
+| Dịch vụ | Đám mây? | Vì sao
+| Gmail | Có | Dùng phần mềm thư và chỗ chứa của Google
+| Google Drive | Có | Thuê chỗ lưu trữ trên mạng
+| Canva | Có | Dùng phần mềm thiết kế ngay trên trình duyệt
+| Đọc báo điện tử | Không | Chỉ xem nội dung, không thuê tài nguyên nào
+% Che cột thứ hai và thứ ba, cho học sinh giơ tay chọn trước.
+== IoT: đồ vật cũng lên mạng
+> Trước đây nhân viên phải đến từng nhà đọc công tơ điện. Nay công tơ điện tử tự gửi số về.
++ [plug] Công tơ đo :: Ghi số điện nhà em dùng
++ [wifi] Gửi đi :: Truyền số liệu về công ty điện
++ [server] Máy tính tiền :: Lập hoá đơn tự động
+N Trong IoT, thiết bị không bắt buộc phải qua Internet. Chúng có thể nối gần nhau bằng Bluetooth hoặc wifi.
+== IoT quanh ta
+* [car] Thu phí không dừng :: Thẻ dán trên kính xe báo cho trạm thu phí, xe chạy qua không cần dừng.
+* [house] Nhà thông minh :: Bật máy lạnh từ xa, đèn tự sáng khi có người.
+* [farmer] Trang trại thông minh :: Theo dõi nhiệt độ chuồng nuôi, tự tưới cây.
+* [watch] Thiết bị đeo :: Đo nhịp tim, giấc ngủ rồi gửi cảnh báo.
+N Lợi ích chung: thu thập dữ liệu trên diện rộng, chạy liên tục ngày đêm, làm được cả ở nơi nguy hiểm cho con người.
+? Mạng wifi trong nhà em là loại mạng nào?
 a LAN
 a Internet
 a Điện toán đám mây
 a Bluetooth
-E Wi-Fi gia đình là mạng cục bộ. Nó kết nối với Internet qua nhà cung cấp dịch vụ.
-? Soạn thảo trên Google Docs bằng trình duyệt là dùng dịch vụ đám mây kiểu nào?
+E Wifi gia đình là mạng cục bộ. Nó nối ra Internet nhờ nhà cung cấp dịch vụ.
+? Em soạn bài trên Google Docs bằng trình duyệt. Em đang dùng dịch vụ gì?
 a Thuê phần mềm (SaaS)
 a Thuê hạ tầng (IaaS)
 a Thuê nền tảng (PaaS)
-a Không phải đám mây
-E Người dùng dùng ngay phần mềm có sẵn, không quan tâm máy chủ phía sau.
-R LAN có phạm vi nhỏ, Internet có phạm vi toàn cầu
-R Đám mây cho thuê phần mềm, nền tảng hoặc hạ tầng
-R Internet mang lại lợi ích lớn cùng những rủi ro cần kiểm soát
-# 9|An toàn trên không gian mạng|***|“Bạn đã trúng thưởng, bấm vào đây để nhận.” Em sẽ làm gì?
-G Nhận biết được một số nguy cơ trên mạng
-G Phân biệt được các loại phần mềm độc hại
-G Thực hiện được biện pháp phòng vệ cơ bản
-== Những nguy cơ thường gặp
-* Lừa đảo :: Giả danh ngân hàng, công an, người quen.
-* Đánh cắp thông tin :: Trang đăng nhập giả lấy mật khẩu.
-* Tin giả :: Nội dung bịa đặt gây hoang mang.
-* Bắt nạt qua mạng :: Xúc phạm, đe doạ, tung ảnh riêng tư.
-* Nghiện mạng :: Mất ngủ, giảm tập trung và kết quả học.
-== Ba loại phần mềm độc hại
-| Loại | Cách hoạt động | Hình dung
-| Virus | Gắn vào tệp khác, lây khi tệp được chạy | Bám nhờ vật chủ
-| Worm (sâu máy tính) | Tự nhân bản và lan qua mạng | Tự bò đi khắp nơi
-| Trojan | Giả làm phần mềm có ích để người dùng tự cài | Ngựa gỗ thành Troy
-N Ransomware mã hoá dữ liệu của nạn nhân rồi đòi tiền chuộc.
-== Mật khẩu nào đủ mạnh?
-> Hãy gõ một mật khẩu bịa ra để kiểm tra. Không nhập mật khẩu thật của em.
+a Không phải dịch vụ đám mây
+E Em dùng ngay phần mềm có sẵn, không cần cài đặt hay lo máy chủ.
+?? Các câu sau đúng hay sai?
+d Mất Internet, các máy trong LAN vẫn có thể gửi tệp cho nhau.
+s Internet thuộc sở hữu của một công ty lớn ở Mĩ.
+d Router dùng để nối các mạng LAN với nhau.
+s Muốn có IoT thì bắt buộc phải có Internet.
+E Internet không của riêng ai. Thiết bị IoT có thể nối với nhau bằng Bluetooth hoặc wifi trong phạm vi gần.
+== [Vận dụng] Xe khách và bộ giám sát hành trình {bus}
+! Cứ 30 giây, bộ giám sát trên xe lại gửi vị trí và tốc độ về máy chủ. Từ đó biết được tài xế vi phạm gì?
+= Ví dụ: chạy quá tốc độ, đi sai tuyến, dừng đỗ sai chỗ, lái quá giờ.
+R LAN ở phạm vi nhỏ, Internet phủ toàn cầu.
+R Đám mây là thuê phần mềm, nền tảng hoặc hạ tầng qua Internet.
+R IoT nối đồ vật thông minh để chúng tự gửi dữ liệu.
+# 9|An toàn trên không gian mạng|shield|nv-so+shield+fish+lock+bug|“Bạn đã trúng thưởng, bấm vào đây để nhận.” Em sẽ làm gì?
+G Nhận ra các mối nguy trên mạng
+G Phân biệt được virus, worm và trojan
+G Biết cách bảo vệ máy và tài khoản
+== [Khởi động] Đọc tin nhắn này {mail}
+! “Tài khoản của bạn sắp bị khoá. Bấm vào đường dẫn này trong 5 phút để giữ lại.” Em thấy có gì lạ?
+= Tin tạo cảm giác gấp gáp, bắt bấm đường dẫn lạ. Đây là dấu hiệu lừa đảo.
+== Năm mối nguy hay gặp
+* [mail] Lừa đảo :: Giả làm ngân hàng, công an, người quen để xin tiền, xin mã.
+* [key] Lộ thông tin :: Trang đăng nhập giả, ứng dụng đòi quá nhiều quyền.
+* [horn] Tin giả :: Chuyện bịa lan nhanh, làm nhiều người hoang mang.
+* [sad] Bắt nạt :: Xúc phạm, đe doạ, tung ảnh riêng tư.
+* [phone] Nghiện mạng :: Mất ngủ, học sút, ngại gặp bạn bè ngoài đời.
+== Vì sao bắt nạt trên mạng gây tổn thương nặng?
+* [clock] Xảy ra bất cứ lúc nào :: Về đến nhà, nửa đêm vẫn nhận tin nhắn xấu.
+* [mask] Kẻ xấu giấu mặt :: Dùng tài khoản ảo, không biết là ai để đối phó.
+* [users] Rất đông người thấy :: Mỗi lượt chia sẻ, bình luận lại làm nạn nhân đau thêm.
+* [hide] Nạn nhân ngại nói ra :: Dễ tự cô lập, buồn bã kéo dài.
+N [heart] Im lặng không làm mọi chuyện dừng lại. **Nói với người lớn em tin tưởng** là việc nên làm đầu tiên.
+== Khi bị bắt nạt trên mạng
++ [no] Không đáp trả :: Đừng tranh cãi, đừng trả lời tin nhắn
++ [cam] Giữ bằng chứng :: Chụp màn hình, lưu đường dẫn, ngày giờ
++ [hand] Chặn và báo cáo :: Dùng nút báo cáo của ứng dụng
++ [chat] Nói ra :: Kể với bố mẹ, thầy cô. Nghiêm trọng thì báo công an
+== [Hoạt động] Mật khẩu này đã đủ mạnh chưa?
+> Gõ thử một mật khẩu **bịa ra**. Đừng gõ mật khẩu thật của em.
 @ pass
-== Gặp đường dẫn lạ, hãy đi theo bốn bước
-+ Dừng lại :: Đừng để cảm giác gấp gáp dẫn dắt
-+ Kiểm tra :: Nhìn kĩ tên miền và người gửi
-+ Xác minh :: Gọi lại qua số điện thoại chính thức
-+ Báo cáo :: Chặn, báo cho người lớn hoặc nền tảng
-== Bảo vệ máy và tài khoản
-* Phần mềm chống mã độc :: Bật Windows Defender hoặc phần mềm tương đương và cập nhật.
-* Xác thực hai bước :: Lộ mật khẩu vẫn chưa mất tài khoản.
-* Sao lưu dữ liệu :: Giữ một bản ở nơi khác.
-* Wi-Fi công cộng :: Không đăng nhập ngân hàng khi dùng mạng lạ.
-? Phần mềm độc hại nào có thể tự lan qua mạng mà không cần gắn vào tệp khác?
+== Giữ kín thông tin cá nhân
+* [id] Không đăng giấy tờ :: Ảnh thẻ căn cước, vé máy bay, thẻ học sinh đều chứa thông tin quý.
+* [wifi] Cẩn thận wifi công cộng :: Đừng đăng nhập ngân hàng, đừng nhập mật khẩu quan trọng.
+* [door] Đăng xuất :: Dùng máy ở quán net, phòng máy trường xong thì thoát tài khoản.
+* [key] Mỗi nơi một mật khẩu :: Lộ một chỗ thì những chỗ khác vẫn an toàn.
+== Ba loại phần mềm độc hại {bug}
+| Loại | Là gì | Lây bằng cách nào | Gây hại gì
+| Virus | Đoạn mã bám vào phần mềm khác | Chạy phần mềm đã nhiễm là lây | Làm hỏng phần mềm, xoá dữ liệu
+| Worm | Chương trình hoàn chỉnh | Tự lan qua lỗ hổng, qua đường dẫn lạ | Làm nghẽn mạng, tê liệt máy
+| Trojan | Chương trình giả làm thứ có ích | Lừa người dùng tự cài vào máy | Ăn trộm thông tin, chiếm quyền máy
+N Tên trojan lấy từ chuyện **con ngựa gỗ thành Troy**: quà tặng bên ngoài, quân lính bên trong.
+== Trojan có nhiều mặt nạ
+* [spy] Spyware :: Phần mềm gián điệp, lén lấy thông tin gửi ra ngoài.
+* [keys] Keylogger :: Ghi lại từng phím em gõ, kể cả mật khẩu.
+* [door] Backdoor :: Mở “cửa sau” để kẻ xấu ra vào máy.
+* [hacker] Rootkit :: Chiếm quyền cao nhất của máy và xoá dấu vết.
+N [lock] Còn có **ransomware**: khoá hết dữ liệu của em rồi đòi tiền chuộc. Có bản sao lưu thì không phải sợ.
+== Gặp đường dẫn lạ: bốn bước
++ [hand] Dừng :: Đừng vội bấm
++ [search] Xem kĩ :: Ai gửi? Địa chỉ trang có đúng không?
++ [phone] Hỏi lại :: Gọi theo số chính thức
++ [flag] Báo :: Chặn, báo cho người lớn
+== Sáu thói quen giữ an toàn
+* [shield] Diệt virus :: Bật phần mềm chống mã độc, cho máy tự cập nhật.
+* [lock] Khoá hai lớp :: Bật xác thực hai bước cho tài khoản.
+* [disk] Sao lưu :: Giữ thêm một bản ở ổ cứng rời hoặc trên đám mây.
+* [link] Không bấm bừa :: Đường dẫn lạ trong thư, tin nhắn thì bỏ qua.
+* [usb] Quét USB lạ :: Quét virus trước khi mở tệp.
+* [hourglass] Đặt giờ dùng mạng :: Giữ thời gian cho giấc ngủ, thể thao, bạn bè.
+? Loại nào tự lan qua mạng mà không cần bám vào tệp khác?
 a Worm
 a Virus
 a Trojan
-a Trình duyệt
-E Worm là chương trình độc lập, tự nhân bản qua lỗ hổng bảo mật.
-? Người tự xưng là nhân viên ngân hàng yêu cầu em đọc mã OTP. Em nên làm gì?
-a Không cung cấp, ngắt máy và gọi số chính thức của ngân hàng
-a Đọc mã nếu họ biết tên em
-a Chỉ đọc nửa mã
+a Trình duyệt web
+E Worm là chương trình riêng, tự nhân bản qua lỗ hổng của máy.
+? Người lạ xưng là nhân viên ngân hàng, bảo em đọc mã OTP. Em làm gì?
+a Không đọc, cúp máy, gọi số chính thức của ngân hàng
+a Đọc mã nếu họ biết đúng tên em
+a Chỉ đọc một nửa mã
 a Gửi mã qua tin nhắn cho an toàn
-E Ngân hàng không yêu cầu khách hàng đọc mã OTP.
-R Dừng lại, kiểm tra, xác minh trước khi bấm hoặc chuyển tiền
-R Virus cần vật chủ, worm tự lan, trojan giả dạng
-R Mật khẩu mạnh, xác thực hai bước, sao lưu là ba lớp bảo vệ
-# 10|Thực hành khai thác tài nguyên trên Internet|?|Có hàng triệu bài giảng miễn phí ngoài kia. Làm sao tìm đúng cái em cần?
-G Tìm kiếm được học liệu mở phục vụ học tập
-G Sử dụng được công cụ dịch tự động
-G Đánh giá được độ tin cậy của nguồn
-== Nhiệm vụ 1: Tìm học liệu mở
-> Học liệu mở là tài liệu được chia sẻ miễn phí, cho phép dùng lại theo giấy phép kèm theo.
-* Khan Academy :: Bài giảng video và bài tập nhiều môn.
-* PhET :: Thí nghiệm mô phỏng Vật lí, Hoá học, Toán.
-* Wikipedia :: Điểm khởi đầu tốt, cần kiểm tra nguồn dẫn.
-* igiaoduc.vn :: Kho bài giảng của ngành giáo dục.
-== Tìm kiếm chính xác hơn
-| Cú pháp | Ý nghĩa | Ví dụ
-| “ ” | Tìm đúng cụm từ | “hệ nhị phân”
+E Mã OTP giống như chìa khoá nhà. Không đưa cho bất kì ai.
+?? Các câu sau đúng hay sai?
+s Mọi phần mềm độc hại đều là virus.
+d Nên dùng mật khẩu khác nhau cho các tài khoản khác nhau.
+s Trojan tự nhân bản và lan đi như worm.
+d Sao lưu giúp lấy lại dữ liệu khi máy hỏng hoặc nhiễm mã độc.
+E Virus chỉ là một loại phần mềm độc hại. Trojan không tự lan, nó lừa người dùng tự cài.
+== [Vận dụng] Bạn em bị bắt nạt trên mạng {heart}
+! Trong nhóm chat lớp, một bạn bị chế ảnh và trêu chọc liên tục. Em sẽ làm gì?
+= Không chia sẻ thêm. Lưu lại bằng chứng, hỏi thăm bạn, báo cho thầy cô hoặc bố mẹ. Có thể gọi Tổng đài 111.
+% Tổng đài điện thoại quốc gia bảo vệ trẻ em: 111, miễn phí, hoạt động 24/7.
+R Dừng lại, xem kĩ, hỏi lại rồi mới bấm.
+R Virus bám vào tệp, worm tự lan, trojan giả dạng.
+R Mật khẩu mạnh, khoá hai lớp, sao lưu.
+R Bị bắt nạt: không đáp trả, giữ bằng chứng, nói với người lớn.
+# 10|Thực hành khai thác tài nguyên trên Internet|search|nv-hijab+search+globe+cap+books|Có hàng triệu bài giảng miễn phí ngoài kia. Làm sao tìm đúng cái em cần?
+G Tìm được tài liệu học tập miễn phí
+G Dùng được công cụ dịch tự động
+G Biết kiểm tra nguồn có đáng tin không
+== [Khởi động] Em muốn luyện nghe tiếng Anh {headphones}
+! Em sẽ gõ gì vào ô tìm kiếm? Kết quả đầu tiên có chắc là tốt nhất không?
+= Chưa chắc. Nhiều kết quả đầu là quảng cáo. Cần biết cách tìm và cách chọn.
+== Bốn kho học liệu nên thử
+> Đây là các trang **học liệu mở**: chia sẻ miễn phí để mọi người cùng học.
+* [play] Khan Academy :: Video bài giảng và bài tập nhiều môn.
+* [flask] PhET :: Thí nghiệm ảo Vật lí, Hoá học, Toán.
+* [globe] Wikipedia :: Bắt đầu tìm hiểu rất tốt, nhớ xem nguồn dẫn.
+* [book] igiaoduc.vn :: Kho bài giảng của ngành giáo dục.
+== Dạo một vòng igiaoduc.vn
+> Kho học liệu của ngành giáo dục Việt Nam, dùng miễn phí.
++ [globe] Vào trang :: Gõ igiaoduc.vn trên trình duyệt
++ [folder] Mở Học liệu số :: Danh mục ở bên trái, chia theo môn học
++ [cap] Chọn môn và lớp :: Ví dụ Toán, lớp 10
++ [play] Xem bài giảng :: Bấm vào ảnh bài học rồi chọn Học trực tuyến
+== Mẹo tìm kiếm chính xác {search}
+| Gõ thêm | Để làm gì | Ví dụ
+| “ ” | Tìm đúng nguyên cụm từ | “hệ nhị phân”
 | site: | Chỉ tìm trong một trang | thi học kì site:edu.vn
 | filetype: | Tìm theo loại tệp | tin học 10 filetype:pdf
-| − | Loại bỏ từ | python −rắn
-== Nhiệm vụ 2: Dịch tự động
-+ Mở công cụ dịch :: Ví dụ Google Dịch
-+ Chọn kiểu nhập :: Văn bản, hình ảnh, tài liệu hoặc giọng nói
-+ Dán nội dung :: Chia đoạn dài thành nhiều phần
-+ Đọc lại :: Sửa thuật ngữ và câu tối nghĩa
-== Kiểm tra độ tin cậy của nguồn
-* Ai viết? :: Có tác giả hoặc tổ chức rõ ràng.
-* Khi nào? :: Ngày đăng còn phù hợp với chủ đề.
-* Dựa vào đâu? :: Có dẫn nguồn, số liệu.
-* Nơi khác nói sao? :: So sánh với ít nhất hai nguồn độc lập.
-! Tìm được mới là một nửa. Kiểm chứng là nửa còn lại.
-? Muốn tìm các tệp PDF về Python, em nên gõ gì?
+| − | Bỏ bớt một từ | python −rắn
+== Từ khoá tốt, từ khoá chưa tốt
+< [thumbdown] Chưa tốt :: “bài tập” ;; “cho em hỏi cách học tiếng Anh sao cho giỏi ạ” ;; Quá chung hoặc quá dài, máy khó hiểu
+< [thumb] Tốt hơn :: “bài tập hệ nhị phân lớp 10 có đáp án” ;; “luyện nghe tiếng Anh A2 phụ đề” ;; Có chủ đề, có trình độ, có loại tài liệu
+== [Thực hành] Nhiệm vụ 1. Tìm học liệu
++ [=1] Chọn chủ đề :: Ví dụ: hệ nhị phân
++ [=2] Tìm :: Dùng ít nhất một mẹo ở slide trước
++ [=3] Chọn :: Lấy hai kết quả tốt nhất
++ [=4] Ghi lại :: Tên trang, tác giả, đường dẫn
+: 7
+== Ba cách đưa nội dung vào Google Dịch
+* [keys] Gõ hoặc dán chữ :: Bản dịch hiện ra ngay ở khung bên cạnh.
+* [mic] Nói vào micro :: Máy nghe, viết ra chữ rồi dịch.
+* [doc] Tải tệp lên :: Dịch cả tệp Word, Excel, PowerPoint hay PDF.
+N [headphones] Bấm biểu tượng **loa** để nghe máy đọc. Bấm lần thứ hai, máy đọc chậm hơn. Rất hợp để luyện phát âm.
+== [Thực hành] Nhiệm vụ 2. Dịch tự động
++ [lang] Mở Google Dịch :: Chọn ngôn ngữ nguồn và ngôn ngữ đích
++ [keys] Đưa nội dung vào :: Gõ, nói hoặc tải tệp
++ [eye] Đọc lại :: Tìm chỗ dịch chưa ổn
++ [pen] Sửa :: Chỉnh cho tự nhiên, đúng nghĩa
+: 7
+== Máy dịch hay sai ở đâu?
+| Kiểu câu | Ví dụ | Vì sao dễ sai
+| Từ nhiều nghĩa | “bank” là ngân hàng hay bờ sông? | Máy phải đoán theo ngữ cảnh
+| Thành ngữ | “It’s raining cats and dogs” | Dịch từng chữ thì thành vô nghĩa
+| Từ chuyên môn | “mouse” trong Tin học là chuột máy tính | Cần biết bài đang nói về môn gì
+| Tên riêng | Tên người, tên đường | Đôi khi bị dịch luôn thành nghĩa
+== Nguồn này có đáng tin không?
+* [user] Ai viết? :: Có tên tác giả hoặc cơ quan rõ ràng.
+* [clock] Viết khi nào? :: Thông tin có quá cũ không?
+* [link] Dựa vào đâu? :: Có dẫn nguồn, có số liệu.
+* [users] Nơi khác nói sao? :: So với ít nhất hai nguồn nữa.
+? Muốn tìm tệp PDF về Python, em gõ gì?
 a python filetype:pdf
 a python site:pdf
 a “python pdf” −pdf
 a pdf:python.com
-E Toán tử filetype: lọc kết quả theo loại tệp.
-? Việc nào nên làm sau khi dùng công cụ dịch tự động?
-a Đọc lại, đối chiếu thuật ngữ và sửa câu chưa đúng nghĩa
-a Nộp ngay vì máy luôn đúng
+E filetype: giúp lọc theo loại tệp.
+? Dịch bằng máy xong, em nên làm gì?
+a Đọc lại và sửa chỗ chưa đúng
+a Nộp luôn vì máy luôn đúng
 a Dịch lại mười lần
-a Xoá văn bản gốc
-E Máy dịch có thể nhầm thuật ngữ chuyên ngành và ngữ cảnh.
-R Dùng toán tử tìm kiếm để thu hẹp kết quả
-R Dịch máy hữu ích nhưng cần người đọc lại
-R Luôn kiểm tra tác giả, thời gian, dẫn chứng
+a Xoá bản gốc
+E Máy hay nhầm từ chuyên môn và câu nhiều nghĩa.
+?? Các câu sau đúng hay sai?
+s Kết quả tìm kiếm đứng đầu luôn là kết quả đúng nhất.
+d Gõ “site:edu.vn” thì chỉ tìm trong các trang có đuôi edu.vn.
+d Google Dịch nghe được giọng nói và đọc được bản dịch.
+s Bài viết trên mạng không ghi tác giả vẫn dùng làm nguồn chính được.
+E Kết quả đầu có thể là quảng cáo. Nguồn không rõ tác giả chỉ nên dùng để tham khảo, phải so với nơi khác.
+== [Vận dụng] Sổ tay học liệu của lớp {book}
+! Mỗi nhóm giới thiệu một trang học tập hay: dùng để học gì, vì sao đáng tin.
+= Gộp lại thành một bảng chung để cả lớp cùng dùng.
+R Dùng “ ”, site:, filetype: để tìm nhanh và đúng.
+R Máy dịch giúp được nhiều, nhưng phải đọc lại.
+R Luôn hỏi: ai viết, khi nào, dựa vào đâu.
