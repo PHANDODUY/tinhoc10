@@ -82,7 +82,7 @@ footer{padding:30px max(5vw,16px) 44px;max-width:1400px;margin:auto;display:grid
 /* ================= Hộp thoại, bảng nổi, thông báo ================= */
 .dlg{border:0;border-radius:18px;padding:0;background:var(--bg);color:var(--ink);width:min(94vw,620px);max-height:min(92vh,900px);overflow:auto;overscroll-behavior:contain}.dlg::backdrop{background:#0b0d1ab3}
 .dlg.small{width:min(94vw,480px)}.dlg.wide{width:min(96vw,1120px)}
-.dlg form{padding:22px 24px 24px;display:grid;gap:14px}.dlg h2{font-size:24px;line-height:1.25;font-weight:600}.dlg h3{font-size:17px;font-weight:600}
+.dlg form{padding:22px 24px 24px;display:grid;gap:14px}.dlg h2{font-size:24px;line-height:1.25;font-weight:600}.dlg h3{font-size:17px;font-weight:600}.dlg a{color:var(--deep);font-weight:600;text-underline-offset:3px}
 .dh{display:flex;align-items:center;gap:8px;position:sticky;top:0;background:var(--bg);padding:14px 0 10px;margin:-14px 0 -8px;z-index:2}.dh h2{flex:1}
 .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end;margin-top:4px}
 .o{display:grid;gap:5px;font-weight:600}.o input{font-weight:400}
