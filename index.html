@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Slide Tin học 10</title>
+<meta name="claude:search" content="Công cụ soạn slide Tin học 10 cho giáo viên, tiếng Việt. Có sẵn 34 bài sách Kết nối tri thức và 6 bài trí tuệ nhân tạo; người dùng bấm vào chữ trên slide để sửa, đổi hình, đổi bố cục, thêm slide từ 25 mẫu, dán dàn ý, chạy thử mã Python, trình chiếu có hiệu ứng và tải PowerPoint sửa được. Grade 10 informatics slide editor with PowerPoint export.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!--web-->
+<meta name="description" content="Công cụ soạn slide Tin học 10 cho giáo viên: 34 bài sách Kết nối tri thức và 6 bài trí tuệ nhân tạo. Bấm vào chữ để sửa, trình chiếu có hiệu ứng, tải PowerPoint sửa tiếp được.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#2b4bff">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Slide Tin học 10">
+<meta property="og:description" content="40 bài soạn sẵn theo sách Kết nối tri thức. Bấm vào chữ để sửa, trình chiếu có hiệu ứng, tải PowerPoint.">
+<meta property="og:url" content="https://phandoduy.github.io/tinhoc10/">
+<meta property="og:image" content="https://phandoduy.github.io/tinhoc10/anh-chia-se.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!--/web-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lexend:wght@500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="app.css">
+</head><body>
+
+<div id="nha">
+ <header class="band xanh"><canvas id="wall" aria-hidden="true"></canvas>
+  <div class="bt"><h1>Slide Tin học 10</h1>
+   <p>Chọn một bài, bấm vào chữ để sửa theo ý mình, rồi trình chiếu hoặc tải PowerPoint.</p>
+   <div class="row"><button id="hMoi" class="btn main" data-ic="plus">Tạo bài mới</button><button id="hMo" class="btn" data-ic="file">Mở tệp bài</button></div></div></header>
+ <main>
+  <section id="cuaToi" class="topic" hidden><div class="dm"><h2>Bài của tôi</h2><button id="hSao" class="tn" data-ic="down">Sao lưu tất cả</button></div><div class="grid"></div></section>
+  <div class="loc"><div class="tk"><label for="find">Tìm bài</label><input id="find" type="search" placeholder="VD: vòng lặp, bản quyền, danh sách" autocomplete="off"><span id="count" role="status"></span></div><nav id="chips" aria-label="Đi tới chủ đề"></nav></div>
+  <div id="list"></div>
+  <section class="bo xanh"><div><h2>Cần cả bộ một lần?</h2><p>Tải 40 bài thành một tệp zip, mỗi bài một tệp PowerPoint. Bài nào bạn đã sửa thì lấy bản đã sửa.</p></div><button id="hBo" class="btn main" data-ic="down"><span>Tải cả 40 bài</span></button></section>
+ </main>
+ <footer><p><b>Về nội dung.</b> Tên và thứ tự 34 bài theo sách giáo khoa Tin học 10 Kết nối tri thức với cuộc sống, bộ sách dùng thống nhất từ năm học 2026–2027. Phần trí tuệ nhân tạo bám theo bốn mạch nội dung của Quyết định 2422/QĐ-BGDĐT; tên 6 bài do trang này đặt. Đây là tài liệu tham khảo, không thay cho sách giáo khoa.</p>
+ <!--rieng--><p><b>Bài của bạn nằm ở đâu.</b> Bài bạn sửa chỉ lưu trong trình duyệt này, không gửi đi đâu. Đổi máy hoặc xoá dữ liệu trình duyệt thì mất, nên thỉnh thoảng hãy bấm Sao lưu tất cả để giữ một bản; mở lại bằng nút Mở tệp bài.</p><!--/rieng-->
+ <p><b>Phần mềm và phông chữ.</b> Mã Python chạy bằng Pyodide (giấy phép MPL 2.0). Phông Lexend, Be Vietnam Pro và JetBrains Mono (giấy phép OFL).</p></footer>
+</div>
+
+<div id="soan" hidden>
+ <header id="top">
+  <button id="sVe" class="tn" data-ic="back" title="Về danh sách bài"><span>Tất cả bài</span></button>
+  <input id="sTen" aria-label="Tên bài" placeholder="Bài chưa đặt tên" autocomplete="off" spellcheck="false">
+  <span id="sTT" role="status"></span>
+  <span class="gian"></span>
+  <button id="sLui" class="tn" data-ic="undo" title="Hoàn tác (Ctrl+Z)" aria-label="Hoàn tác"></button>
+  <button id="sToi" class="tn" data-ic="redo" title="Làm lại (Ctrl+Y)" aria-label="Làm lại"></button>
+  <button id="sMau" class="tn" data-ic="drop" title="Màu của cả bài"><span>Màu</span></button>
+  <button id="sKhac" class="tn" data-ic="more" title="Việc khác" aria-label="Việc khác" aria-haspopup="menu"></button>
+  <button id="sChieu" class="btn" data-ic="play" title="Trình chiếu từ slide này (Shift+F5)"><span>Trình chiếu</span></button>
+  <button id="sTai" class="btn main" data-ic="down"><span>Tải PowerPoint</span></button>
+ </header>
+ <aside id="phim" aria-label="Các slide trong bài"><ol id="ds" role="listbox" aria-label="Các slide, kéo để đổi thứ tự"></ol><button id="sMoi" class="btn" data-ic="plus" title="Thêm slide (Ctrl+M)"><span>Thêm slide</span></button></aside>
+ <section id="giua">
+  <div id="thanh" role="toolbar" aria-label="Chỉnh slide đang mở">
+   <button id="tBo" class="tn" data-ic="lay" title="Đổi bố cục slide"><span>Bố cục</span></button>
+   <button id="tKhoi" class="tn" data-ic="plus" title="Thêm khối vào slide"><span>Thêm khối</span></button>
+   <button id="tHinh" class="tn" data-ic="pic" title="Đổi hình lớn của slide"><span>Hình lớn</span></button>
+   <i class="vach"></i>
+   <button id="tDam" class="tn" data-ic="bold" title="In đậm chữ đang bôi (Ctrl+B)" aria-label="In đậm"></button>
+   <button id="tNho" class="tn" data-ic="small" title="Chữ nhỏ hơn" aria-label="Chữ nhỏ hơn"></button>
+   <button id="tTo" class="tn" data-ic="big" title="Chữ to hơn" aria-label="Chữ to hơn"></button>
+   <span class="gian"></span>
+   <button id="tNhan" class="tn" data-ic="dup" title="Nhân bản slide (Ctrl+D)"><span>Nhân bản</span></button>
+   <button id="tXoa" class="tn bad" data-ic="bin" title="Xoá slide này"><span>Xoá slide</span></button>
+  </div>
+  <div id="vung"><div id="giay"><div id="khung"></div><div id="phu"></div></div></div>
+  <button id="sThu" class="btn main" data-ic="full">Xem cả slide</button>
+  <p id="meo"><span>Bấm vào chữ nào thì sửa được chữ đó. Bấm vào hình để đổi hình.</span><button class="tn" data-ic="x" aria-label="Đã hiểu"></button></p>
+  <p id="chat" hidden><span></span><button class="btn" data-ic="split">Tách làm 2 slide</button></p>
+  <div id="ghi"><label for="sGhi">Ghi chú</label><textarea id="sGhi" rows="1" placeholder="Lời dặn cho giáo viên, sẽ nằm trong phần Notes của PowerPoint, không hiện khi chiếu"></textarea></div>
+ </section>
+</div>
+
+<div id="chieu" tabindex="-1" hidden>
+ <canvas id="field" aria-hidden="true"></canvas><div id="cS"></div><canvas id="cVe" aria-hidden="true"></canvas>
+ <div id="cLuoi" hidden></div>
+ <button id="cGio" hidden aria-label="Đồng hồ đang chạy"></button>
+ <nav id="cBar" aria-label="Điều khiển trình chiếu">
+  <i id="cTien"></i>
+  <button id="cThoat" class="tn" data-ic="x" title="Thoát trình chiếu (Esc)" aria-label="Thoát trình chiếu"></button>
+  <button id="cDs" class="tn" data-ic="grid" title="Mọi slide (G)"><span id="cSo"></span></button>
+  <button id="cHet" class="tn" aria-pressed="false" title="Hiện mọi ý cùng lúc (A)">Hiện hết</button>
+  <button id="cBut" class="tn" data-ic="pen" aria-pressed="false" title="Bút viết lên slide (P)" aria-label="Bút"></button>
+  <span id="cMau" hidden><button data-but="#e5261b" style="--b:#e5261b" aria-label="Bút đỏ"></button><button data-but="#2b4bff" style="--b:#2b4bff" aria-label="Bút xanh"></button><button data-but="#ffd21f" style="--b:#ffd21f" aria-label="Bút vàng"></button><button id="cTay" class="tn" hidden>Xoá nét</button></span>
+  <button id="cFull" class="tn" data-ic="full" title="Toàn màn hình (F)" aria-label="Toàn màn hình"></button>
+  <button id="cLui" class="tn" data-ic="back" title="Lùi (←)" aria-label="Lùi"></button>
+  <button id="cTiep" class="tn" data-ic="next" title="Tiếp (→)" aria-label="Tiếp"></button>
+ </nav>
+</div>
+
+<div id="lop"></div><div id="toasts" role="status"></div><div id="wipe" aria-hidden="true"></div>
+<script src="data.js"></script>
+<script src="core.js"></script>
+<script src="demos.js"></script>
+<script src="slide.js"></script>
+<script src="store.js"></script>
+<script src="python.js"></script>
+<script src="pptx.js"></script>
+<script src="present.js"></script>
+<script src="edit.js"></script>
+<script src="home.js"></script>
+</body></html>

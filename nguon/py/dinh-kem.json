@@ -1,0 +1,22 @@
+{
+ "pyodide.js": [
+  "/_blob/af62bfe9df56f4475980a5e5db9a6abd",
+  14913
+ ],
+ "pyodide.asm.js": [
+  "/_blob/61cadcd7b8257624d8707983a65e9afc",
+  1255688
+ ],
+ "pyodide.asm.wasm": [
+  "/_blob/f29409214afc102994e4ef67327d691b",
+  13474115
+ ],
+ "python_stdlib.zip": [
+  "/_blob/da00f1d34ead6151ea5e056a935b2ec8",
+  5063298
+ ],
+ "pyodide-lock.json": [
+  "/_blob/f3b13efe5c1233621829190b7f8a5ede",
+  112205
+ ]
+}

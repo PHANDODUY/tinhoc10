@@ -1,0 +1,87 @@
+# 33|Nghề thiết kế đồ hoạ máy tính|Ps|Bao bì, logo, giao diện ứng dụng em dùng hôm nay do ai làm ra?
+G Mô tả được công việc của người thiết kế đồ hoạ
+G Biết kiến thức và kĩ năng cần có
+G Tìm được ngành học và cơ hội việc làm liên quan
+== Người thiết kế đồ hoạ làm gì?
+> Họ dùng hình ảnh, màu sắc và chữ để truyền đạt thông điệp tới người xem.
+* Nhận diện thương hiệu :: Logo, bộ màu, bao bì.
+* Quảng cáo và mạng xã hội :: Poster, banner, video ngắn.
+* Giao diện (UI) :: Trang web, ứng dụng di động.
+* Xuất bản :: Bìa sách, tạp chí, infographic.
+== Một dự án thiết kế diễn ra thế nào?
++ Nhận yêu cầu :: Khách hàng cần gì, cho ai xem
++ Nghiên cứu :: Tìm hiểu người xem, đối thủ
++ Phác thảo :: Nhiều ý tưởng nhanh
++ Thiết kế :: Dựng trên phần mềm
++ Góp ý và bàn giao :: Chỉnh sửa, xuất tệp
+== Kiến thức và kĩ năng cần có
+* Mĩ thuật :: Bố cục, màu sắc, chữ.
+* Phần mềm :: Illustrator, Photoshop, Inkscape, Figma.
+* Giao tiếp :: Hiểu yêu cầu và giải thích lựa chọn.
+* Tự học :: Công cụ và xu hướng đổi liên tục, gồm cả AI tạo ảnh.
+== Học ở đâu, làm ở đâu?
+< Ngành học liên quan :: Thiết kế đồ hoạ ;; Truyền thông đa phương tiện ;; Mĩ thuật ứng dụng
+< Nơi làm việc :: Công ty quảng cáo, truyền thông ;; Bộ phận marketing của doanh nghiệp ;; Làm tự do (freelance)
+== Bắt đầu từ hôm nay
++ Quan sát :: Lưu lại thiết kế em thích và lí do
++ Làm lại :: Tập dựng lại để học kĩ thuật
++ Dự án nhỏ :: Poster cho câu lạc bộ, lớp học
++ Lập hồ sơ :: Gom 5 đến 10 sản phẩm tốt nhất
+? Tệp hồ sơ năng lực (portfolio) dùng để làm gì?
+a Trưng bày sản phẩm để chứng minh năng lực
+a Lưu mật khẩu
+a Thay cho bằng cấp trong mọi trường hợp
+a Tính tiền công
+E Nhà tuyển dụng thường xem sản phẩm thực tế của ứng viên thiết kế.
+? Bước nào nên làm trước khi mở phần mềm thiết kế?
+a Tìm hiểu yêu cầu và phác thảo ý tưởng
+a Chọn hiệu ứng
+a Xuất tệp PNG
+a In thử
+E Phần mềm chỉ là công cụ, ý tưởng và mục tiêu phải rõ trước.
+R Thiết kế đồ hoạ là truyền đạt thông điệp bằng hình ảnh
+R Cần cả thẩm mĩ, phần mềm và giao tiếp
+R Hồ sơ sản phẩm quan trọng khi xin việc
+# 34|Nghề phát triển phần mềm|</>|Một ứng dụng em dùng mỗi ngày cần bao nhiêu nghề khác nhau để làm ra?
+G Trình bày được các công việc trong phát triển phần mềm
+G Biết kiến thức và kĩ năng cần có
+G Nêu được cơ hội học tập và việc làm
+== Phần mềm được làm ra qua các giai đoạn
++ Phân tích :: Người dùng cần gì?
++ Thiết kế :: Cấu trúc và giao diện
++ Lập trình :: Viết mã nguồn
++ Kiểm thử :: Tìm và sửa lỗi
++ Triển khai, bảo trì :: Phát hành và cải tiến
+== Các vị trí trong một nhóm phần mềm
+* Phân tích nghiệp vụ (BA) :: Chuyển nhu cầu thành yêu cầu rõ ràng.
+* Lập trình viên :: Viết phần giao diện và phần máy chủ.
+* Kiểm thử viên (Tester) :: Thử mọi tình huống để tìm lỗi.
+* Quản lí dự án (PM) :: Điều phối người và tiến độ.
+* Thiết kế UI/UX :: Làm ứng dụng dễ dùng.
+== Kiến thức và kĩ năng cần có
+| Nhóm | Ví dụ
+| Kiến thức nền | Thuật toán, cơ sở dữ liệu, mạng
+| Ngôn ngữ lập trình | Python, Java, JavaScript, C++
+| Công cụ | Git, trình soạn thảo mã, trợ lí AI lập trình
+| Kĩ năng mềm | Làm việc nhóm, tiếng Anh, tự học
+== Học ở đâu, làm ở đâu?
+< Ngành học liên quan :: Khoa học máy tính ;; Kĩ thuật phần mềm ;; Công nghệ thông tin, Hệ thống thông tin
+< Nơi làm việc :: Công ty phần mềm ;; Ngân hàng, bệnh viện, cơ quan nhà nước ;; Khởi nghiệp hoặc làm từ xa
+== AI có thay thế lập trình viên không?
+> AI viết được nhiều đoạn mã, nhưng con người vẫn phải hiểu bài toán, kiểm tra kết quả và chịu trách nhiệm.
+! Biết đặt đúng vấn đề và kiểm chứng lời giải ngày càng quan trọng.
+? Ai chịu trách nhiệm chính trong việc tìm lỗi trước khi phát hành?
+a Kiểm thử viên
+a Người dùng cuối
+a Nhân viên bán hàng
+a Kế toán
+E Lập trình viên cũng tự kiểm tra, nhưng kiểm thử viên làm việc này một cách hệ thống.
+? Giai đoạn nào diễn ra trước khi viết mã?
+a Phân tích và thiết kế
+a Kiểm thử
+a Bảo trì
+a Phát hành
+E Hiểu yêu cầu và có thiết kế rõ giúp tránh phải làm lại.
+R Phát triển phần mềm là công việc của cả nhóm
+R Nền tảng thuật toán bền hơn một ngôn ngữ cụ thể
+R Tiếng Anh và tự học là kĩ năng đi suốt nghề

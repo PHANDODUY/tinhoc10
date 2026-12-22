@@ -1,0 +1,41 @@
+# bài | hình của bài | hình cho từng ý theo thứ tự xuất hiện. "=x" là chữ, "+" ghép nhiều hình.
+1 | info | bulb doc / branch layers hide / in gear out / disk bolt mail
+2 | watch | wifi robot user / leaf wifi chip drop / factory bolt monitor robot / gov cart flask house
+3 | =Aa | =A =65 =01 / keys globe / =b =đ =ệ
+4 | =01 | =10 =2 / =+ =± loop
+5 | toggle | check cross chat / =& =| =^ =! / search snake chip
+6 | note+image | chart align =01 / chart =16 =2 / grid monitor palette
+7 | phone | phone tablet watch / robot phone / key hand arrow search / usb check folder disk / lock key loop battery
+8 | globe | book bag chat warn / monitor code server / phone coin shield
+9 | shield | mail key horn sad phone / hand search phone flag / shield lock disk wifi
+10 | search | play flask globe book / monitor keys doc eye / user clock chart chat
+11 | copyright | horn sad hide copyright / search key heart clock / user coin / doc pen chat code
+12 | palette | pen doc palette gear / doc shapes drop disk
+13 | shapes | rect oval star / drop pen / oval layers hand moon
+14 | curve | rect hand curve / curve bolt / hand curve loop check / =T curve hand =Aa
+15 | star | align grid layers box / toggle loop align users / image oval hand scissors / pen layers star =Aa check / eye palette align copyright
+16 | snake | =01 chip code / book smile chart / keys doc
+17 | =x=5 |
+18 | keys | =12 =1.5 =Aa
+19 | =if | =: align arrow
+20 | =for |
+21 | loop | search gear =+1 loop / list glass / arrow branch loop
+22 | =[] |
+23 | list | target search
+24 | =abc |
+25 | scissors |
+26 | =def | in gear out / keys loop chart list
+27 | =f(x) | box =5
+28 | house |
+29 | bug | cross warn search
+30 | search+bug | monitor hand play chat / loop target pen check
+31 | code | in list code check / star star+star star+star+star
+32 | trophy | =for glass =def =[] / === keys =-1 =0
+33 | pen | star horn phone book / chat search pen monitor check / palette monitor chat bulb / book bag / eye loop image folder
+34 | monitor | search shapes code bug cloud / chat code bug clock phone / book bag
+AI1 | robot | disk list nodes gear / shield scale user / robot user
+AI2 | scale | check chat cross / scale hide box / robot target search user / cam hand flag users
+AI3 | nodes | smile mail rain star palette car / target robot chart shield
+AI4 | chat | cloud target / pen eye =+ loop / chart book code clock / id key hide
+AI5 | chart | cam pen gear flask / layers check globe scale / book doc
+AI6 | gear | cam disk nodes monitor users / cam disk nodes user / hand pen search horn bulb / target robot disk warn

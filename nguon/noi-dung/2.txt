@@ -1,0 +1,128 @@
+# 8|Mạng máy tính trong cuộc sống hiện đại|www|Nếu Internet mất trong một ngày, việc nào của em bị dừng lại đầu tiên?
+G So sánh được mạng LAN và Internet
+G Nêu được những thay đổi mà Internet mang lại
+G Trình bày được khái niệm điện toán đám mây và IoT
+== LAN và Internet
+| Tiêu chí | LAN | Internet
+| Phạm vi | Nhà, trường, toà nhà | Toàn cầu
+| Cách kết nối | Trực tiếp qua thiết bị như switch, Wi-Fi | Qua nhà cung cấp dịch vụ (ISP)
+| Sở hữu | Cá nhân hoặc tổ chức | Không thuộc riêng ai
+== Dữ liệu đi qua mạng như thế nào?
+> Bấm gửi để xem một tin nhắn được chia thành các gói, đi qua bộ định tuyến rồi ghép lại.
+@ net
+== Internet đã thay đổi điều gì?
+* Học tập :: Lớp học trực tuyến, học liệu mở, tự học mọi lúc.
+* Làm việc :: Họp từ xa, cùng sửa một tài liệu.
+* Giao tiếp :: Mạng xã hội, gọi video.
+* Mặt trái :: Tin giả, nghiện mạng, lộ thông tin cá nhân.
+== Điện toán đám mây
+> Dịch vụ đám mây cho thuê tài nguyên máy tính qua Internet, dùng bao nhiêu trả bấy nhiêu.
+* Thuê phần mềm (SaaS) :: Gmail, Google Docs, Canva
+* Thuê nền tảng (PaaS) :: Môi trường để viết và chạy ứng dụng
+* Thuê hạ tầng (IaaS) :: Máy chủ ảo, ổ đĩa lưu trữ
+== Đám mây có lợi gì?
+* Linh hoạt :: Dùng mọi nơi, trên mọi thiết bị có mạng.
+* Tiết kiệm :: Không phải mua và bảo trì máy chủ.
+* An toàn dữ liệu :: Có sao lưu, hỏng máy vẫn còn tệp.
+N Đổi lại, em phụ thuộc vào kết nối mạng và phải tin tưởng nhà cung cấp.
+? Mạng Wi-Fi trong nhà em thuộc loại nào?
+a LAN
+a Internet
+a Điện toán đám mây
+a Bluetooth
+E Wi-Fi gia đình là mạng cục bộ. Nó kết nối với Internet qua nhà cung cấp dịch vụ.
+? Soạn thảo trên Google Docs bằng trình duyệt là dùng dịch vụ đám mây kiểu nào?
+a Thuê phần mềm (SaaS)
+a Thuê hạ tầng (IaaS)
+a Thuê nền tảng (PaaS)
+a Không phải đám mây
+E Người dùng dùng ngay phần mềm có sẵn, không quan tâm máy chủ phía sau.
+R LAN có phạm vi nhỏ, Internet có phạm vi toàn cầu
+R Đám mây cho thuê phần mềm, nền tảng hoặc hạ tầng
+R Internet mang lại lợi ích lớn cùng những rủi ro cần kiểm soát
+# 9|An toàn trên không gian mạng|***|“Bạn đã trúng thưởng, bấm vào đây để nhận.” Em sẽ làm gì?
+G Nhận biết được một số nguy cơ trên mạng
+G Phân biệt được các loại phần mềm độc hại
+G Thực hiện được biện pháp phòng vệ cơ bản
+== Những nguy cơ thường gặp
+* Lừa đảo :: Giả danh ngân hàng, công an, người quen.
+* Đánh cắp thông tin :: Trang đăng nhập giả lấy mật khẩu.
+* Tin giả :: Nội dung bịa đặt gây hoang mang.
+* Bắt nạt qua mạng :: Xúc phạm, đe doạ, tung ảnh riêng tư.
+* Nghiện mạng :: Mất ngủ, giảm tập trung và kết quả học.
+== Ba loại phần mềm độc hại
+| Loại | Cách hoạt động | Hình dung
+| Virus | Gắn vào tệp khác, lây khi tệp được chạy | Bám nhờ vật chủ
+| Worm (sâu máy tính) | Tự nhân bản và lan qua mạng | Tự bò đi khắp nơi
+| Trojan | Giả làm phần mềm có ích để người dùng tự cài | Ngựa gỗ thành Troy
+N Ransomware mã hoá dữ liệu của nạn nhân rồi đòi tiền chuộc.
+== Mật khẩu nào đủ mạnh?
+> Hãy gõ một mật khẩu bịa ra để kiểm tra. Không nhập mật khẩu thật của em.
+@ pass
+== Gặp đường dẫn lạ, hãy đi theo bốn bước
++ Dừng lại :: Đừng để cảm giác gấp gáp dẫn dắt
++ Kiểm tra :: Nhìn kĩ tên miền và người gửi
++ Xác minh :: Gọi lại qua số điện thoại chính thức
++ Báo cáo :: Chặn, báo cho người lớn hoặc nền tảng
+== Bảo vệ máy và tài khoản
+* Phần mềm chống mã độc :: Bật Windows Defender hoặc phần mềm tương đương và cập nhật.
+* Xác thực hai bước :: Lộ mật khẩu vẫn chưa mất tài khoản.
+* Sao lưu dữ liệu :: Giữ một bản ở nơi khác.
+* Wi-Fi công cộng :: Không đăng nhập ngân hàng khi dùng mạng lạ.
+? Phần mềm độc hại nào có thể tự lan qua mạng mà không cần gắn vào tệp khác?
+a Worm
+a Virus
+a Trojan
+a Trình duyệt
+E Worm là chương trình độc lập, tự nhân bản qua lỗ hổng bảo mật.
+? Người tự xưng là nhân viên ngân hàng yêu cầu em đọc mã OTP. Em nên làm gì?
+a Không cung cấp, ngắt máy và gọi số chính thức của ngân hàng
+a Đọc mã nếu họ biết tên em
+a Chỉ đọc nửa mã
+a Gửi mã qua tin nhắn cho an toàn
+E Ngân hàng không yêu cầu khách hàng đọc mã OTP.
+R Dừng lại, kiểm tra, xác minh trước khi bấm hoặc chuyển tiền
+R Virus cần vật chủ, worm tự lan, trojan giả dạng
+R Mật khẩu mạnh, xác thực hai bước, sao lưu là ba lớp bảo vệ
+# 10|Thực hành khai thác tài nguyên trên Internet|?|Có hàng triệu bài giảng miễn phí ngoài kia. Làm sao tìm đúng cái em cần?
+G Tìm kiếm được học liệu mở phục vụ học tập
+G Sử dụng được công cụ dịch tự động
+G Đánh giá được độ tin cậy của nguồn
+== Nhiệm vụ 1: Tìm học liệu mở
+> Học liệu mở là tài liệu được chia sẻ miễn phí, cho phép dùng lại theo giấy phép kèm theo.
+* Khan Academy :: Bài giảng video và bài tập nhiều môn.
+* PhET :: Thí nghiệm mô phỏng Vật lí, Hoá học, Toán.
+* Wikipedia :: Điểm khởi đầu tốt, cần kiểm tra nguồn dẫn.
+* igiaoduc.vn :: Kho bài giảng của ngành giáo dục.
+== Tìm kiếm chính xác hơn
+| Cú pháp | Ý nghĩa | Ví dụ
+| “ ” | Tìm đúng cụm từ | “hệ nhị phân”
+| site: | Chỉ tìm trong một trang | thi học kì site:edu.vn
+| filetype: | Tìm theo loại tệp | tin học 10 filetype:pdf
+| − | Loại bỏ từ | python −rắn
+== Nhiệm vụ 2: Dịch tự động
++ Mở công cụ dịch :: Ví dụ Google Dịch
++ Chọn kiểu nhập :: Văn bản, hình ảnh, tài liệu hoặc giọng nói
++ Dán nội dung :: Chia đoạn dài thành nhiều phần
++ Đọc lại :: Sửa thuật ngữ và câu tối nghĩa
+== Kiểm tra độ tin cậy của nguồn
+* Ai viết? :: Có tác giả hoặc tổ chức rõ ràng.
+* Khi nào? :: Ngày đăng còn phù hợp với chủ đề.
+* Dựa vào đâu? :: Có dẫn nguồn, số liệu.
+* Nơi khác nói sao? :: So sánh với ít nhất hai nguồn độc lập.
+! Tìm được mới là một nửa. Kiểm chứng là nửa còn lại.
+? Muốn tìm các tệp PDF về Python, em nên gõ gì?
+a python filetype:pdf
+a python site:pdf
+a “python pdf” −pdf
+a pdf:python.com
+E Toán tử filetype: lọc kết quả theo loại tệp.
+? Việc nào nên làm sau khi dùng công cụ dịch tự động?
+a Đọc lại, đối chiếu thuật ngữ và sửa câu chưa đúng nghĩa
+a Nộp ngay vì máy luôn đúng
+a Dịch lại mười lần
+a Xoá văn bản gốc
+E Máy dịch có thể nhầm thuật ngữ chuyên ngành và ngữ cảnh.
+R Dùng toán tử tìm kiếm để thu hẹp kết quả
+R Dịch máy hữu ích nhưng cần người đọc lại
+R Luôn kiểm tra tác giả, thời gian, dẫn chứng

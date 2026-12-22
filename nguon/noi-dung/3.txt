@@ -1,0 +1,48 @@
+# 11|Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền|©|Em tải một bài hát về máy. Khi nào việc đó là vi phạm?
+G Nêu được một số vấn đề nảy sinh khi giao tiếp trên mạng
+G Biết các quy định pháp luật liên quan
+G Hiểu quyền tác giả và cách tôn trọng bản quyền
+== Những vấn đề hay gặp khi giao tiếp trên mạng
+* Đăng tin sai :: Chia sẻ khi chưa kiểm chứng.
+* Công kích cá nhân :: Bình luận xúc phạm, bêu riếu.
+* Lộ đời tư :: Đăng ảnh, tin nhắn của người khác khi chưa được phép.
+* Vi phạm bản quyền :: Dùng lại tác phẩm không xin phép.
+== Trước khi đăng, tự hỏi bốn câu
++ Có đúng không? :: Nguồn ở đâu?
++ Có được phép không? :: Ảnh, tin này của ai?
++ Có làm ai tổn thương không? :: Đặt mình vào vị trí họ
++ Có ổn sau 5 năm không? :: Nội dung trên mạng khó xoá hẳn
+== Pháp luật bảo vệ môi trường số
+| Luật | Nội dung chính với học sinh
+| Luật An ninh mạng 2025 | Có hiệu lực từ 01/7/2026, nghiêm cấm lừa đảo, giả mạo, xúc phạm trên mạng
+| Luật Bảo vệ dữ liệu cá nhân 2025 | Có hiệu lực từ 01/01/2026, em có quyền với thông tin của mình
+| Luật Sở hữu trí tuệ | Bảo hộ quyền tác giả, bao gồm chương trình máy tính
+== Quyền tác giả gồm hai nhóm
+< Quyền nhân thân :: Đặt tên cho tác phẩm ;; Đứng tên thật hoặc bút danh ;; Công bố và bảo vệ sự toàn vẹn của tác phẩm
+< Quyền tài sản :: Sao chép, phân phối ;; Làm tác phẩm phái sinh ;; Biểu diễn, cho thuê bản gốc
+== Việc nào là vi phạm bản quyền phần mềm?
+| Tình huống | Đánh giá
+| Dùng bản bẻ khoá của phần mềm trả phí | Vi phạm
+| Cài phần mềm nguồn mở như Inkscape | Hợp lệ theo giấy phép
+| Chép mã nguồn của bạn rồi đứng tên mình | Vi phạm
+| Mua một giấy phép và dùng đúng số máy cho phép | Hợp lệ
+== Dùng lại tác phẩm đúng cách
+* Xem giấy phép :: Creative Commons cho biết em được làm gì.
+* Ghi nguồn :: Tên tác giả, tên tác phẩm, đường dẫn.
+* Xin phép :: Khi giấy phép không nói rõ.
+* Chọn nguồn mở :: Nhiều kho ảnh, nhạc cho dùng miễn phí.
+? Lan chụp ảnh bạn đang ngủ gật rồi đăng lên nhóm lớp. Vấn đề chính là gì?
+a Đăng hình ảnh của người khác khi chưa được đồng ý
+a Ảnh có độ phân giải thấp
+a Vi phạm bản quyền phần mềm
+a Không có vấn đề gì
+E Mỗi người có quyền đối với hình ảnh của mình. Phải xin phép trước khi đăng.
+? Em viết một chương trình nhỏ. Quyền tác giả của em phát sinh khi nào?
+a Ngay khi chương trình được tạo ra và thể hiện dưới hình thức vật chất nhất định
+a Chỉ sau khi đăng kí
+a Khi có 100 người dùng
+a Khi bán được chương trình
+E Theo Luật Sở hữu trí tuệ, quyền tác giả không phụ thuộc việc đã đăng kí hay chưa.
+R Kiểm chứng và xin phép trước khi đăng
+R Chương trình máy tính cũng được bảo hộ quyền tác giả
+R Ghi nguồn, đúng giấy phép là cách tôn trọng người sáng tạo
