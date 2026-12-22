@@ -1,4 +1,4 @@
-# 33|Nghề thiết kế đồ hoạ máy tính|palette|JOB|Vỏ hộp sữa, logo, ứng dụng em dùng hôm nay do ai vẽ ra?
+# 33|Nghề thiết kế đồ hoạ máy tính|palette|nv-vay+artist+palette+laptop+tshirt|Vỏ hộp sữa, logo, ứng dụng em dùng hôm nay do ai vẽ ra?
 G Biết người thiết kế đồ hoạ làm gì
 G Biết nghề này cần kiến thức, kĩ năng nào
 G Biết học ở đâu, làm ở đâu
@@ -12,6 +12,25 @@ G Biết học ở đâu, làm ở đâu
 * [horn] Quảng cáo :: Áp phích, ảnh bìa, video ngắn.
 * [phone] Giao diện :: Trang web, ứng dụng điện thoại.
 * [book] Xuất bản :: Bìa sách, tạp chí, tranh thông tin.
+== Thiết kế đẹp mang lại điều gì?
+* [medal] Hình ảnh chuyên nghiệp :: Logo, danh thiếp, trang mạng xã hội cùng một phong cách.
+* [starface] Người xem thích thú :: Nhìn là muốn dừng lại đọc tiếp.
+* [chart] Bán được hàng :: Bao bì, quảng cáo bắt mắt giúp khách nhớ lâu.
+* [flag] Truyền được thông điệp :: Áp phích phòng dịch, an toàn giao thông ai xem cũng hiểu.
+== Bốn mẹo để thiết kế nào cũng dễ nhìn
+* [contrast] Tương phản :: Chữ đậm trên nền nhạt. Tiêu đề to hơn hẳn phần còn lại.
+* [align] Thẳng hàng :: Các phần bám vào cùng một mép, không đặt bừa.
+* [layers] Lặp lại :: Dùng đi dùng lại vài màu, một hoặc hai kiểu chữ.
+* [magnet] Gần nhau :: Thứ liên quan thì đặt cạnh nhau, chừa khoảng trống giữa các nhóm.
+N Áp dụng thử với chính bài thuyết trình của em: sửa một slide theo bốn mẹo này.
+== Một ngày của người thiết kế {clock}
+| Lúc | Việc làm
+| 8 giờ 30 | Họp nhanh, nhận góp ý của khách về áp phích
+| 9 giờ | Phác thảo ba phương án ra giấy
+| 10 giờ 30 | Dựng phương án tốt nhất trên máy
+| 14 giờ | Chọn màu, chọn chữ, tìm ảnh có bản quyền
+| 16 giờ | Xuất tệp in và tệp đăng mạng, gửi khách duyệt
+N Lịch trên là ví dụ. Mỗi công ty, mỗi người làm tự do lại có nhịp riêng.
 == Một sản phẩm ra đời thế nào?
 + [chat] Nghe yêu cầu :: Khách cần gì, cho ai xem?
 + [pen] Phác thảo :: Vẽ nhanh nhiều ý tưởng
@@ -22,9 +41,30 @@ G Biết học ở đâu, làm ở đâu
 * [monitor] Phần mềm :: Inkscape, Illustrator, Photoshop, Figma.
 * [chat] Giao tiếp :: Hiểu ý khách, giải thích được ý mình.
 * [bulb] Tự học :: Công cụ đổi liên tục, có cả AI vẽ tranh.
+== Phần mềm nào dùng để làm gì?
+| Việc | Phần mềm | Miễn phí?
+| Vẽ logo, biểu tượng | Inkscape | Có
+| Vẽ logo, biểu tượng | Illustrator, CorelDRAW | Không
+| Chỉnh sửa ảnh | GIMP | Có
+| Chỉnh sửa ảnh | Photoshop | Không
+| Dàn trang sách, tạp chí | Scribus | Có
+| Dàn trang sách, tạp chí | InDesign | Không
+== [Hoạt động] Em có hợp với nghề này không?
+> Đếm xem em có mấy điều dưới đây.
+- [eye] Em hay để ý màu sắc, kiểu chữ của đồ vật xung quanh
+- [pencil] Em thích vẽ, cắt ghép, trang trí vở hoặc trang cá nhân
+- [chat] Em nghe góp ý rồi sửa lại mà không nản
+- [bulb] Em thích tự mày mò phần mềm mới
+= Từ hai điều trở lên thì rất đáng thử. Còn thiếu thì học dần được, không ai giỏi ngay từ đầu.
 == Học ở đâu, làm ở đâu?
 < [cap] Ngành học :: Thiết kế đồ hoạ ;; Truyền thông đa phương tiện ;; Mĩ thuật ứng dụng
 < [bag] Nơi làm việc :: Công ty quảng cáo, truyền thông ;; Nhà xuất bản, toà soạn ;; Làm tự do tại nhà
+== Chuẩn bị từ lớp 10
+* [palette] Mĩ thuật :: Bố cục, phối màu, vẽ cơ bản.
+* [laptop] Tin học :: Bài 12 đến 15: vẽ hình và chữ bằng Inkscape.
+* [book] Ngữ văn :: Hiểu yêu cầu, viết câu quảng cáo ngắn gọn.
+* [lang] Tiếng Anh :: Xem hướng dẫn, đọc tên lệnh trong phần mềm.
+N Tìm việc và thông tin nghề: gõ từ khoá “thiết kế đồ hoạ”, “nhận diện thương hiệu”, “thiết kế giao diện” trên LinkedIn, VietnamWorks.
 ? Hồ sơ sản phẩm (portfolio) dùng để làm gì?
 a Cho người khác xem mình làm được gì
 a Lưu mật khẩu
@@ -37,6 +77,12 @@ a Chọn hiệu ứng đẹp
 a Xuất tệp PNG
 a In thử
 E Phần mềm chỉ là công cụ. Phải biết mình muốn nói gì đã.
+?? Các câu sau đúng hay sai?
+s Chỉ cần vẽ đẹp là đủ để làm nghề thiết kế.
+d Bìa sách, tờ rơi, trang web đều là sản phẩm thiết kế đồ hoạ.
+s Phải học đại học mới được làm nghề này.
+d Lấy ảnh trên mạng vào sản phẩm phải xem giấy phép sử dụng.
+E Còn cần giao tiếp, phần mềm và sáng tạo. Có thể học ở trường nghề, trung tâm rồi tích luỹ sản phẩm.
 == [Vận dụng] Bắt đầu ngay từ hôm nay
 + [eye] Ngắm :: Lưu lại thiết kế em thích
 + [loop] Làm lại :: Tập vẽ lại để học cách làm
@@ -45,19 +91,32 @@ E Phần mềm chỉ là công cụ. Phải biết mình muốn nói gì đã.
 R Thiết kế đồ hoạ là nói bằng hình, màu và chữ.
 R Cần thẩm mĩ, phần mềm và giao tiếp.
 R Hồ sơ sản phẩm rất quan trọng khi xin việc.
-# 34|Nghề phát triển phần mềm|laptop|DEV|Một ứng dụng em dùng mỗi ngày cần bao nhiêu nghề khác nhau để làm ra?
+# 34|Nghề phát triển phần mềm|laptop|nv-hoodie+coder+rocket+phone+gear|Một ứng dụng em dùng mỗi ngày cần bao nhiêu nghề khác nhau để làm ra?
 G Biết phần mềm được làm ra qua những bước nào
 G Kể được các vị trí trong nhóm làm phần mềm
 G Biết học ở đâu, làm ở đâu
 == [Khởi động] Ai làm ra trò chơi em thích? {game}
 ! Một người làm hết, hay cần nhiều người? Kể những việc phải làm.
 = Cần cả nhóm: người nghĩ ý tưởng, người vẽ, người viết mã, người chơi thử tìm lỗi.
+== Phát triển phần mềm không chỉ là viết mã
+> Giống như xây nhà: có người khảo sát, người vẽ, người xây, người kiểm tra và người sửa chữa.
+< [code] Lập trình viên :: Giống **thợ xây** ;; Viết mã theo bản thiết kế ;; Tham gia thử và sửa lỗi
+< [building] Kĩ sư phần mềm :: Giống **kiến trúc sư** ;; Phân tích yêu cầu, thiết kế tổng thể ;; Có thể tổ chức, dẫn dắt nhóm
+N Kĩ sư phần mềm vẫn cần hiểu lập trình thì mới thiết kế tốt.
 == Phần mềm được làm ra thế nào?
-+ [search] Phân tích :: Người dùng cần gì?
-+ [shapes] Thiết kế :: Trông thế nào, chạy ra sao?
-+ [code] Lập trình :: Viết mã
-+ [bug] Kiểm thử :: Tìm và sửa lỗi
-+ [rocket] Phát hành :: Đưa cho người dùng, tiếp tục cải tiến
+| Công đoạn | Làm gì | Ví dụ: ứng dụng đặt đồ ăn ở căng tin
+| Khảo sát | Hỏi người dùng cần gì | Hỏi học sinh, cô căng tin
+| Phân tích, thiết kế | Vẽ màn hình, dự kiến dữ liệu | Màn hình chọn món, giỏ hàng
+| Lập trình | Viết mã | Tính tiền, gửi đơn cho bếp
+| Kiểm thử | Tìm và sửa lỗi | Đặt 0 món thì sao?
+| Chuyển giao | Cài đặt, hướng dẫn dùng | Chỉ cô căng tin cách nhận đơn
+| Bảo trì | Sửa lỗi, thêm tính năng | Thêm mục món chay
+== Xong rồi lại bắt đầu vòng mới
++ [chat] Nghe góp ý :: Người dùng thích gì, bực gì?
++ [list] Chọn việc :: Việc nào cần làm trước?
++ [code] Làm và thử :: Vài tuần một lần
++ [rocket] Ra bản mới :: Đó là lúc ứng dụng báo “cập nhật”
+N Phát triển phần mềm là một vòng lặp, không phải làm một lần rồi thôi.
 == Ai làm việc gì trong nhóm?
 * [chat] Người phân tích :: Hỏi người dùng cần gì, viết thành yêu cầu.
 * [palette] Người thiết kế :: Làm cho ứng dụng đẹp và dễ dùng.
@@ -72,9 +131,22 @@ G Biết học ở đâu, làm ở đâu
 == AI viết được mã, có cần lập trình viên không?
 > AI viết được nhiều đoạn mã. Nhưng vẫn cần người hiểu bài toán, kiểm tra kết quả và chịu trách nhiệm.
 ! Hỏi đúng câu, kiểm tra kĩ câu trả lời: hai kĩ năng ngày càng quý.
+== Phần mềm có nhiều mảng, em thích mảng nào?
+* [phone] Ứng dụng di động :: Ứng dụng chạy trên điện thoại, máy tính bảng.
+* [globe] Trang web :: Mạng xã hội, trang bán hàng, trang học tập.
+* [game] Trò chơi :: Kết hợp mã, hình ảnh, âm thanh, cốt truyện.
+* [brain] Trí tuệ nhân tạo :: Dạy máy nhận dạng, dự đoán, trò chuyện.
+* [palette] Giao diện người dùng :: Làm cho phần mềm dễ dùng, dễ nhìn.
+* [server] Hệ thống :: Máy chủ, dữ liệu, bảo mật.
 == Học ở đâu, làm ở đâu?
 < [cap] Ngành học :: Khoa học máy tính ;; Kĩ thuật phần mềm ;; Công nghệ thông tin
 < [bag] Nơi làm việc :: Công ty phần mềm ;; Ngân hàng, bệnh viện, trường học ;; Tự mở công ty, làm từ xa
+== Lộ trình cho một bạn lớp 10
++ [snake] Lớp 10 :: Học chắc Python trong sách
++ [puzzle] Tự làm :: Trò đoán số, máy tính điểm
++ [users] Tham gia :: Câu lạc bộ, cuộc thi tin học
++ [cap] Chọn trường :: Tìm hiểu ngành, tổ hợp môn xét tuyển
+N Tìm việc và tìm hiểu nhu cầu: TopDev, VietnamWorks, LinkedIn, ngày hội việc làm của các trường.
 ? Ai chuyên tìm lỗi trước khi phát hành?
 a Người kiểm thử
 a Người dùng
@@ -87,9 +159,23 @@ a Kiểm thử
 a Bảo trì
 a Phát hành
 E Hiểu rõ cần làm gì thì không phải làm lại từ đầu.
+?? Các câu sau đúng hay sai?
+s Phát triển phần mềm chính là viết mã.
+d Phần mềm đã phát hành vẫn cần bảo trì.
+s Mọi người trong nhóm phần mềm làm việc giống nhau.
+d Quản lí dự án theo sát từ đầu đến cuối.
+E Viết mã chỉ là một công đoạn. Mỗi vị trí cần kĩ năng khác nhau.
 == [Vận dụng] Phỏng vấn một người trong nghề {mic}
 ! Nếu gặp một lập trình viên, em sẽ hỏi ba câu gì?
 = Ví dụ: Một ngày làm việc ra sao? Khó nhất là gì? Lớp 10 nên bắt đầu học gì?
+== [Vận dụng] Nhóm em làm một ứng dụng {rocketman}
+> Đóng vai năm vị trí và viết ra giấy trong 15 phút.
+* [chat] Người phân tích :: Ứng dụng giúp ai, việc gì?
+* [palette] Người thiết kế :: Vẽ tay ba màn hình chính.
+* [code] Lập trình viên :: Kể ba hàm cần viết.
+* [bug] Người kiểm thử :: Nghĩ ra ba cách làm nó bị lỗi.
+: 15
 R Phần mềm là sản phẩm của cả nhóm.
 R Phân tích, thiết kế, lập trình, kiểm thử, phát hành.
 R Tư duy và tiếng Anh dùng được lâu hơn một ngôn ngữ cụ thể.
+R Phát hành xong vẫn phải bảo trì và cải tiến.

@@ -1,4 +1,4 @@
-# 16|Ngôn ngữ lập trình bậc cao và Python|snake|PY3|Máy tính chỉ hiểu 0 và 1. Vì sao em lại ra lệnh được bằng chữ?
+# 16|Ngôn ngữ lập trình bậc cao và Python|snake|nv-may+snake+laptop+code+sparkles|Máy tính chỉ hiểu 0 và 1. Vì sao em lại ra lệnh được bằng chữ?
 G Hiểu ngôn ngữ lập trình là gì
 G Biết hai cách gõ lệnh trong Python
 G Viết được chương trình đầu tiên
@@ -14,12 +14,25 @@ G Viết được chương trình đầu tiên
 + [chat] Bậc cao :: Gần với tiếng Anh, người đọc được
 N Lệnh bậc cao phải được **dịch** ra ngôn ngữ máy. Python có trình thông dịch lo việc này.
 == Vì sao học Python?
-* [book] Dễ đọc :: Lệnh ngắn, ít kí hiệu lạ.
-* [gift] Miễn phí :: Tải ở python.org, máy nào cũng chạy.
-* [chart] Dùng thật :: Làm web, phân tích dữ liệu, làm AI.
+> Python do **Guido van Rossum**, người Hà Lan, tạo ra và ra mắt năm 1991.
+* [book] Dễ đọc :: Lệnh ngắn, ít kí hiệu lạ, đọc gần như đọc câu tiếng Anh.
+* [gift] Miễn phí :: Tải ở python.org. Mã nguồn mở, ai cũng góp sức được.
+* [laptop] Chạy khắp nơi :: Windows, macOS, Linux, điện thoại, robot giáo dục.
+* [books] Nhiều thư viện :: Có sẵn công cụ cho AI, phân tích dữ liệu, vẽ biểu đồ.
+* [chart] Dùng thật :: Trường học, viện nghiên cứu, công ty công nghệ đều dùng.
+* [globe] Đông người dùng :: Gặp lỗi thì dễ tìm được lời giải trên mạng.
+N [snake] **Em có biết?** Tên Python lấy từ nhóm hài Monty Python, không phải từ con trăn.
 == Hai cách gõ lệnh
 < [terminal] Gõ trực tiếp :: Gõ sau dấu >>> ;; Bấm Enter là chạy ngay ;; Hợp để thử nhanh một lệnh
 < [doc] Soạn thảo :: Viết nhiều lệnh vào một tệp .py ;; Bấm F5 để chạy cả tệp ;; Hợp để lưu lại dùng tiếp
+== Từ cài đặt đến khi chạy được
++ [in] Tải về :: Vào python.org, chọn Downloads
++ [toolbox] Cài đặt :: Tích ô Add python.exe to PATH
++ [snake] Mở IDLE :: Thấy dấu >>> là gõ lệnh được
++ [doc] Tạo tệp :: File, New File rồi viết lệnh
++ [save] Lưu tệp :: Ctrl + S, đặt tên như Bai1.py
++ [play] Chạy :: Bấm F5, xem kết quả
+N Chưa có máy tính? Trang này cho em chạy Python ngay trên trình duyệt.
 == [Thực hành] Chương trình đầu tiên
 > Đoán xem máy in ra gì, rồi bấm Chạy để kiểm tra.
 ```
@@ -31,6 +44,24 @@ print("Tổng là", 5 + 7)
 * [quote] Chữ thì có nháy :: print("Tin học") in ra đúng dòng chữ đó.
 * [calc] Số thì không nháy :: print(3 + 4) tính ra 7 rồi mới in.
 * [list] In nhiều thứ :: Ngăn cách nhau bằng dấu phẩy.
+== Python tự nhận ra loại dữ liệu
+| Em gõ | Kết quả | Loại
+| 5 / 2 | 2.5 | Số thực
+| 12 + 1.5 | 13.5 | Số thực
+| 10 + 7 // 2 | 13 | Số nguyên
+| "Lớp 10" | 'Lớp 10' | Chữ (xâu kí tự)
+N Trong Python, số thập phân dùng dấu **chấm**: viết 2.5, không viết 2,5.
+== Lỗi hay gặp khi mới viết
+```fix
+print("Xin chào)
+Print("Lớp 10")
+---
+# Chữ phải có đủ hai dấu nháy
+print("Xin chào")
+# print viết thường toàn bộ
+print("Lớp 10")
+```
+= Dòng bắt đầu bằng dấu **#** là chú thích. Python bỏ qua, chỉ để người đọc hiểu.
 ? Lệnh nào in ra đúng chữ Python?
 a print("Python")
 a print(Python)
@@ -43,16 +74,30 @@ a 7
 a Báo lỗi
 a 34
 E Trong dấu nháy là chữ nên máy in y nguyên, không tính.
+?? Các câu sau đúng hay sai?
+d Lệnh viết bằng ngôn ngữ bậc cao phải được dịch thì máy mới hiểu.
+s Python là ngôn ngữ bậc cao duy nhất.
+d Gõ trực tiếp sau dấu >>> thì lệnh chạy ngay.
+s Lệnh print() chỉ in được một giá trị.
+E Ngoài Python còn có Java, C++, JavaScript. print() in được nhiều giá trị, cách nhau bằng dấu phẩy.
 == [Vận dụng] In dòng giới thiệu
 > Viết lệnh in ra: **Bạn Hoa năm nay 16 tuổi**, trong đó 16 là số.
 ```
 print("Bạn Hoa năm nay", 16, "tuổi")
 print("1 x 3 x 5 x 7 =", 1 * 3 * 5 * 7)
 ```
+== [Vận dụng] Máy tính bỏ túi bằng Python
+> Đường cao tốc Hà Nội - Lào Cai dài 264 km. Ô tô chạy trung bình 70 km/h thì mất mấy giờ?
+```
+print("Thời gian:", 264 / 70, "giờ")
+print("Làm tròn:", round(264 / 70, 1), "giờ")
+```
+N round(x, 1) làm tròn x đến một chữ số sau dấu chấm.
 R Ngôn ngữ bậc cao dễ hiểu với người, máy phải dịch rồi mới chạy.
 R Gõ trực tiếp để thử nhanh, soạn thảo để viết cả chương trình.
 R print() đưa kết quả ra màn hình.
-# 17|Biến và lệnh gán|box|VAR|Trong Toán, x = x + 1 là vô lí. Vì sao trong Python lại viết được?
+R Chữ đặt trong dấu nháy, số thì không. Dòng # là chú thích.
+# 17|Biến và lệnh gán|box|nv-nghi+box+label+plus+equal|Trong Toán, x = x + 1 là vô lí. Vì sao trong Python lại viết được?
 G Hiểu biến là gì
 G Đặt được tên biến đúng quy tắc
 G Dùng được các phép tính trong Python
@@ -67,6 +112,13 @@ diem = diem + 1
 print(diem)
 ```
 N Dấu **=** nghĩa là gán: tính bên phải trước, rồi cất vào tên ở bên trái.
+== Bốn kiểu gán hay dùng
+| Cách viết | Ý nghĩa
+| ten = "Mai" | Cất chữ Mai vào biến ten
+| dt = dai * rong | Tính biểu thức trước, cất kết quả sau
+| x = y = 1 | Hai biến cùng nhận giá trị 1
+| a, b = 2, 5 | a nhận 2, b nhận 5
+N Biến chưa được gán mà đem dùng thì máy báo lỗi **NameError**.
 == [Hoạt động] Tên biến nào dùng được?
 | Tên | Được không? | Vì sao
 | diem_toan | Được | Dùng chữ và dấu gạch dưới
@@ -75,6 +127,13 @@ N Dấu **=** nghĩa là gán: tính bên phải trước, rồi cất vào tên
 | diem toan | Không | Có dấu cách
 | for | Không | Trùng với từ khoá của Python
 N Python phân biệt chữ hoa, chữ thường: Diem và diem là hai biến khác nhau.
+== Từ khoá: những tên đã có chủ
+> Python giữ riêng các từ này, em không được lấy làm tên biến.
+* [branch] Rẽ nhánh :: if, elif, else
+* [loop] Lặp :: for, while, break, continue
+* [toggle] Đúng sai :: True, False, and, or, not
+* [puzzle] Hàm, thư viện :: def, return, import, from
+N IDLE tô màu các từ khoá. Thấy tên biến bị đổi màu thì nên đặt tên khác.
 == Các phép tính trong Python
 | Phép tính | Cách viết | Ví dụ | Kết quả
 | Nhân | * | 7 * 2 | 14
@@ -82,6 +141,18 @@ N Python phân biệt chữ hoa, chữ thường: Diem và diem là hai biến k
 | Chia lấy phần nguyên | // | 7 // 2 | 3
 | Chia lấy phần dư | % | 7 % 2 | 1
 | Luỹ thừa | ** | 7 ** 2 | 49
+== Phép nào làm trước?
++ [=()] Trong ngoặc :: Luôn làm đầu tiên
++ [=x²] Luỹ thừa :: Dấu **
++ [cross] Nhân và chia :: Dấu *, /, //, %
++ [plus] Cộng và trừ :: Làm sau cùng
+N Cùng một bậc thì làm từ trái sang phải. Không chắc thì cứ thêm ngoặc.
+== Dịch từ Toán sang Python
+| Trong Toán | Trong Python | Hay quên
+| 2a + 3b | 2*a + 3*b | Phải viết dấu nhân
+| b² − 4ac | b*b - 4*a*c | Bình phương là b*b
+| (a + b) : 2 | (a + b) / 2 | Giữ dấu ngoặc
+| xy : z | x*y / z | xy là tên biến khác
 == Đổi chỗ hai biến
 > Hai cốc nước muốn đổi cho nhau cần cốc thứ ba. Python thì không cần.
 ```
@@ -97,6 +168,14 @@ print("Chào " + ten)
 print("Ha" * 3)
 ```
 N Dấu **+** nối hai đoạn chữ, dấu ***** lặp lại đoạn chữ. Không nối trực tiếp chữ với số được.
+== [Thực hành] Chu vi, diện tích hình tròn
+> Đổi giá trị của R rồi bấm Chạy, em không cần sửa hai dòng dưới.
+```
+R = 4.5
+pi = 3.14
+print("Chu vi:", 2 * R * pi)
+print("Diện tích:", pi * R * R)
+```
 ? x = 5, sau đó x = x * 2. Bây giờ x bằng bao nhiêu?
 a 10
 a 5
@@ -109,6 +188,12 @@ a 3
 a 3.4
 a 85
 E 17 = 5 × 3 + 2, vậy phần dư là 2.
+?? Các câu sau đúng hay sai?
+d Sau x = 3, lệnh x = x + 1 làm x bằng 4.
+s Tên biến có thể bắt đầu bằng chữ số.
+s Biến Diem và diem là một.
+d "10" + "5" cho kết quả "105".
+E Tên biến không bắt đầu bằng chữ số, và Python phân biệt chữ hoa với chữ thường.
 == [Vận dụng] Đổi giây ra giờ, phút, giây
 > 1 giờ = 3600 giây, 1 phút = 60 giây.
 ```
@@ -119,16 +204,30 @@ phut = con_lai // 60
 giay = con_lai % 60
 print(gio, "giờ", phut, "phút", giay, "giây")
 ```
+== [Vận dụng] Vườn cúc bán Tết {flower}
+> Vườn rộng 5 m, dài 18 m. Mỗi mét vuông một khóm, mỗi khóm bán 30 nghìn đồng.
+```
+rong, dai, gia = 5, 18, 30
+so_khom = rong * dai
+print("Số khóm:", so_khom)
+print("Thu được:", so_khom * gia, "nghìn đồng")
+```
 R Gán: tên biến ở bên trái, giá trị ở bên phải dấu =.
 R Tên biến không có dấu cách, không bắt đầu bằng chữ số.
 R // lấy phần nguyên, % lấy phần dư.
-# 18|Các lệnh vào ra đơn giản|keys|INP|Chương trình hỏi tuổi, em gõ 15. Vì sao máy bảo đó không phải là số?
+R Thứ tự tính: ngoặc, luỹ thừa, nhân chia, cộng trừ.
+R Không đặt tên biến trùng với từ khoá.
+# 18|Các lệnh vào ra đơn giản|keys|nv-choi+keys+monitor+in+out|Chương trình hỏi tuổi, em gõ 15. Vì sao máy bảo đó không phải là số?
 G Nhập được dữ liệu bằng input()
 G Nhận ra bốn kiểu dữ liệu cơ bản
 G Đổi được chữ thành số để tính toán
 == [Khởi động] Máy hỏi, em trả lời {chat}
 ! Em đăng nhập, gõ tin nhắn, nhập điểm. Vậy chương trình phải có lệnh nào ngoài print()?
 = Cần một lệnh để nhận những gì em gõ. Đó là input().
+== Hai chiều: vào và ra
+< [in] input() là vào :: Lấy những gì em gõ từ bàn phím ;; Chờ em bấm Enter mới chạy tiếp ;; Viết: ten = input("Tên em: ")
+< [out] print() là ra :: Đưa kết quả lên màn hình ;; In được nhiều giá trị một lúc ;; Viết: print("Chào", ten)
+N Dòng chữ trong ngoặc của input() là lời nhắc, để người dùng biết phải gõ gì.
 == input() nhận dữ liệu từ bàn phím
 ```
 ten = input("Tên em: ")
@@ -145,17 +244,47 @@ N input() luôn trả về **chữ** (str), kể cả khi em gõ số.
 | float | Số thực | 8.5
 | str | Chữ, gọi là xâu kí tự | "15"
 | bool | Đúng hoặc sai | True
+== Hỏi máy: đây là kiểu gì?
+> Lệnh type() cho biết kiểu của một giá trị. Đoán trước rồi bấm Chạy.
+```
+print(type(10))
+print(type(1.8))
+print(type("Lớp 10"))
+print(type(3 > 2))
+```
 == Đổi kiểu dữ liệu
 * [=int] int() :: Đổi sang số nguyên. int("15") cho 15.
 * [=float] float() :: Đổi sang số thực. float("8.5") cho 8.5.
 * [=str] str() :: Đổi sang chữ. str(15) cho "15".
 N int("8.5") báo lỗi, vì "8.5" không phải là số nguyên.
+== [Hoạt động] Đổi được hay báo lỗi?
+| Lệnh | Kết quả | Vì sao
+| int("123") | 123 | Chữ chỉ gồm số nguyên
+| int(12.6) | 12 | Bỏ phần thập phân, không làm tròn
+| int("10.35") | Báo lỗi | Trong nháy là số thực
+| float("10.35") | 10.35 | float đọc được số thực
+| int("12+45") | Báo lỗi | Trong nháy là một phép tính
+| str(12 + 34) | "46" | Tính xong rồi đổi sang chữ
 == Muốn tính toán thì bọc int() bên ngoài
 ```
 n = int(input("Năm sinh: "))
 print("Năm 2026 em", 2026 - n, "tuổi")
 <<2011
 ```
+== Bốn bước nhập và tính
++ [in] Nhập :: input() lấy chữ em gõ
++ [swap] Đổi kiểu :: int() hoặc float()
++ [calc] Tính :: Viết công thức
++ [out] In ra :: print() kèm lời giải thích
+N Gần như bài tập nào cũng đi theo bốn bước này.
+== Mẹo nhỏ để in đẹp hơn
+```
+print(1, 2, 3, sep=" - ")
+print("Tin học", end=" ")
+print("lớp 10")
+print(round(7.6666, 2))
+```
+N **sep** là thứ nằm giữa các giá trị. **end** là thứ in ở cuối, thay cho xuống dòng.
 == [Thực hành] Tính điểm trung bình
 ```
 toan = float(input("Toán: "))
@@ -164,6 +293,16 @@ tb = (toan + van) / 2
 print("Trung bình:", tb)
 <<8.5
 <<7
+```
+== [Thực hành] Chia mận cho cả lớp {apple}
+> Cô có 123 quả mận, lớp 31 bạn. Mỗi bạn được mấy quả, còn thừa mấy quả?
+```
+k = int(input("Số quả: "))
+n = int(input("Số bạn: "))
+print("Mỗi bạn:", k // n, "quả")
+print("Còn thừa:", k % n, "quả")
+<<123
+<<31
 ```
 ? Lệnh nào nhập đúng một số nguyên n?
 a n = int(input("n = "))
@@ -177,6 +316,12 @@ a 8
 a "8"
 a Báo lỗi
 E Có dấu nháy là chữ, nên hai chữ được nối lại với nhau.
+?? Các câu sau đúng hay sai?
+s x = input() rồi gõ 5 thì x là số 5.
+d float("7") cho kết quả 7.0.
+s int(9.9) cho kết quả 10.
+d Biểu thức 5 < 0 có kiểu bool.
+E input() cho chữ "5". int() chỉ bỏ phần thập phân nên int(9.9) là 9.
 == [Vận dụng] Chu vi, diện tích hình chữ nhật
 ```
 dai = float(input("Dài: "))
@@ -186,16 +331,35 @@ print("Diện tích:", dai * rong)
 <<6
 <<4.5
 ```
+== [Vận dụng] Mua thêm mấy cái bàn? {school}
+> Ba lớp mới có 35, 42 và 39 bạn. Mỗi bàn ngồi tối đa hai bạn, các lớp không dùng chung bàn.
+```
+a = int(input("Lớp A: "))
+b = int(input("Lớp B: "))
+c = int(input("Lớp C: "))
+print("Số bàn:", (a+1)//2 + (b+1)//2 + (c+1)//2)
+<<35
+<<42
+<<39
+```
+= Lớp 35 bạn cần 18 bàn. Cộng thêm 1 trước khi chia để bạn lẻ vẫn có bàn ngồi.
 R input() luôn trả về chữ.
 R Dùng int() hoặc float() để đổi thành số rồi mới tính.
 R type() cho biết một giá trị thuộc kiểu nào.
-# 19|Câu lệnh rẽ nhánh If|branch|YES|Nếu mưa thì ở nhà, không mưa thì đi chơi. Làm sao dạy máy tính biết chọn?
+R int() bỏ phần thập phân, không làm tròn. Muốn làm tròn thì dùng round().
+# 19|Câu lệnh rẽ nhánh If|branch|nv-thac+branch+rain+sun+ask|Nếu mưa thì ở nhà, không mưa thì đi chơi. Làm sao dạy máy tính biết chọn?
 G Viết được điều kiện trong Python
 G Dùng được if, else, elif
 G Biết vì sao phải thụt lề
 == [Khởi động] Mai em làm gì? {rain}
 ! Hoàn thành câu: “Nếu trời mưa thì em ... , không thì em ...”
 = Điều kiện là “trời mưa”. Mỗi trường hợp dẫn tới một việc khác nhau. Đó là **rẽ nhánh**.
+== Câu “nếu” có ở khắp nơi
+* [stop] Đèn giao thông :: Nếu đèn đỏ thì dừng, không thì đi.
+* [lock] Mở khoá điện thoại :: Nếu đúng mật khẩu thì mở, sai thì báo rung.
+* [cart] Mua hàng trên mạng :: Nếu đơn từ 200 nghìn thì miễn phí giao hàng.
+* [fan] Máy lạnh :: Nếu phòng nóng hơn 26 độ thì chạy tiếp.
+N Phần sau chữ “nếu” gọi là **điều kiện**. Điều kiện chỉ có đúng (True) hoặc sai (False).
 == Rẽ nhánh nhìn bằng hình
 ~ re | Bắt đầu | Nhập n | n chia hết cho 2? | In “Số chẵn” | In “Số lẻ” | Kết thúc
 == Viết bằng Python
@@ -208,6 +372,17 @@ else:
 <<7
 ```
 N Nhớ hai điều: có dấu **:** ở cuối dòng if, else, và lệnh bên trong phải **thụt vào** 4 dấu cách.
+== Quên thụt lề là lỗi ngay
+```fix
+n = 8
+if n > 5
+print("Lớn hơn 5")
+---
+n = 8
+if n > 5:
+    print("Lớn hơn 5")
+```
+= Bản sai thiếu hai thứ: dấu hai chấm sau điều kiện, và 4 dấu cách trước print.
 == Viết điều kiện thế nào?
 | So sánh | Cách viết | Ví dụ | Kết quả
 | Bằng | == | 5 == 5 | True
@@ -215,6 +390,17 @@ N Nhớ hai điều: có dấu **:** ở cuối dòng if, else, và lệnh bên 
 | Lớn hơn, nhỏ hơn | > < | 3 > 7 | False
 | Lớn hơn hoặc bằng | >= | 7 >= 7 | True
 N Một dấu **=** là gán. Hai dấu **==** mới là so sánh. Nối điều kiện bằng and, or, not.
+== Nối điều kiện bằng and, or, not
+| A | B | A and B | A or B
+| Đúng | Đúng | Đúng | Đúng
+| Đúng | Sai | Sai | Đúng
+| Sai | Đúng | Sai | Đúng
+| Sai | Sai | Sai | Sai
+N **and** cần cả hai cùng đúng. **or** chỉ cần một cái đúng. **not** đổi đúng thành sai.
+== Ba dạng câu lệnh if
+* [=if] Dạng thiếu :: Đúng thì làm, sai thì bỏ qua. Chỉ có if.
+* [branch] Dạng đủ :: Đúng thì làm việc này, sai thì làm việc kia. Có if và else.
+* [steps] Nhiều nhánh :: Xét lần lượt nhiều điều kiện. Có if, elif, else.
 == Nhiều hơn hai nhánh thì dùng elif
 ```
 diem = float(input("Điểm: "))
@@ -229,6 +415,27 @@ else:
 <<6.8
 ```
 % Python xét từ trên xuống và dừng ở điều kiện đúng đầu tiên. Đây là ví dụ đơn giản, chưa phải quy chế xếp loại đầy đủ.
+== [Thực hành] Tiền điện tính theo bậc {plug}
+> Dùng càng nhiều thì phần vượt giá càng cao. Bảng giá rút gọn theo sách:
+| Mức dùng trong tháng | Giá mỗi kWh (nghìn đồng)
+| 50 kWh đầu tiên | 1.678
+| Từ kWh thứ 51 đến 100 | 1.734
+| Từ kWh thứ 101 trở lên | 2.014
+! Nhà em dùng 120 kWh. Phải trả bao nhiêu?
+= 50 × 1.678 + 50 × 1.734 + 20 × 2.014 = 210.88, tức khoảng 211 nghìn đồng.
+== [Thực hành] Viết chương trình tính tiền điện
+```
+k = float(input("Số kWh: "))
+if k <= 50:
+    t = k * 1.678
+elif k <= 100:
+    t = 50 * 1.678 + (k - 50) * 1.734
+else:
+    t = 50 * 1.678 + 50 * 1.734 + (k - 100) * 2.014
+print("Phải trả", round(t), "nghìn đồng")
+<<120
+```
+N Giá điện thật có nhiều bậc hơn và thay đổi theo từng thời kì.
 ? Dòng if a = 5: sai ở đâu?
 a Phải dùng == để so sánh
 a Thiếu dấu ngoặc
@@ -241,6 +448,12 @@ a True
 a 10
 a Báo lỗi
 E x > 5 đúng nhưng x < 8 sai. and cần cả hai cùng đúng.
+?? Các câu sau đúng hay sai?
+d 100 % 4 == 0 cho kết quả True.
+s Câu lệnh if nào cũng phải có else.
+d x > 5 or x < 0 đúng khi x = 7.
+s Trong chuỗi if, elif, else, nhiều nhánh có thể cùng chạy một lúc.
+E else không bắt buộc. Python chỉ chạy một nhánh, là nhánh đúng đầu tiên.
 == [Vận dụng] Tính tiền mua cam
 > Mua dưới 5 kg: 12 nghìn đồng một kg. Mua từ 5 kg: 10 nghìn đồng một kg.
 ```
@@ -265,22 +478,43 @@ else:
 R if, elif, else đều kết thúc bằng dấu hai chấm.
 R Lệnh thụt vào thì thuộc nhánh đó.
 R = để gán, == để so sánh.
-# 20|Câu lệnh lặp For|loop|FOR|Phải in 100 dòng “Em xin lỗi”. Em viết 100 lệnh hay chỉ hai dòng?
+R and cần cả hai cùng đúng, or chỉ cần một cái đúng.
+# 20|Câu lệnh lặp For|loop|nv-ao+loop+steps+tram+dice|Phải in 100 dòng “Em xin lỗi”. Em viết 100 lệnh hay chỉ hai dòng?
 G Hiểu vòng lặp dùng để làm gì
 G Dùng được for với range()
 G Tính được tổng và đếm bằng vòng lặp
 == [Khởi động] Việc gì lặp đi lặp lại? {loop}
 ! Đọc tên 30 bạn trong lớp. Việc nào được lặp lại? Lặp mấy lần?
 = Lặp việc “đọc tên một bạn”, lặp 30 lần. Biết trước số lần thì dùng for.
+== Vòng lặp ở quanh em
+* [note] Danh sách phát :: Hết bài này tự chuyển sang bài kế tiếp.
+* [list] Điểm danh :: Gọi lần lượt từng tên cho đến hết lớp.
+* [game] Trò chơi :: Mỗi giây vẽ lại màn hình khoảng 60 lần.
+* [stopwatch] Đếm ngược :: 5, 4, 3, 2, 1 rồi bắt đầu.
 == Hai dòng thay cho năm dòng
 ```
 for i in range(5):
     print("Lần", i)
 ```
 N range(5) cho năm số **0, 1, 2, 3, 4**. Bắt đầu từ 0 và không có số 5.
+== Đọc lệnh for như đọc một câu
+| Phần | Nghĩa là
+| for i | Với mỗi giá trị của i
+| in range(5) | lấy lần lượt trong dãy 0, 1, 2, 3, 4
+| dấu : | thì làm các việc sau đây
+| dòng thụt vào | Việc được lặp lại
+| dòng không thụt | Lặp xong mới làm, chỉ một lần
 == [Hoạt động] range() tạo ra dãy nào?
 > range(đầu, cuối, bước). Đổi từng số và xem dãy thay đổi.
 @ range
+== range() có mấy cách viết?
+| Cách viết | Dãy số | Khi nào dùng
+| range(5) | 0, 1, 2, 3, 4 | Lặp đúng 5 lần
+| range(1, 6) | 1, 2, 3, 4, 5 | Đếm từ 1 đến 5
+| range(2, 11, 2) | 2, 4, 6, 8, 10 | Chỉ lấy số chẵn
+| range(5, 0, -1) | 5, 4, 3, 2, 1 | Đếm ngược
+| range(5, 1) | Không có số nào | Vòng lặp không chạy
+N Số cuối **không bao giờ** được lấy. Muốn đến n thì viết n + 1.
 == Cộng dồn từ 1 đến 5
 > Bấm **Từng dòng** để xem biến tong lớn dần sau mỗi vòng.
 ```
@@ -289,6 +523,19 @@ for i in range(1, 6):
     tong = tong + i
 print("Tổng:", tong)
 ```
+== Biến tổng đặt ở đâu?
+```fix
+for i in range(1, 4):
+    tong = 0
+    tong = tong + i
+print(tong)
+---
+tong = 0
+for i in range(1, 4):
+    tong = tong + i
+print(tong)
+```
+= Đặt tong = 0 trong vòng lặp thì mỗi vòng lại xoá về 0, nên chỉ còn số cuối cùng.
 == Kết hợp for với if để đếm
 > Từ 1 đến 10 có bao nhiêu số chia hết cho 3?
 ```
@@ -303,6 +550,25 @@ print("Có", dem, "số")
 == Công thức để nhớ
 * [plus] Tính tổng :: Trước vòng lặp: tong = 0. Trong vòng: tong = tong + i.
 * [hash] Đếm :: Trước vòng lặp: dem = 0. Gặp số cần đếm: dem = dem + 1.
+== [Thực hành] Nhiệm vụ 1. In các ước của n
+> k là ước của n khi n chia hết cho k.
+```
+n = int(input("n = "))
+for k in range(1, n + 1):
+    if n % k == 0:
+        print(k, end=" ")
+<<12
+```
+N Thêm **end=" "** để in trên cùng một hàng, cách nhau bằng dấu cách.
+== [Thực hành] Nhiệm vụ 2. Đếm ngược {rocket}
+```
+n = int(input("Đếm từ: "))
+for i in range(n, 0, -1):
+    print(i, end="... ")
+print("Bắt đầu!")
+<<5
+```
+: 5
 ? range(2, 8, 2) gồm những số nào?
 a 2, 4, 6
 a 2, 4, 6, 8
@@ -315,6 +581,12 @@ a 10
 a 11
 a 1
 E i chạy từ 1 đến 9, vậy là 9 lần.
+?? Các câu sau đúng hay sai?
+d range(10) có số 0.
+s range(1, 10) có số 10.
+d Lệnh không thụt vào thì chỉ chạy một lần, sau khi lặp xong.
+s for chỉ in được số, không tính tổng được.
+E range(1, 10) dừng ở số 9. for lặp lại được mọi việc, kể cả cộng dồn và đếm.
 == [Vận dụng] Tính 1 × 2 × 3 × ... × n
 > Tính tích thì biến bắt đầu bằng 1, không phải 0.
 ```
@@ -325,10 +597,20 @@ for k in range(1, n + 1):
 print("Tích:", T)
 <<5
 ```
+== [Vận dụng] Gửi tiết kiệm {bank}
+> Mẹ gửi 100 triệu, lãi 5% một năm, không rút ra. Sau 5 năm có bao nhiêu?
+```
+T = 100
+for nam in range(1, 6):
+    T = T * 1.05
+    print("Năm", nam, "có", round(T, 2), "triệu")
+```
+= Đây là **lãi kép**: tiền lãi năm trước được cộng vào để sinh lãi tiếp.
 R for dùng khi biết trước số lần lặp.
 R range(a, b) chạy từ a đến b − 1.
 R Biến tổng, biến đếm phải đặt bằng 0 trước vòng lặp.
-# 21|Câu lệnh lặp While|refresh|LAP|Đoán mật mã đến khi đúng thì thôi. Em có biết trước phải đoán mấy lần không?
+R Lệnh thụt vào thì được lặp, lệnh không thụt thì chạy một lần.
+# 21|Câu lệnh lặp While|refresh|nv-met+refresh+key+lock+hourglass|Đoán mật mã đến khi đúng thì thôi. Em có biết trước phải đoán mấy lần không?
 G Dùng được câu lệnh while
 G Biết khi nào dùng for, khi nào dùng while
 G Tránh được vòng lặp chạy mãi
@@ -337,6 +619,15 @@ G Tránh được vòng lặp chạy mãi
 = Bạn A biết trước, giống **for**. Bạn B chạy đến khi hết giờ, giống **while**.
 == while: còn đúng thì còn làm
 ~ lap | Bắt đầu | n = 1 | n < 50? | In n, rồi n = n * 3 | In “Dừng” | Kết thúc
+== Đi theo máy từng vòng {steps}
+> Với n = 1 lúc đầu, mỗi vòng máy làm gì?
+| Vòng | n | n < 50? | Máy làm gì
+| 1 | 1 | Đúng | In 1, n thành 3
+| 2 | 3 | Đúng | In 3, n thành 9
+| 3 | 9 | Đúng | In 9, n thành 27
+| 4 | 27 | Đúng | In 27, n thành 81
+| 5 | 81 | Sai | Thoát vòng lặp
+N while kiểm tra điều kiện **trước** mỗi vòng. Sai ngay từ đầu thì không chạy vòng nào.
 == Viết bằng Python
 ```
 n = 1
@@ -358,9 +649,25 @@ while k < 3:
     k = k + 1
 ```
 = Quên tăng k nên k mãi bằng 0. Lỡ chạy rồi thì bấm **Ctrl + C** để dừng.
+== Ba thứ vòng while nào cũng cần
+* [flag] Giá trị ban đầu :: Trước vòng lặp, ví dụ k = 1.
+* [ask] Điều kiện để lặp tiếp :: Ví dụ while k <= 100.
+* [refresh] Lệnh làm biến thay đổi :: Trong vòng lặp, ví dụ k = k + 2.
+N Thiếu thứ ba là vòng lặp chạy mãi.
 == for hay while?
 < [list] Dùng for :: Biết trước số lần ;; In 10 dòng ;; Duyệt 40 bạn trong lớp
 < [refresh] Dùng while :: Không biết trước số lần ;; Lặp đến khi đạt điều kiện ;; Hỏi lại đến khi nhập đúng
+== break: thoát ngay khỏi vòng lặp
+> Tìm số đầu tiên từ 50 trở lên mà chia hết cho 7.
+```
+k = 50
+while True:
+    if k % 7 == 0:
+        break
+    k = k + 1
+print("Tìm thấy:", k)
+```
+N while True lặp mãi, nên bắt buộc phải có **break** bên trong. break dùng được cho cả for.
 == [Thực hành] Hỏi lại đến khi nhập đúng
 ```
 diem = float(input("Điểm: "))
@@ -371,6 +678,33 @@ print("Đã nhận", diem)
 <<15
 <<-2
 <<9
+```
+== [Thực hành] Trò chơi đoán số {dice}
+> Chơi theo cặp: bạn A sửa số bí mật, bạn B đoán. Ai đoán ít lần hơn thì thắng.
+```
+bi_mat = 37
+doan = int(input("Em đoán: "))
+lan = 1
+while doan != bi_mat:
+    if doan > bi_mat:
+        print("Nhỏ hơn nữa")
+    else:
+        print("Lớn hơn nữa")
+    doan = int(input("Đoán lại: "))
+    lan = lan + 1
+print("Đúng rồi! Em đoán", lan, "lần")
+<<50
+<<25
+<<37
+```
+% Mẹo cho học sinh: luôn đoán số ở giữa khoảng còn lại. Từ 1 đến 100 thì tối đa 7 lần là trúng.
+== [Thực hành] In bảng chữ cái A đến Z
+> Chữ A có mã 65, chữ Z có mã 90. chr() đổi mã thành chữ.
+```
+k = 65
+while k <= 90:
+    print(chr(k), end=" ")
+    k = k + 1
 ```
 == Ba cách sắp xếp câu lệnh
 * [arrow] Tuần tự :: Làm lần lượt từ trên xuống.
@@ -389,6 +723,12 @@ a 8
 a 10
 a 9
 E k lần lượt là 1, 2, 4, 8, 16. Đến 16 thì không còn nhỏ hơn 10 nữa.
+?? Các câu sau đúng hay sai?
+d while có thể không chạy vòng nào.
+s while luôn phải biết trước số lần lặp.
+d break dừng vòng lặp ngay lập tức.
+s Vòng lặp for nào cũng nên đổi thành while.
+E Điều kiện sai ngay từ đầu thì while bỏ qua luôn. Biết trước số lần thì for gọn hơn.
 == [Vận dụng] Số lớn nhất nhỏ hơn 100
 > Cho dãy 1, 4, 7, 10, ... Tìm số lớn nhất của dãy mà vẫn nhỏ hơn 100.
 ```
@@ -397,10 +737,21 @@ while k + 3 < 100:
     k = k + 3
 print("Kết quả:", k)
 ```
+== [Vận dụng] Heo đất mua tai nghe {coin}
+> Tai nghe giá 480 nghìn. Mỗi tuần em bỏ heo 50 nghìn. Sau mấy tuần thì đủ?
+```
+heo = 0
+tuan = 0
+while heo < 480:
+    heo = heo + 50
+    tuan = tuan + 1
+print("Sau", tuan, "tuần có", heo, "nghìn")
+```
 R while lặp khi điều kiện còn đúng.
 R Trong vòng lặp phải có lệnh làm điều kiện thay đổi.
 R Biết số lần thì for, chưa biết thì while.
-# 22|Kiểu dữ liệu danh sách|list|ARR|Lưu điểm của 40 bạn thì phải tạo 40 biến sao?
+R break thoát khỏi vòng lặp ngay lập tức.
+# 22|Kiểu dữ liệu danh sách|list|nv-doc+list+notebook+apple+grid|Lưu điểm của 40 bạn thì phải tạo 40 biến sao?
 G Tạo được danh sách
 G Lấy được từng phần tử theo số thứ tự
 G Thêm và xoá được phần tử
@@ -415,6 +766,12 @@ print(diem[-1])
 print(len(diem))
 ```
 N Số thứ tự gọi là **chỉ số**, bắt đầu từ **0**. Chỉ số −1 là phần tử cuối.
+== Danh sách chứa được gì?
+* [hash] Toàn số :: diem = [8, 9, 7.5]
+* [text] Toàn chữ :: ten = ["An", "Bình", "Chi"]
+* [box] Trộn nhiều kiểu :: hs = ["An", 16, True]
+* [bag] Rỗng :: ds = [] để sẵn, thêm dần sau
+N Các phần tử nằm trong ngoặc vuông, cách nhau bằng dấu phẩy.
 == Nhìn danh sách như dãy ngăn tủ
 | Chỉ số | 0 | 1 | 2 | 3
 | Phần tử | 8 | 9 | 7 | 10
@@ -430,11 +787,42 @@ del ds[0]
 print(ds)
 ```
 N **append()** thêm vào cuối. **del** xoá theo chỉ số.
+== Làm nhanh với cả danh sách
+> Cho A = [4, 9, 2, 7] và B = [1, 5].
+| Lệnh | Kết quả | Dùng để
+| len(A) | 4 | Đếm số phần tử
+| sum(A) | 22 | Tính tổng
+| max(A), min(A) | 9 và 2 | Tìm lớn nhất, nhỏ nhất
+| A + B | [4, 9, 2, 7, 1, 5] | Ghép hai danh sách
+N Tính trung bình chỉ cần một dòng: sum(A) / len(A).
 == Đi qua từng phần tử bằng for
 ```
 mon = ["Toán", "Văn", "Tin"]
 for i in range(len(mon)):
     print(i, mon[i])
+```
+== Vượt quá số ngăn tủ
+```fix
+A = [5, 6, 7]
+for i in range(len(A) + 1):
+    print(A[i])
+---
+A = [5, 6, 7]
+for i in range(len(A)):
+    print(A[i])
+```
+= Có 3 phần tử thì chỉ số cuối là 2. Gọi A[3] sẽ báo **IndexError**.
+== Lọc và đếm trong danh sách
+> In ra các số chẵn, rồi đếm xem có bao nhiêu số.
+```
+A = [3, 8, 5, 10, 6]
+dem = 0
+for i in range(len(A)):
+    if A[i] % 2 == 0:
+        print(A[i], end=" ")
+        dem = dem + 1
+print()
+print("Có", dem, "số chẵn")
 ```
 == [Thực hành] Nhập điểm rồi tìm điểm cao nhất
 ```
@@ -449,6 +837,20 @@ print("Cao nhất:", max(A))
 <<9.5
 <<8
 ```
+== [Thực hành] Nhập danh sách tên các bạn
+```
+n = int(input("Số bạn: "))
+lop = []
+for i in range(n):
+    ten = input("Tên bạn thứ " + str(i + 1) + ": ")
+    lop.append(ten)
+print("Lớp có:", lop)
+<<3
+<<An
+<<Bình
+<<Chi
+```
+N i bắt đầu từ 0, nên lời nhắc viết i + 1 để đếm từ 1 cho tự nhiên.
 ? A = [3, 6, 9]. A[1] là gì?
 a 6
 a 3
@@ -461,6 +863,12 @@ a 3
 a 0
 a None
 E Chỉ có các chỉ số 0, 1, 2. Không có ngăn số 3.
+?? Các câu sau đúng hay sai?
+s Các phần tử của danh sách phải cùng một kiểu.
+d Sau append(), danh sách dài thêm 1.
+d A[-1] là phần tử cuối cùng.
+s del A[1] xoá phần tử đầu tiên.
+E Danh sách trộn được nhiều kiểu. Phần tử đầu tiên là A[0], nên muốn xoá nó thì viết del A[0].
 == [Vận dụng] Tự tìm số lớn nhất
 > Không dùng max(). Coi số đầu tiên là lớn nhất, rồi so với từng số còn lại.
 ```
@@ -471,10 +879,20 @@ for i in range(1, len(A)):
         lon = A[i]
 print("Lớn nhất:", lon)
 ```
+== [Vận dụng] Nhiệt độ trung bình trong tuần {temp}
+```
+nhiet = [31, 32.5, 33, 30, 29.5, 31, 32]
+tb = sum(nhiet) / len(nhiet)
+print("Trung bình:", round(tb, 1))
+for i in range(len(nhiet)):
+    if nhiet[i] > tb:
+        print("Ngày", i + 1, "nóng hơn trung bình")
+```
 R Danh sách viết trong ngoặc vuông: A = [8, 9, 7].
 R Chỉ số đi từ 0 đến len(A) − 1.
 R append() thêm vào cuối, del xoá theo chỉ số.
-# 23|Một số lệnh làm việc với dữ liệu danh sách|sort|LEN|Trong danh sách 1000 tên, làm sao biết ngay có tên em hay không?
+R len() đếm, sum() cộng, max() và min() tìm lớn nhất, nhỏ nhất.
+# 23|Một số lệnh làm việc với dữ liệu danh sách|sort|nv-chi+sort+search+plus+list|Trong danh sách 1000 tên, làm sao biết ngay có tên em hay không?
 G Kiểm tra được phần tử bằng in
 G Dùng được insert, remove, clear
 G Lọc được danh sách theo điều kiện
@@ -490,6 +908,9 @@ for ten in lop:
     print("Chào", ten)
 ```
 N in còn giúp for đi qua từng phần tử, không cần chỉ số.
+== Hai cách duyệt danh sách
+< [hash] Theo chỉ số :: Viết: for i in range(len(A)) ;; Lấy phần tử bằng A[i] ;; Dùng khi cần biết vị trí, hoặc cần sửa phần tử
+< [apple] Theo phần tử :: Viết: for x in A ;; x chính là phần tử ;; Ngắn gọn, dùng khi chỉ cần xem giá trị
 == Năm lệnh hay dùng
 | Lệnh | Làm gì
 | A.append(x) | Thêm x vào cuối
@@ -497,6 +918,13 @@ N in còn giúp for đi qua từng phần tử, không cần chỉ số.
 | A.remove(x) | Xoá phần tử đầu tiên bằng x
 | A.clear() | Xoá sạch danh sách
 | A.sort() | Xếp từ nhỏ đến lớn
+== insert() chèn vào đâu?
+> Mỗi dòng đều bắt đầu từ A = [1, 2, 6, 10].
+| Lệnh | A trở thành | Vị trí
+| A.insert(0, 9) | [9, 1, 2, 6, 10] | Đầu danh sách
+| A.insert(2, 5) | [1, 2, 5, 6, 10] | Trước số 6
+| A.insert(-1, 8) | [1, 2, 6, 8, 10] | Trước phần tử cuối
+| A.insert(100, 7) | [1, 2, 6, 10, 7] | Vượt quá thì vào cuối
 == [Hoạt động] Danh sách đổi thế nào sau từng lệnh?
 > Đoán trước, rồi bấm **Từng dòng** để kiểm tra.
 ```
@@ -510,6 +938,25 @@ print(A)
 == del hay remove?
 < [hash] del A[k] :: Xoá theo **vị trí** ;; Ví dụ: del A[0] xoá phần tử đầu
 < [search] A.remove(x) :: Xoá theo **giá trị** ;; Ví dụ: A.remove(5) xoá số 5 đầu tiên ;; Không có thì báo lỗi, nên kiểm tra bằng in trước
+== Xoá trong lúc duyệt dễ bị sót
+> Muốn xoá hết số âm trong A.
+```fix
+A = [-1, -2, 3]
+for x in A:
+    if x < 0:
+        A.remove(x)
+print(A)
+---
+A = [-1, -2, 3]
+i = 0
+while i < len(A):
+    if A[i] < 0:
+        del A[i]
+    else:
+        i = i + 1
+print(A)
+```
+= Xoá −1 thì −2 dồn lên chỗ trống, for bước tiếp nên bỏ sót nó.
 == [Thực hành] Lọc các điểm từ 8 trở lên
 ```
 A = [5, 9, 8, 7.5, 10]
@@ -519,6 +966,35 @@ for x in A:
         gioi.append(x)
 print(gioi)
 ```
+== [Thực hành] In danh sách theo thứ tự ngược
+> Mỗi tên mới được chèn vào đầu, nên người nhập sau sẽ đứng trước.
+```
+n = int(input("Số bạn: "))
+lop = []
+for i in range(n):
+    ten = input("Tên: ")
+    lop.insert(0, ten)
+for ten in lop:
+    print(ten)
+<<3
+<<An
+<<Bình
+<<Chi
+```
+== [Thực hành] Tìm bộ ba 1, 2, 3 liền nhau
+```
+A = [0, 4, 1, 2, 3, 8, 1, 2]
+vt = -1
+for i in range(len(A) - 2):
+    if A[i] == 1 and A[i+1] == 2 and A[i+2] == 3:
+        vt = i
+        break
+if vt >= 0:
+    print("Thấy ở vị trí", vt)
+else:
+    print("Không tìm thấy")
+```
+N vt = -1 nghĩa là “chưa thấy”, vì không có vị trí nào là số âm khi đếm từ đầu.
 ? A = [2, 5, 2]. Sau A.remove(2), A là gì?
 a [5, 2]
 a [2, 5]
@@ -531,6 +1007,12 @@ a A.append("X")
 a A.insert("X")
 a A[0].add("X")
 E Vị trí đầu tiên là 0.
+?? Cho A = ["0", "1", "10"]. Đúng hay sai?
+s 1 in A cho kết quả True.
+d "10" in A cho kết quả True.
+d Sau A.clear() thì len(A) bằng 0.
+s A.remove("5") bỏ qua, không báo lỗi.
+E 1 là số, còn trong A là chữ "1". Xoá thứ không có thì Python báo ValueError.
 == [Vận dụng] Dãy Fibonacci
 > Mỗi số bằng tổng hai số đứng trước: 0, 1, 1, 2, 3, 5, ...
 ```
@@ -541,16 +1023,32 @@ while len(F) < n:
 print(F)
 <<8
 ```
+== [Vận dụng] Có mấy loại xe đi qua? {car}
+> Camera ghi mã loại xe. Hãy đếm số loại khác nhau.
+```
+xe = [2, 4, 2, 5, 4, 4, 5, 2]
+loai = []
+for x in xe:
+    if x not in loai:
+        loai.append(x)
+print("Có", len(loai), "loại:", loai)
+```
 R in dùng để kiểm tra và để duyệt danh sách.
 R insert chèn theo vị trí, remove xoá theo giá trị.
 R Lọc: tạo danh sách rỗng, gặp cái cần thì append.
-# 24|Xâu kí tự|text|XAU|Tên em có bao nhiêu kí tự, tính cả dấu cách?
+R Tìm vị trí cần chỉ số thì dùng range(len(A)), chỉ xem giá trị thì dùng for x in A.
+# 24|Xâu kí tự|text|nv-hijab+text+link+id+quote|Tên em có bao nhiêu kí tự, tính cả dấu cách?
 G Hiểu xâu là một dãy kí tự
 G Lấy được một kí tự hoặc một đoạn của xâu
 G Đếm được kí tự trong xâu
 == [Khởi động] Đếm tên của em {id}
 ! Viết họ tên em ra giấy rồi đếm: có bao nhiêu kí tự, kể cả dấu cách?
 = Python đếm giúp em bằng len(). Dấu cách cũng là một kí tự.
+== Ba cách viết một xâu
+* [quote] Nháy kép :: "Tin học 10" là cách hay dùng nhất.
+* [text] Nháy đơn :: 'Hoa học trò' cũng cho kết quả y như vậy.
+* [doc] Ba nháy kép :: Viết được nhiều dòng, xuống dòng ngay trong xâu.
+N Trong xâu có sẵn dấu nháy kép thì bọc bên ngoài bằng nháy đơn. Xâu rỗng viết là "".
 == Xâu cũng có số thứ tự
 ```
 s = "Tin học 10"
@@ -559,9 +1057,24 @@ print(s[0])
 print(s[-1])
 ```
 N Giống danh sách: chỉ số bắt đầu từ 0, chỉ số −1 là kí tự cuối.
+== Nhìn xâu như một dãy ô
+> s = "Tin học" có 7 kí tự.
+| Chỉ số | 0 | 1 | 2 | 3 | 4 | 5 | 6
+| Kí tự | T | i | n | cách | h | ọ | c
+| Đếm từ cuối | −7 | −6 | −5 | −4 | −3 | −2 | −1
+N Chữ có dấu như ọ, ễ, ư đều tính là **một** kí tự.
 == [Hoạt động] Cắt một đoạn của xâu
 > s[a:b] lấy từ vị trí a đến trước vị trí b. Kéo để thử.
 @ slice
+== Các kiểu cắt hay dùng
+> Với s = "Tin học 10".
+| Cách viết | Kết quả | Nghĩa là
+| s[0:3] | "Tin" | Từ 0 đến 2
+| s[:3] | "Tin" | Ba kí tự đầu
+| s[4:7] | "học" | Từ 4 đến 6
+| s[8:] | "10" | Từ 8 đến hết
+| s[-2:] | "10" | Hai kí tự cuối
+N Lấy a, không lấy b. Vì vậy số kí tự lấy ra bằng b trừ a.
 == Đi qua từng kí tự
 ```
 s = "ABC"
@@ -585,6 +1098,29 @@ N Dòng cuối báo lỗi. Muốn đổi chữ thì phải tạo xâu mới như
 | Đếm bằng len() | Được | Được
 | Kiểm tra bằng in | Được | Được
 | Sửa từng phần tử | Được | Không được
+== Từ khoá in có hai công dụng
+< [search] Để kiểm tra :: "học" in "Tin học" cho True ;; Phân biệt chữ hoa, chữ thường ;; Hay dùng sau if
+< [loop] Để duyệt :: for kt in "Tin": lấy T, i, n ;; Mỗi vòng được một kí tự ;; Luôn đi cùng for
+== [Thực hành] Nhiệm vụ 1. Viết lại ngày tháng {calendar}
+> Nhập dạng dd/mm/yyyy, in ra bằng lời.
+```
+s = input("Ngày: ")
+ngay = s[0:2]
+thang = s[3:5]
+nam = s[6:]
+print("Ngày", ngay, "tháng", thang, "năm", nam)
+<<20/11/2026
+```
+== [Thực hành] Nhiệm vụ 2. Chèn chữ vào giữa
+```
+s1 = "RẤT "
+s2 = "Python vui"
+k = s2.find("vui")
+print(s2[:k] + s1 + s2[k:])
+giua = len(s2) // 2
+print(s2[:giua] + "|" + s2[giua:])
+```
+N Chèn tức là cắt đôi xâu cũ rồi nối ba đoạn lại với nhau.
 ? s = "Python". s[1] là gì?
 a y
 a P
@@ -597,6 +1133,12 @@ a False
 a 2
 a Báo lỗi
 E Trong “Python” có đoạn “th”, nên kết quả là True.
+?? Cho s = "abc". Đúng hay sai?
+d s[0] + s[2] cho kết quả "ac".
+s s[3] cho kết quả "c".
+d "" là xâu có độ dài 0.
+s s[0] = "x" đổi s thành "xbc".
+E Chỉ số lớn nhất của s là 2. Không sửa được từng kí tự, phải viết s = "x" + s[1:].
 == [Vận dụng] Đếm chữ a
 ```
 s = input("Nhập một từ: ")
@@ -623,7 +1165,8 @@ else:
 R Xâu là dãy kí tự, chỉ số bắt đầu từ 0.
 R s[a:b] lấy từ a đến b − 1.
 R Không sửa được từng kí tự, phải tạo xâu mới.
-# 25|Một số lệnh làm việc với xâu kí tự|scissors|CAT|Từ “Nguyễn Thị Mai”, làm sao máy lấy ra đúng tên Mai?
+R in vừa để kiểm tra có mặt, vừa để duyệt từng kí tự.
+# 25|Một số lệnh làm việc với xâu kí tự|scissors|nv-wow+scissors+text+link+search|Từ “Nguyễn Thị Mai”, làm sao máy lấy ra đúng tên Mai?
 G Tìm được một đoạn chữ trong xâu
 G Tách và nối được xâu
 G Nhập được nhiều số trên một dòng
@@ -638,6 +1181,15 @@ print(s.find("Python"))
 print(s.find("Java"))
 ```
 N Tìm thấy thì trả về vị trí. Không thấy thì trả về **−1**.
+== Tìm tiếp từ một vị trí
+> find("ab", k) bắt đầu tìm từ vị trí k trở đi.
+```
+s = "ababab"
+print(s.find("ab"))
+print(s.find("ab", 1))
+print(s.find("ab", 5))
+```
+N find() chỉ báo **vị trí đầu tiên** gặp được. Muốn đếm có mấy lần thì dùng count().
 == split() tách, join() nối
 ```
 ho_ten = "Nguyễn Thị Mai"
@@ -649,6 +1201,14 @@ print("-".join(A))
 == Hai lệnh ngược nhau
 < [scissors] split() :: Từ xâu thành danh sách ;; Không ghi gì thì tách theo dấu cách ;; "20/11".split("/") tách theo dấu gạch chéo
 < [link] join() :: Từ danh sách thành xâu ;; Đứng trước là kí tự dùng để nối ;; " ".join(A) nối bằng dấu cách
+== Hộp đồ nghề xử lí chữ {toolbox}
+| Lệnh | Làm gì | Ví dụ | Kết quả
+| s.upper() | Viết hoa hết | "Tin".upper() | "TIN"
+| s.lower() | Viết thường hết | "TIN".lower() | "tin"
+| s.title() | Hoa chữ đầu mỗi từ | "hà nội".title() | "Hà Nội"
+| s.count(x) | Đếm số lần có x | "banana".count("a") | 3
+| s.replace(a, b) | Thay a bằng b | "a,b".replace(",", " ") | "a b"
+N Các lệnh này trả về xâu **mới**, xâu cũ không đổi. Muốn giữ thì gán lại: s = s.upper().
 == [Thực hành] Nhập nhiều số trên một dòng
 ```
 dong = input("Các số: ")
@@ -658,6 +1218,27 @@ for x in dong.split():
 print("Tổng:", tong)
 <<4 8 15
 ```
+== split() cho ra chữ, chưa phải số
+```fix
+A = "4 8 15".split()
+print(sum(A))
+---
+A = "4 8 15".split()
+B = []
+for x in A:
+    B.append(int(x))
+print(sum(B))
+```
+= split() cho ['4', '8', '15'], toàn là chữ. Phải đổi từng phần tử bằng int() rồi mới cộng.
+== [Thực hành] Tách tên và họ đệm
+```
+s = input("Họ tên: ")
+A = s.split()
+print("Tên:", A[-1])
+print("Họ đệm:", " ".join(A[:-1]))
+<<Lê Hoàng Minh Anh
+```
+N A[:-1] là tất cả các phần tử trừ phần tử cuối.
 == Đổi chữ hoa, chữ thường
 ```
 s = "tin học"
@@ -677,6 +1258,12 @@ a 0
 a False
 a Báo lỗi
 E Không tìm thấy thì find() trả về −1.
+?? Các câu sau đúng hay sai?
+d "2026".find("2") cho kết quả 0.
+s split() biến danh sách thành xâu.
+d "-".join(["a", "b"]) cho kết quả "a-b".
+s Sau s.upper() thì s tự động thành chữ hoa.
+E split() tách xâu thành danh sách, join() làm ngược lại. upper() trả về xâu mới nên phải gán lại.
 == [Vận dụng] Sửa họ tên viết lộn xộn
 > Có người gõ thừa dấu cách và quên viết hoa. Máy sửa giúp.
 ```
@@ -685,14 +1272,26 @@ A = s.split()
 print(" ".join(A).title())
 <<  trần   văn  an
 ```
+== [Vận dụng] Lớp có mấy bạn cùng tên?
+```
+lop = ["Trần Thu Hương", "Lê Văn An", "Vũ Mai Hương"]
+tim = input("Tìm tên: ")
+dem = 0
+for ho_ten in lop:
+    if ho_ten.split()[-1] == tim:
+        dem = dem + 1
+print("Có", dem, "bạn tên", tim)
+<<Hương
+```
 R find() trả về vị trí, không thấy thì trả về −1.
 R split() tách xâu thành danh sách.
 R join() nối danh sách thành xâu.
-# 26|Hàm trong Python|puzzle|DEF|Em đã dùng print(), len(), int(). Em có tự tạo được lệnh của riêng mình không?
+R replace() thay chữ, count() đếm số lần xuất hiện.
+# 26|Hàm trong Python|puzzle|nv-may+puzzle+gear+toolbox+bulb|Em đã dùng print(), len(), int(). Em có tự tạo được lệnh của riêng mình không?
 G Hiểu hàm là gì và vì sao nên dùng
 G Viết và gọi được hàm
 G Phân biệt hàm có return và không có return
-== [Khởi động] Máy ép nước cam {glass}
+== [Khởi động] Máy ép nước cam {boba}
 ! Cho cam vào, máy ép, nước chảy ra. Trong máy có gì, em có cần biết không?
 = Không cần. Chỉ cần biết cho gì vào và nhận được gì. **Hàm** cũng như vậy.
 == Hàm có ba phần
@@ -700,6 +1299,11 @@ G Phân biệt hàm có return và không có return
 + [gear] Xử lí :: Các lệnh trong thân hàm
 + [out] Trả ra :: Kết quả sau return
 N Viết một lần, dùng nhiều lần. Cần sửa thì chỉ sửa một chỗ.
+== Vì sao nên chia thành hàm?
+* [recycle] Đỡ viết lại :: Đoạn lệnh dùng nhiều lần chỉ cần viết một lần.
+* [wrench] Dễ sửa :: Sai ở đâu thì sửa đúng hàm đó.
+* [book] Dễ đọc :: Tên hàm nói luôn nó làm việc gì.
+* [users] Dễ chia việc :: Mỗi bạn trong nhóm viết một hàm.
 == Tự viết một hàm
 ```
 def binh_phuong(x):
@@ -709,6 +1313,13 @@ print(binh_phuong(4))
 print(binh_phuong(3) + 1)
 ```
 N **def** để tạo hàm. Hàm chỉ chạy khi được **gọi tên**.
+== Đọc từng phần của hàm
+| Phần | Ý nghĩa
+| def | Báo cho Python: sắp tạo một hàm mới
+| binh_phuong | Tên hàm, đặt theo quy tắc tên biến
+| (x) | Dữ liệu đưa vào, gọi là tham số
+| : và các dòng thụt vào | Thân hàm, việc cần làm
+| return x * x | Kết quả gửi ra ngoài
 == Hàm không cần trả về gì
 ```
 def chao(ten):
@@ -717,6 +1328,22 @@ def chao(ten):
 chao("Lan")
 chao("Huy")
 ```
+== Hai kiểu hàm
+< [out] Có return :: Tính rồi **trả kết quả** ;; Cất được vào biến: a = binh_phuong(4) ;; Giống len(), int(), max()
+< [horn] Không có return :: Chỉ **làm một việc**, như in ra màn hình ;; Gọi một mình một dòng: chao("Lan") ;; Giống print()
+== Quên return thì nhận về None
+```fix
+def cong(a, b):
+    a + b
+
+print(cong(2, 3))
+---
+def cong(a, b):
+    return a + b
+
+print(cong(2, 3))
+```
+= Hàm có tính nhưng không trả ra. Python cho **None**, nghĩa là “không có gì”.
 == Gặp return là dừng ngay
 ```
 def xep_loai(d):
@@ -732,6 +1359,33 @@ print(xep_loai(3))
 * [swap] Đổi kiểu :: int(), float(), str()
 * [calc] Tính toán :: max(), min(), sum(), round()
 * [list] Đếm, tạo dãy :: len(), range()
+== [Thực hành] Hàm kiểm tra số nguyên tố
+> Số nguyên tố lớn hơn 1, chỉ chia hết cho 1 và chính nó.
+```
+def prime(n):
+    if n < 2:
+        return False
+    k = 2
+    while k < n:
+        if n % k == 0:
+            return False
+        k = k + 1
+    return True
+
+print(prime(7))
+print(prime(9))
+```
+N Gặp ước đầu tiên là return ngay, không phải thử tiếp nên chạy nhanh hơn.
+== [Thực hành] Diện tích tam giác biết ba cạnh {ruler}
+> Công thức Heron: p là nửa chu vi.
+```
+def dien_tich(a, b, c):
+    p = (a + b + c) / 2
+    return (p*(p-a)*(p-b)*(p-c)) ** 0.5
+
+print(dien_tich(3, 4, 5))
+print(dien_tich(6, 8, 10))
+```
 ? Từ khoá nào dùng để tạo hàm?
 a def
 a function
@@ -744,6 +1398,12 @@ a Hàm tự chạy một lần
 a Hàm chạy mãi
 a Python báo lỗi
 E Định nghĩa hàm giống như viết công thức nấu ăn. Phải nấu thì mới có món.
+?? Các câu sau đúng hay sai?
+d Một hàm có thể được gọi nhiều lần.
+s Hàm nào cũng phải có tham số.
+s Hàm nào cũng phải có return.
+d Các dòng sau lệnh return vừa chạy sẽ bị bỏ qua.
+E Hàm có thể không có tham số, như def chao():. Hàm chỉ in ra thì không cần return.
 == [Vận dụng] Hàm đếm chữ số
 > Ví dụ: “0101abc” có 4 chữ số.
 ```
@@ -760,7 +1420,8 @@ print(dem_so("Tin 10"))
 R def tên_hàm(...): rồi thụt lề phần thân.
 R return trả kết quả và kết thúc hàm.
 R Hàm chỉ chạy khi được gọi.
-# 27|Tham số của hàm|swap|SUM|Cùng một hàm tính diện tích, sao dùng được cho mọi hình chữ nhật?
+R Quên return thì kết quả nhận được là None.
+# 27|Tham số của hàm|swap|nv-nghi+swap+rect+ruler+in|Cùng một hàm tính diện tích, sao dùng được cho mọi hình chữ nhật?
 G Phân biệt tham số và đối số
 G Truyền được dữ liệu vào hàm
 G Chia được bài toán thành nhiều hàm nhỏ
@@ -780,6 +1441,14 @@ a = 4
 print(dien_tich(a, a))
 ```
 N 5 vào dai, 3 vào rong. Thiếu hoặc thừa đối số thì Python báo lỗi.
+== Ba lỗi hay gặp khi gọi hàm
+> Cho hàm def dien_tich(dai, rong).
+| Lời gọi | Chuyện gì xảy ra | Mã lỗi
+| dien_tich(5) | Thiếu một đối số | TypeError
+| dien_tich(5, 3, 2) | Thừa một đối số | TypeError
+| dien_tich(m, 3) | m chưa có giá trị | NameError
+| dien_tich(3, 5) | Vẫn chạy, 3 vào dai, 5 vào rong | Không lỗi
+N Số đối số phải bằng số tham số, và đặt đúng thứ tự.
 == Truyền chữ cũng được
 ```
 def viet_ten(ho_ten, c):
@@ -789,6 +1458,19 @@ def viet_ten(ho_ten, c):
 
 print(viet_ten("Lê Hoa", 0))
 print(viet_ten("Lê Hoa", 1))
+```
+== Truyền cả danh sách vào hàm
+> Tính tổng các số dương. Một hàm dùng cho hai dãy khác nhau.
+```
+def tong_duong(A):
+    S = 0
+    for x in A:
+        if x > 0:
+            S = S + x
+    return S
+
+print(tong_duong([0, 2, -1, 5, 10, -3]))
+print(tong_duong([1, -10, 8, 2, -5]))
 ```
 == [Thực hành] Chia bài toán thành hàm nhỏ
 > In các số nguyên tố nhỏ hơn 8. Phần khó nằm gọn trong hàm.
@@ -805,6 +1487,22 @@ for i in range(2, 8):
     if nguyen_to(i):
         print(i, end=" ")
 ```
+== [Thực hành] Hàm đếm số từ
+> Tham số sep cho biết các từ cách nhau bằng gì.
+```
+def dem_tu(cau, sep):
+    return len(cau.split(sep))
+
+print(dem_tu("Mùa thu lịch sử", " "))
+print(dem_tu("20/11/2026", "/"))
+print(dem_tu("táo,cam,xoài", ","))
+```
+== Làm nhóm: mỗi bạn một hàm {users}
++ [ask] Chia việc :: Bài toán lớn gồm những việc nhỏ nào?
++ [label] Thống nhất :: Tên hàm, tham số, giá trị trả về
++ [code] Viết riêng :: Mỗi bạn viết và thử một hàm
++ [puzzle] Ghép lại :: Chương trình chính chỉ còn gọi hàm
+N Thống nhất trước tên hàm và tham số thì khi ghép lại không bị lệch.
 ? Hàm f(a, b) được gọi bằng f(2). Chuyện gì xảy ra?
 a Báo lỗi vì thiếu đối số
 a b nhận giá trị 0
@@ -817,6 +1515,12 @@ a 7
 a 13
 a 30
 E x nhận 3, y nhận 10. Vậy 3 − 10 = −7.
+?? Cho def f(a, b, c). Đúng hay sai?
+d a, b, c là các tham số.
+s f(1, 2) chạy bình thường, c tự nhận 0.
+d f(1, 2, 3) truyền vào ba đối số.
+s Đối số chỉ được là số, không được là biến.
+E Hàm cần đủ ba đối số. Đối số có thể là số, chữ, danh sách, biến đã có giá trị hoặc cả biểu thức.
 == [Vận dụng] Hàm trộn hai xâu
 > Lấy lần lượt từng chữ của hai xâu. Xâu nào dài hơn thì nối phần thừa vào cuối.
 ```
@@ -829,10 +1533,23 @@ def merge_str(s1, s2):
 
 print(merge_str("ABCDE", "123"))
 ```
+== [Vận dụng] Hàm tính tiền trà sữa {boba}
+> Một ly 30 nghìn, mỗi phần trân châu thêm 5 nghìn. Mua từ 4 ly thì giảm 10%.
+```
+def tien(so_ly, tran_chau):
+    t = so_ly * 30 + tran_chau * 5
+    if so_ly >= 4:
+        t = t * 0.9
+    return t
+
+print(tien(1, 1), "nghìn")
+print(tien(4, 2), "nghìn")
+```
 R Tham số là chỗ trống, đối số là giá trị điền vào.
 R Đối số vào tham số theo đúng thứ tự.
 R Chia nhỏ thành nhiều hàm thì dễ đọc, dễ sửa.
-# 28|Phạm vi của biến|house|LOC|Lớp em có bạn An, lớp bên cũng có bạn An. Máy tính phân biệt hai “An” thế nào?
+R Thiếu hoặc thừa đối số thì Python báo TypeError.
+# 28|Phạm vi của biến|house|nv-khoanh+house+building+school+box|Lớp em có bạn An, lớp bên cũng có bạn An. Máy tính phân biệt hai “An” thế nào?
 G Phân biệt biến trong hàm và ngoài hàm
 G Đoán được giá trị của biến sau khi gọi hàm
 G Biết khi nào mới cần global
@@ -850,6 +1567,21 @@ print("Ngoài hàm:", x)
 == Hai biến cùng tên, hai nơi khác nhau
 < [house] Biến cục bộ :: Tạo ra **trong hàm** ;; Chỉ dùng được trong hàm đó ;; Hàm chạy xong là mất
 < [globe] Biến toàn cục :: Tạo ra **ngoài hàm** ;; Hàm nào cũng đọc được ;; Còn đến khi chương trình kết thúc
+== [Hoạt động] Đoán giá trị của a và b
+> Trong hàm, a và b bị thay đổi. Ra khỏi hàm thì sao?
+```
+def f(a, b):
+    a = a * 2
+    b = a + b
+    print("Trong hàm:", a, b)
+    return a + b
+
+a = 1
+b = 2
+print("Kết quả:", f(a, b))
+print("Ngoài hàm:", a, b)
+```
+= Bên ngoài a vẫn là 1, b vẫn là 2. Hàm chỉ làm việc trên bản riêng của nó.
 == Hàm đọc được biến bên ngoài
 ```
 ve = 20
@@ -860,6 +1592,22 @@ def tien_ve(so_nguoi):
 print(tien_ve(3), "nghìn đồng")
 ```
 N Chỉ **đọc** thì được. Gán lại trong hàm thì Python tạo ra biến mới của riêng hàm đó.
+== Dùng biến của hàm ở bên ngoài
+```fix
+def tinh():
+    kq = 5 * 5
+
+tinh()
+print(kq)
+---
+def tinh():
+    kq = 5 * 5
+    return kq
+
+a = tinh()
+print(a)
+```
+= kq mất khi hàm chạy xong nên báo **NameError**. Muốn lấy ra thì dùng return.
 == Muốn đổi biến bên ngoài thì dùng global
 ```
 dem = 0
@@ -872,6 +1620,40 @@ them()
 print(dem)
 ```
 N Ít dùng global thôi. Cách tốt hơn là truyền vào bằng tham số và trả ra bằng return.
+== Tóm tắt trong một bảng
+> Ngoài hàm có x = 5. Trong hàm em viết:
+| Trong hàm | x bên ngoài sau khi gọi hàm
+| print(x) | Vẫn là 5, hàm chỉ đọc
+| x = 100 | Vẫn là 5, hàm tạo biến x riêng
+| global x rồi x = 100 | Thành 100
+== [Thực hành] Hàm lọc danh sách
+> Giữ lại những số lớn hơn hoặc bằng x. Danh sách B chỉ sống trong hàm, phải return mới lấy ra được.
+```
+def loc(A, x):
+    B = []
+    for k in A:
+        if k >= x:
+            B.append(k)
+    return B
+
+diem = [5, 9, 7.5, 8, 3]
+print(loc(diem, 8))
+print(loc(diem, 5))
+```
+== [Thực hành] Mỗi việc một hàm
+> Tách riêng số dương và số âm của một dãy.
+```
+def duong(A):
+    return [x for x in A if x > 0]
+
+def am(A):
+    return [x for x in A if x < 0]
+
+A = [2, 5, -9, 6, -7]
+print("Dương:", duong(A))
+print("Âm:", am(A))
+```
+N Viết gọn: [x for x in A if x > 0] giống như tạo danh sách rỗng, duyệt A, gặp số dương thì append.
 ? y chỉ được gán bên trong hàm. Gọi print(y) ở ngoài thì sao?
 a Báo lỗi NameError
 a In ra 0
@@ -884,6 +1666,12 @@ a Viết hoa tên biến
 a Gọi hàm hai lần
 a Không có cách nào
 E Không ghi global thì lệnh gán chỉ tạo ra biến riêng của hàm.
+?? Các câu sau đúng hay sai?
+d Hai hàm khác nhau có thể có biến cùng tên.
+s Biến tạo trong hàm dùng được ở mọi nơi.
+d Hàm đọc được giá trị biến toàn cục mà không cần global.
+s Càng dùng nhiều global thì chương trình càng dễ sửa.
+E Biến cục bộ chỉ sống trong hàm của nó. Nhiều global làm khó biết biến bị đổi ở đâu.
 == [Vận dụng] Trả về hai kết quả cùng lúc
 > Không cần global, hàm vẫn đưa ra được nhiều kết quả.
 ```
@@ -894,10 +1682,23 @@ cao, thap = lon_nho([7, 9, 4])
 print("Cao nhất:", cao)
 print("Thấp nhất:", thap)
 ```
+== [Vận dụng] Hàm viết tắt tên {id}
+> “Nguyễn Thị Mai” thành “NTM”.
+```
+def viet_tat(ho_ten):
+    kq = ""
+    for tu in ho_ten.split():
+        kq = kq + tu[0].upper()
+    return kq
+
+print(viet_tat("Nguyễn Thị Mai"))
+print(viet_tat("trần bình an"))
+```
 R Biến tạo trong hàm chỉ dùng được trong hàm.
 R Hàm đọc được biến bên ngoài, muốn đổi phải ghi global.
 R Nên dùng tham số và return hơn là global.
-# 29|Nhận biết lỗi chương trình|bug|BUG|Chương trình chạy trơn tru nhưng kết quả sai. Đó có phải là lỗi không?
+R return trả về được nhiều giá trị, cách nhau bằng dấu phẩy.
+# 29|Nhận biết lỗi chương trình|bug|nv-gian+bug+warn+laptop+cross|Chương trình chạy trơn tru nhưng kết quả sai. Đó có phải là lỗi không?
 G Phân biệt được ba loại lỗi
 G Đọc được thông báo lỗi của Python
 G Nhận ra các mã lỗi hay gặp
@@ -905,9 +1706,16 @@ G Nhận ra các mã lỗi hay gặp
 ! “Em ăn cơm bằng chiếc xe đạp.” Câu này đúng ngữ pháp. Vậy nó sai ở đâu?
 = Sai về **ý nghĩa**. Chương trình cũng vậy: viết đúng luật vẫn có thể cho kết quả sai.
 == Ba loại lỗi
-* [cross] Lỗi cú pháp :: Viết sai luật. Chương trình không chạy.
-* [warn] Lỗi ngoại lệ :: Đang chạy thì gặp sự cố rồi dừng.
-* [search] Lỗi ngữ nghĩa :: Chạy hết nhưng kết quả sai. Khó tìm nhất.
+* [cross] Lỗi cú pháp :: Viết sai luật. Chương trình không chạy. Dễ tìm nhất.
+* [warn] Lỗi ngoại lệ :: Đang chạy thì gặp sự cố rồi dừng. Có mã lỗi để đọc.
+* [search] Lỗi lôgic :: Chạy hết nhưng kết quả sai. Khó tìm nhất.
+N Lỗi ngoại lệ còn gọi là lỗi Runtime. Lỗi lôgic còn gọi là lỗi ngữ nghĩa.
+== Bốn tình huống thường gặp
+| Em làm gì? | Máy phản ứng | Loại lỗi
+| Viết while True print("Hello") | Báo SyntaxError, chưa chạy | Cú pháp
+| Nhập 1.5 vào int(input()) | Dừng, báo ValueError | Ngoại lệ
+| Gọi A[4] khi A có 4 phần tử | Dừng, báo IndexError | Ngoại lệ
+| Dùng range(3) để cộng 1 + 2 + 3 | In ra 3, không báo gì | Lôgic
 == Lỗi cú pháp: viết sai luật
 ```fix
 if x > 3
@@ -926,7 +1734,14 @@ print(a / b)
 print("Kết thúc")
 ```
 N Đọc thông báo từ **dòng cuối**: ZeroDivisionError là chia cho 0.
-== Lỗi ngữ nghĩa: máy không báo gì
+== Đọc thông báo lỗi như thám tử {spy}
+| Dòng máy in ra | Cho em biết
+| Traceback (most recent call last): | Bắt đầu bản tường trình
+| File "bai.py", line 3 | Lỗi nằm ở dòng số 3
+| print(A[i]) | Câu lệnh gây ra lỗi
+| IndexError: list index out of range | Loại lỗi và lí do
+N Đọc từ **dưới lên**: xem loại lỗi trước, rồi tìm số dòng.
+== Lỗi lôgic: máy không báo gì
 ```
 a = 6
 b = 8
@@ -941,6 +1756,25 @@ N Trung bình phải là 7. Máy chia trước, cộng sau. Sửa thành **(a + 
 | ValueError | Giá trị không đổi được | int("abc")
 | IndexError | Chỉ số vượt quá | A[10]
 | ZeroDivisionError | Chia cho 0 | 5 / 0
+| IndentationError | Thụt lề không đúng | Quên thụt sau if
+== [Hoạt động] Ghép lệnh với mã lỗi
+> Mỗi lệnh gây ra lỗi gì? Bàn với bạn bên cạnh trong 2 phút.
+* [=1] A[1.5] :: A là một danh sách
+* [=2] int("abc") :: Đổi chữ thành số
+* [=3] "10" * 3.5 :: Lặp chữ 3 lần rưỡi
+* [=4] 12 + x(10) :: Chưa có hàm x
+= 1 là TypeError. 2 là ValueError. 3 là TypeError. 4 là NameError.
+== [Thực hành] Chương trình này lỗi khi nào?
+```
+s = input("Nhập m n: ").split()
+m = int(s[0])
+n = int(s[1])
+print("Tổng:", m + n)
+print("Thương:", m / n)
+<<8 2
+```
+! Nhập gì thì chương trình bị dừng?
+= Nhập n bằng 0 thì ZeroDivisionError. Nhập chữ thì ValueError. Chỉ nhập một số thì IndexError.
 ? int("mười") gây ra lỗi nào?
 a ValueError
 a SyntaxError
@@ -953,21 +1787,31 @@ a NameError
 a IndexError
 a Không có lỗi
 E Không cộng được chữ với số. Phải đổi về cùng một kiểu.
+?? Các câu sau đúng hay sai?
+d Chương trình có lỗi cú pháp thì không chạy dòng nào.
+s Chương trình không báo lỗi thì chắc chắn đúng.
+d int("1.5") gây ra ValueError.
+s Lỗi lôgic được Python báo bằng mã LogicError.
+E Lỗi lôgic không có mã lỗi. Phải tự kiểm tra kết quả mới biết.
 == [Vận dụng] Lệnh này có an toàn không?
 > Tính trung bình: **sum(A) / len(A)**. Khi nào lệnh này báo lỗi?
 * [box] A là danh sách rỗng :: len(A) bằng 0 nên chia cho 0.
 * [text] A có phần tử là chữ :: Không cộng được số với chữ.
 = Lần lượt là ZeroDivisionError và TypeError.
-R Ba loại: lỗi cú pháp, lỗi ngoại lệ, lỗi ngữ nghĩa.
+R Ba loại: lỗi cú pháp, lỗi ngoại lệ, lỗi lôgic.
 R Đọc dòng cuối của thông báo để biết loại lỗi.
 R Không báo lỗi chưa chắc đã đúng.
-# 30|Kiểm thử và gỡ lỗi chương trình|search+bug|FIX|Chương trình của em chạy đúng một lần. Đã chắc là đúng chưa?
+# 30|Kiểm thử và gỡ lỗi chương trình|search+bug|nv-hijab+search+bug+wrench+check|Chương trình của em chạy đúng một lần. Đã chắc là đúng chưa?
 G Chọn được bộ dữ liệu để thử chương trình
 G Dùng print() để tìm chỗ sai
 G Sửa được một chương trình có lỗi
 == [Khởi động] Thử giày trước khi mua {steps}
 ! Mua giày, em chỉ đứng im rồi trả tiền, hay đi lại, chạy nhảy thử vài bước?
 = Phải thử nhiều kiểu mới biết có vừa không. Chương trình cũng cần thử nhiều trường hợp.
+== Kiểm thử và gỡ lỗi khác nhau thế nào?
+< [flask] Kiểm thử (test) :: Cho chương trình chạy với dữ liệu biết trước đáp án ;; Mục đích: **phát hiện** có lỗi ;; Ai cũng làm được, kể cả bạn cùng lớp
+< [wrench] Gỡ lỗi (debug) :: Lần theo từng dòng xem sai ở đâu ;; Mục đích: **tìm chỗ sai và sửa** ;; Người viết chương trình làm
+N [bug] **Em có biết?** Bug nghĩa là con bọ. Năm 1947, nhóm của Grace Hopper từng gắp được một con bướm đêm kẹt trong máy tính Harvard Mark II.
 == Nên thử những trường hợp nào?
 > Ví dụ: chương trình tìm số lớn nhất.
 | Loại | Dữ liệu thử | Vì sao
@@ -975,6 +1819,15 @@ G Sửa được một chương trình có lỗi
 | Bằng nhau | 4, 4, 4 | Dễ bị bỏ quên
 | Ở biên | Chỉ có một số | Dãy ngắn nhất
 | Dễ sai | −5, −2, −9 | Toàn số âm
+== [Hoạt động] Viết bộ thử cho bài xếp loại
+> Quy định: từ 8 là Tốt, từ 6.5 là Khá, từ 5 là Đạt, dưới 5 là Chưa đạt.
+| Điểm thử | Phải ra | Thử để làm gì?
+| 9 | Tốt | Trường hợp bình thường
+| 8 và 7.9 | Tốt, Khá | Ngay mốc 8
+| 6.5 và 6.4 | Khá, Đạt | Ngay mốc 6.5
+| 5 và 4.9 | Đạt, Chưa đạt | Ngay mốc 5
+| −1 và 11 | Báo nhập sai | Ngoài khoảng cho phép
+N Lỗi hay trốn ngay ở các mốc, ví dụ viết nhầm > thay cho >=.
 == Lỗi trốn trong số âm
 ```
 A = [-5, -2, -9]
@@ -990,6 +1843,27 @@ N Phải ra −2 mới đúng. Sửa dòng thứ hai thành **lon = A[0]**.
 * [stop] Điểm dừng :: Cho chương trình dừng tại một dòng.
 * [steps] Chạy từng dòng :: Xem biến đổi thế nào.
 * [chat] Kể lại :: Giải thích từng dòng cho bạn nghe.
+== In giá trị trung gian để theo dõi
+> Tìm ước chung lớn nhất bằng cách trừ dần. Thêm một dòng print() để nhìn m, n thay đổi.
+```
+m, n = 20, 16
+k = 0
+while m != n:
+    k = k + 1
+    print("Vòng", k, ":", m, n)
+    if m < n:
+        n = n - m
+    else:
+        m = m - n
+print("Đáp số:", m)
+```
+N Tìm được lỗi rồi thì xoá dòng print() dùng để theo dõi.
+== Dùng điểm dừng (breakpoint)
++ [target] Đặt điểm dừng :: Bấm cạnh số dòng, hiện chấm đỏ
++ [bug] Chạy gỡ lỗi :: Chọn Debug, máy dừng ở chấm đỏ
++ [steps] Đi từng dòng :: Bấm Step để chạy một dòng
++ [eye] Xem biến :: So giá trị thật với giá trị em nghĩ
+N Thonny, PyCharm, Visual Studio Code đều có. Nút **Từng dòng** trên trang này cũng làm việc tương tự.
 == Bốn bước sửa lỗi
 + [loop] Làm lại lỗi :: Dữ liệu nào thì bị sai?
 + [search] Khoanh vùng :: Sai từ dòng nào?
@@ -1006,6 +1880,20 @@ n = int(input("n = "))
 print("Tổng:", m + n)
 ```
 = input() trả về chữ nên dấu + nối hai chữ lại.
+== [Thực hành] Chặn lỗi chia cho 0
+```fix
+a = int(input("a = "))
+b = int(input("b = "))
+print(a / b)
+---
+a = int(input("a = "))
+b = int(input("b = "))
+if b == 0:
+    print("Không chia được cho 0")
+else:
+    print(a / b)
+```
+= Đoán trước dữ liệu xấu và xử lí bằng if thì chương trình không bị dừng giữa chừng.
 ? Chương trình chia a cho b. Nhất định phải thử trường hợp nào?
 a b = 0
 a a = 10, b = 2
@@ -1018,6 +1906,12 @@ a Chắc chắn hết lỗi
 a Chỉ cần thử một lần là đủ
 a Máy sẽ tự báo nếu còn lỗi
 E Thử nhiều giúp ta yên tâm hơn, nhưng không chứng minh được là hết lỗi.
+?? Các câu sau đúng hay sai?
+d Khi thử phải biết trước kết quả đúng là gì.
+s Chỉ cần thử với dữ liệu bình thường là đủ.
+d Đặt print() trong vòng lặp giúp thấy biến thay đổi.
+s Nên sửa nhiều chỗ một lúc cho nhanh.
+E Phải thử cả ở mốc và dữ liệu xấu. Mỗi lần sửa một chỗ thì mới biết chỗ nào làm hết lỗi.
 == [Vận dụng] Chương trình sắp xếp này có hai lỗi
 > Mục tiêu: xếp dãy từ nhỏ đến lớn.
 ```fix
@@ -1040,7 +1934,7 @@ print(A)
 R Thử cả trường hợp bình thường, đặc biệt và ở biên.
 R In giá trị biến ra để tìm chỗ sai.
 R Sửa từng chỗ một, rồi thử lại từ đầu.
-# 31|Thực hành viết chương trình đơn giản|code|RUN|Có đề bài trong tay, em bắt đầu viết chương trình từ đâu?
+# 31|Thực hành viết chương trình đơn giản|code|nv-may+code+pencil+target+boba|Có đề bài trong tay, em bắt đầu viết chương trình từ đâu?
 G Phân tích được đề bài trước khi gõ mã
 G Viết được ba chương trình nhỏ
 G Tự thử được chương trình của mình
@@ -1074,6 +1968,30 @@ print("ƯCLN:", a)
 <<48
 <<18
 ```
+== [Thực hành] Phân tích ra thừa số nguyên tố
+> 100 = 2 × 2 × 5 × 5. Tìm ước nhỏ nhất, chia ra, rồi lặp lại đến khi còn 1.
+```
+n = int(input("n = "))
+m = n
+k = 2
+NT = []
+while m > 1:
+    while m % k != 0:
+        k = k + 1
+    NT.append(k)
+    m = m // k
+print(n, "gồm các thừa số", NT)
+if len(NT) == 1:
+    print(n, "là số nguyên tố")
+<<100
+```
+== Theo dõi từng bước với n = 100
+| Vòng | k | m trước khi chia | NT
+| 1 | 2 | 100 | [2]
+| 2 | 2 | 50 | [2, 2]
+| 3 | 5 | 25 | [2, 2, 5]
+| 4 | 5 | 5 | [2, 2, 5, 5]
+N Sau vòng 4, m bằng 1 nên dừng. Kẻ bảng như thế này là cách hiểu một vòng lặp nhanh nhất.
 == [Thực hành] Bài 3. Thống kê điểm của lớp
 ```
 A = [7, 9, 4, 8, 10, 3]
@@ -1096,6 +2014,12 @@ a 0
 a a % b
 a 1
 E Khi không còn số dư, a chính là ước chung lớn nhất.
+?? Các câu sau đúng hay sai?
+d Nên viết các bước bằng lời trước khi gõ mã.
+s Viết xong toàn bộ rồi mới chạy thử một lần.
+d 37 chỉ có một thừa số nguyên tố là chính nó.
+s delta nhỏ hơn 0 thì phương trình có nghiệm kép.
+E Viết ít, thử ngay thì dễ tìm lỗi. delta nhỏ hơn 0 là vô nghiệm, bằng 0 mới là nghiệm kép.
 == [Vận dụng] Giải phương trình bậc nhất
 > Giải bx + c = 0. Nghiệm là −c : b, nhưng phải xét trường hợp b = 0.
 ```
@@ -1110,6 +2034,28 @@ else:
 <<2
 <<-8
 ```
+== [Vận dụng] Phương trình bậc hai: xét đủ trường hợp
+> Giải ax² + bx + c = 0 với a khác 0. Tính delta = b² − 4ac trước.
+| delta | Số nghiệm | Công thức
+| Lớn hơn 0 | Hai nghiệm phân biệt | (−b ± √delta) : (2a)
+| Bằng 0 | Nghiệm kép | −b : (2a)
+| Nhỏ hơn 0 | Vô nghiệm | Không tính
+N Nếu a = 0 thì đây là phương trình bậc nhất, quay lại bài trước.
+== [Vận dụng] Viết chương trình giải bậc hai
+```
+s = input("a b c: ").split()
+a, b, c = float(s[0]), float(s[1]), float(s[2])
+d = b*b - 4*a*c
+if d > 0:
+    print("x1 =", (-b + d**0.5) / (2*a))
+    print("x2 =", (-b - d**0.5) / (2*a))
+elif d == 0:
+    print("Nghiệm kép x =", -b / (2*a))
+else:
+    print("Vô nghiệm")
+<<1 -3 2
+```
+N Căn bậc hai của d viết là d ** 0.5. Chương trình này cần a khác 0.
 == [Vận dụng] Chọn một thử thách
 * [=1] Dễ :: In bảng cửu chương của số n.
 * [=2] Vừa :: Đếm số từ trong một câu.
@@ -1118,7 +2064,8 @@ else:
 R Hiểu đề, nêu các bước, viết mã, thử lại.
 R Viết từng phần nhỏ và chạy thử ngay.
 R Đặt tên biến có nghĩa để dễ đọc.
-# 32|Ôn tập lập trình Python|trophy|WIN|Em đã đi qua 16 bài Python. Giờ ghép tất cả lại xem làm được gì?
+R Xét đủ các trường hợp đặc biệt: bằng 0, số âm, dãy rỗng.
+# 32|Ôn tập lập trình Python|trophy|nv-wow+trophy+party+snake+medal|Em đã đi qua 16 bài Python. Giờ ghép tất cả lại xem làm được gì?
 G Nhớ lại các lệnh đã học
 G Chọn đúng lệnh cho từng việc
 G Viết được chương trình có hàm và danh sách
@@ -1134,6 +2081,14 @@ G Viết được chương trình có hàm và danh sách
 | Lưu nhiều giá trị | Danh sách | 22, 23
 | Xử lí chữ | split(), join(), find() | 24, 25
 | Dùng lại đoạn mã | Hàm | 26, 27, 28
+== Sáu khung mẫu cần nhớ
+> Quên cú pháp thì mở lại slide này.
+* [branch] Rẽ nhánh :: if điều kiện: ... elif điều kiện: ... else: ...
+* [loop] Lặp biết số lần :: for i in range(n): ...
+* [refresh] Lặp theo điều kiện :: while điều kiện: ... nhớ đổi biến
+* [list] Duyệt danh sách :: for x in A: ...
+* [puzzle] Tạo hàm :: def ten_ham(x): ... return kết quả
+* [keys] Nhập số :: n = int(input("n = "))
 == Bốn lỗi hay gặp nhất
 * [==] Nhầm = với == :: = là gán, == là so sánh.
 * [keys] Quên int() :: input() luôn trả về chữ.
@@ -1161,6 +2116,33 @@ ds = ["Lê Văn Tú", "Trần An", "Phạm Thu Hà"]
 for h in ds:
     print(ten(h))
 ```
+== [Thực hành] Bài 3. Em nặng bao nhiêu trên Mặt Trăng? {moon}
+> Trọng lực trên mỗi hành tinh khác nhau. Trái Đất là 9.8, Mặt Trăng chỉ 1.62.
+```
+ten = ["Mặt Trăng", "Hoả tinh", "Mộc tinh"]
+g = [1.62, 3.711, 24.79]
+P = float(input("Trọng lượng (N): "))
+for i in range(len(ten)):
+    print(ten[i], ":", round(P * g[i] / 9.8, 1), "N")
+<<490
+```
+N 490 N là trọng lượng của người có khối lượng 50 kg trên Trái Đất.
+== [Thực hành] Bài 4. Ngày này có thật không? {calendar}
+```
+thang = [31,28,31,30,31,30,31,31,30,31,30,31]
+def nhuan(n):
+    return n%400 == 0 or (n%4 == 0 and n%100 != 0)
+
+s = input("dd-mm-yyyy: ").split("-")
+d, m, y = int(s[0]), int(s[1]), int(s[2])
+if nhuan(y):
+    thang[1] = 29
+if 1 <= m <= 12 and 1 <= d <= thang[m-1]:
+    print("Hợp lệ")
+else:
+    print("Không có ngày này")
+<<29-02-2026
+```
 ? s = 0, for i in range(3): s = s + i. Cuối cùng s bằng bao nhiêu?
 a 3
 a 6
@@ -1179,18 +2161,37 @@ a def f(x) return x + 1
 a function f(x): x + 1
 a f(x) = x + 1
 E Cần có def, dấu hai chấm và return.
-== [Vận dụng] Hoá đơn tiền điện
-> Giá ví dụ: 50 số đầu giá 1,678 nghìn đồng một số, từ số 51 giá 1,734 nghìn đồng.
+? A = [1, 2, 3]. Sau A.append(4) và del A[0], A là gì?
+a [2, 3, 4]
+a [1, 2, 3, 4]
+a [1, 2, 3]
+a [2, 3]
+E Thêm 4 vào cuối được [1, 2, 3, 4], rồi xoá phần tử đầu tiên.
+?? Ôn nhanh: đúng hay sai?
+d input() luôn trả về chữ.
+s range(1, 5) có số 5.
+d Biến tạo trong hàm không dùng được ở ngoài.
+s "a b".split() cho kết quả "ab".
+E range(1, 5) gồm 1, 2, 3, 4. split() cho danh sách ['a', 'b'].
+== [Vận dụng] Bao nhiêu ngày thì đủ vắc xin? {vaccine}
+> Cần 200 liều, kho có 50. Mỗi ngày xưởng A làm 20 liều, xưởng B làm 35 liều.
 ```
-so = int(input("Số điện: "))
-if so <= 50:
-    tien = so * 1.678
-else:
-    tien = 50 * 1.678 + (so - 50) * 1.734
-print("Tiền điện:", round(tien, 1), "nghìn đồng")
-<<80
+can, co = 200, 50
+a, b = 20, 35
+ngay = 0
+while co < can:
+    co = co + a + b
+    ngay = ngay + 1
+    print("Hết ngày", ngay, "có", co, "liều")
+print("Đủ sau", ngay, "ngày")
 ```
-% Đơn giá trong ví dụ lấy theo bài tập trong bộ slide, không phải biểu giá điện hiện hành. Biểu giá thật có nhiều bậc và thay đổi theo thời gian.
+== [Vận dụng] Dự án nhỏ của nhóm em {rocketman}
+> Chọn một ý tưởng, chia việc, mỗi bạn viết ít nhất một hàm.
+* [quote] Đố vui :: Lưu câu hỏi vào danh sách, chấm điểm người chơi.
+* [money] Sổ thu chi :: Nhập khoản thu, khoản chi, in số tiền còn lại.
+* [chart] Thống kê điểm :: Nhập điểm cả tổ, in trung bình và cao nhất.
+* [key] Kiểm tra mật khẩu :: Đủ 8 kí tự, có chữ hoa và chữ số thì đạt.
+: 20
 R Biết số lần lặp thì for, chưa biết thì while.
 R Nhiều dữ liệu thì dùng danh sách, nhiều lần làm lại thì viết hàm.
 R Viết xong luôn thử vài trường hợp.

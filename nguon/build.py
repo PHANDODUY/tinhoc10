@@ -1,10 +1,10 @@
 """Đọc noi-dung/*.txt, chạy thật các đoạn Python để ghi vết, sinh data.js của trang web và hai bản gộp thành một tệp: ban-mot-tep/index.html, ban-claude/index.html."""
 import sys, re, json, random, pathlib, zipfile, base64, html
-from icons import ICONS
 R = pathlib.Path(__file__).parent
-TOPICS = [[t, "tim"] for t in [
- "Máy tính và xã hội tri thức", "Mạng máy tính và Internet", "Đạo đức, pháp luật và văn hoá trong môi trường số",
- "Ứng dụng tin học", "Giải quyết vấn đề với sự trợ giúp của máy tính", "Hướng nghiệp với tin học", "Giáo dục trí tuệ nhân tạo"]]
+ANH = {f.stem: f for f in sorted((R.parent / "hinh").glob("*.webp"))}  # hình minh hoạ: tên hình là tên tệp
+TOPICS = [  # tên chủ đề, bộ màu trong style.css
+ ["Máy tính và xã hội tri thức", "tim"], ["Mạng máy tính và Internet", "xanh"], ["Đạo đức, pháp luật và văn hoá trong môi trường số", "hong"],
+ ["Ứng dụng tin học", "cam"], ["Giải quyết vấn đề với sự trợ giúp của máy tính", "ngoc"], ["Hướng nghiệp với tin học", "vang"], ["Giáo dục trí tuệ nhân tạo", "man"]]
 
 def trace(src, inputs):
     out, ev, it = [], [], iter(inputs)
@@ -35,8 +35,8 @@ def pair(s):
     a, _, b = s.partition("::"); return [a.strip(), b.strip()]
 
 # ---- Cách viết noi-dung/*.txt (mỗi dòng một ý, xem README) ----
-def ok(p, where):  # tên hình: "disk", "star+star", "=chữ" hoặc "~BIT"
-    assert p[0] == "=" and 1 < len(p) < 14 or p[0] == "~" and re.fullmatch("~[A-Z0-9]{1,3}", p) or all(x in ICONS for x in p.split("+")), (where, p); return p
+def ok(p, where):  # tên hình: "disk", "nv-may+wifi+globe", "=chữ" hoặc "~BIT"
+    assert p[0] == "=" and 1 < len(p) < 14 or p[0] == "~" and re.fullmatch("~[A-Z0-9]{1,3}", p) or all(x in ANH for x in p.split("+")), (where, p); return p
 def hinh(s, where):  # "[hình] phần còn lại"
     m = re.match(r"\[(\S+?)\]\s*", s); assert m, (where, "thiếu [hình]", s); return ok(m[1], where), s[m.end():]
 def dam(s): return re.sub(r"\*\*(\S(?:.*?\S)??)\*\*", "\ue000\\1\ue001", s)  # **đậm**
@@ -64,9 +64,9 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
             m = re.fullmatch(r"== (?:\[(.+?)\] )?(.+?)(?: \{(\S+)\})?", dam(ln)); S = {"t": m[2], "b": []}; L["s"].append(S)
             if m[1]: S["tag"] = m[1]
             if m[3]: S["pic"] = ok(m[3], o)
-        elif c == "#":  # # số|tên|hình|ba kí tự viết bằng bit|câu mở đầu
-            n, ti, g, bit, hook = rest.split("|"); assert re.fullmatch("[A-Z0-9]{3}", bit), o
-            L = {"id": n, "topic": t - 1, "t": ti, "g": ok(g, o), "bit": bit, "hook": hook, "goals": [], "s": [], "recap": []}; lessons.append(L)
+        elif c == "#":  # # số|tên|hình|hình lớn trên bìa|câu mở đầu
+            n, ti, g, canh, hook = rest.split("|")
+            L = {"id": n, "topic": t - 1, "t": ti, "g": ok(g, o), "canh": ok(canh, o), "hook": hook, "goals": [], "s": [], "recap": []}; lessons.append(L)
         elif c == "G": L["goals"].append(rest)
         elif c == "R": L["recap"].append(rest)
         elif ln.startswith("?? "): S = {"tf": {"q": dam(ln[3:]), "v": [], "e": ""}}; L["s"].append(S)
@@ -76,7 +76,8 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
         elif c == "E": (S.get("quiz") or S["tf"])["e"] = rest
         elif c == "%": S["note"] = (S["note"] + "\n" if "note" in S else "") + rest
         elif c == ">": S["b"].append({"k": "lead", "v": rest})
-        elif c == "N": S["b"].append({"k": "note", "v": rest})
+        elif c == "N":  # N [hình] ghi chú, không ghi hình thì là bóng đèn
+            h, x = hinh(rest, o) if rest[0] == "[" else ("", rest); S["b"].append({"k": "note", "v": x, **({"pic": h} if h else {})})
         elif c == "@": S["b"].append({"k": "demo", "v": rest})
         elif c == "!": S["b"].append({"k": "big", "v": rest})
         elif c == "=": S["b"].append({"k": "big", "an": 1, "v": rest})
@@ -103,13 +104,16 @@ for L in lessons:
 assert [l["id"] for l in lessons] == [str(i) for i in range(1, 35)] + [f"AI{i}" for i in range(1, 7)]
 site = R.parent  # trang web nằm ngoài cùng kho mã, GitHub Pages đọc thẳng
 JS = ["data.js", "core.js", "demos.js", "slide.js", "store.js", "python.js", "pptx.js", "present.js", "edit.js", "home.js"]
-data = "window.DATA=" + json.dumps({"topics": TOPICS, "icons": ICONS, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
+def ti(f):  # rộng chia cao của một tệp webp có nền trong
+    b = f.read_bytes(); assert b[12:16] == b"VP8X", f; return round((int.from_bytes(b[24:27], "little") + 1) / (int.from_bytes(b[27:30], "little") + 1), 3)
+data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
 (site / "data.js").write_text(data, "utf8")
 h = (site / "index.html").read_text("utf8")
 for css in ["style.css", "app.css"]:
     h = h.replace(f'<link rel="stylesheet" href="{css}">', "<style>\n" + (site / css).read_text("utf8") + "</style>")
 for js in JS:
     t = (site / js).read_text("utf8"); assert "</script" not in t.lower(), js
+    if js == "data.js": t += "DATA.anh=" + json.dumps({k: "data:image/webp;base64," + base64.b64encode(f.read_bytes()).decode() for k, f in ANH.items()}) + ";\n"  # bản một tệp mang theo mọi hình
     h = h.replace(f'<script src="{js}"></script>', "<script>\n" + t + "</script>")
 assert 'href="app.css"' not in h and '<script src="' not in h
 

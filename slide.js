@@ -14,18 +14,22 @@ const TRACE = new Map(); // vết chạy đã tính sẵn của mọi đoạn m�
 for (const L of lessons) for (const s of L.s) for (const b of s.b || []) if (b.k === "code") TRACE.set(b.src + "\u0000" + (b.in || []).join("\n"), b);
 const tkey = b => b.src + "\u0000" + (b.in || []).join("\n");
 const CHUDE = t => `Chủ đề ${t + 1}: ${topics[t][0]}`, NEN = /^(khởi động|hoạt động|câu hỏi|luyện tập|vận dụng|thực hành)/i; // các nhãn này dùng nền màu
+/* Nhân vật đứng cạnh nội dung: đổi người qua từng slide, chọn nét mặt hợp với loại hoạt động */
+const MA = ["snake", "laptop", "bulb", "code", "rocket", "terminal", "sparkles"];
+const NGUOI = { mo: ["nghi", "wow", "chi", "thac"], doi: ["hoodie+nv-may", "chi+nv-cafe", "ao+nv-hijab", "wow+nv-doc"], hoi: ["thac", "chi", "nghi", "khoanh", "choi", "doc"], ke: ["may", "hijab", "vay", "hoodie", "nghi", "cafe", "ao", "chi"] };
 function fromLesson(L) {
+  let luot = lessons.indexOf(L); const nguoi = (k, h) => { const a = "nv-" + NGUOI[k][luot++ % NGUOI[k].length]; return h ? /nv-/.test(h) ? h : a + "+" + h : a; };
   const id = slug(L), S = [], add = s => S.push({ id: id + "." + S.length, note: "", ...s });
-  add({ k: "cover", cd: L.topic < 6 ? CHUDE(L.topic) : topics[6][0], no: isAI(L) ? "Bài AI " + L.id.slice(2) : label(L), t: L.t, lead: L.hook, pic: "~" + L.bit, cap: "Ba hàng này là ba kí tự viết bằng bit: vòng tròn là 0, vạch là 1. Em đọc được không?", note: `Ba hàng trên bìa là ${[...L.bit].map(c => `${c} (${c.charCodeAt(0).toString(2).padStart(8, "0")})`).join(", ")} trong bảng mã ASCII.` });
-  add({ k: "std", fr: "l", tag: "Mục tiêu", t: "Sau bài này, em sẽ", lead: "", pic: "", b: [{ k: "list", v: L.goals.map((g, i) => [g, "=" + (i + 1)]) }] });
+  add({ k: "cover", cd: L.topic < 6 ? CHUDE(L.topic) : topics[6][0], no: isAI(L) ? "Bài AI " + L.id.slice(2) : label(L), t: L.t, lead: L.hook, pic: L.canh });
+  add({ k: "std", fr: "l", tag: "Mục tiêu", t: "Sau bài này, em sẽ", lead: "", pic: "target", b: [{ k: "list", v: L.goals.map((g, i) => [g, "=" + (i + 1)]) }] });
   for (const s of L.s) {
     const o = { tag: s.tag || (s.quiz || s.tf ? "Luyện tập" : "Khám phá"), note: s.note || "" };
-    if (s.quiz) { add({ ...o, k: "quiz", t: s.quiz.q, o: [...s.quiz.o], a: s.quiz.a, e: s.quiz.e, pic: "" }); continue; }
-    if (s.tf) { add({ ...o, k: "tf", t: s.tf.q, v: copy(s.tf.v), e: s.tf.e, pic: "" }); continue; }
+    if (s.quiz) { add({ ...o, k: "quiz", t: s.quiz.q, o: [...s.quiz.o], a: s.quiz.a, e: s.quiz.e, pic: nguoi("hoi") }); continue; }
+    if (s.tf) { add({ ...o, k: "tf", t: s.tf.q, v: copy(s.tf.v), e: s.tf.e, pic: nguoi("hoi") }); continue; }
     const lead = s.b[0].k === "lead" ? s.b[0].v : "", b = copy(lead ? s.b.slice(1) : s.b);
-    add({ ...o, k: "std", fr: NEN.test(o.tag) ? "t" : "l", t: s.t, lead, pic: b.every(x => /^(big|note|time)$/.test(x.k)) ? s.pic || L.g : "", b });
+    add({ ...o, k: "std", fr: NEN.test(o.tag) ? "t" : "l", t: s.t, lead, pic: b.every(x => /^(big|note|time)$/.test(x.k)) ? nguoi(/^khởi động/i.test(o.tag) ? "mo" : /^(hoạt động|thực hành)/i.test(o.tag) ? "doi" : "ke", s.pic || L.g) : s.pic || (b.every(x => x.k === "table" && x.v.length < 6 || x.k === "big") && b.some(x => x.k === "table") ? nguoi("ke") : b.some(x => /^(code|fix)$/.test(x.k)) ? nguoi("ke", MA[luot % MA.length]) : ""), b });
   }
-  add({ k: "std", fr: "l", tag: "Ghi nhớ", t: "Điều cần nhớ", lead: "", pic: "", b: [{ k: "list", v: L.recap.map(r => [r, "check"]) }] });
+  add({ k: "std", fr: "l", tag: "Ghi nhớ", t: "Điều cần nhớ", lead: "", pic: "pin", b: [{ k: "list", v: L.recap.map(r => [r, "check"]) }] });
   return { id, src: L.id, t: L.t, cls: topics[L.topic][1], dk: 0, lop: "", u: 0, s: S };
 }
 
@@ -35,7 +39,7 @@ const it3 = (n, p) => Array.from({ length: n }, (_, i) => ["", "", Array.isArray
 const std = (t, pic, b, o = {}) => ({ k: "std", fr: "l", tag: "Khám phá", t, lead: "", pic, b, ...o });
 const KIEU = [
   ["Mở bài", [
-    ["Trang bìa", () => ({ k: "cover", cd: "", no: "", t: "", lead: "", pic: "~TIN", cap: "" })],
+    ["Trang bìa", () => ({ k: "cover", cd: "", no: "", t: "", lead: "", pic: "nv-may+book+bulb+star+rocket", cap: "" })],
     ["Mục tiêu bài học", () => std("Sau bài này, em sẽ", "", [{ k: "list", ph: "Viết một mục tiêu", v: [["", "flag"], ["", "flag"], ["", "flag"]] }], { tag: "Mục tiêu" })],
     ["Khởi động", () => std("", "bolt", [{ k: "big", v: "", ph: "Viết câu hỏi mở đầu cho cả lớp" }, { k: "time", v: 3 }], { tag: "Khởi động", fr: "t" })],
     ["Nội dung bài học", () => std("Nội dung bài học", "", [{ k: "list", ph: "Tên phần", v: [["", "=1"], ["", "=2"], ["", "=3"]] }], { tag: "Nội dung" })],
@@ -84,10 +88,10 @@ const coNhap = src => /\binput\s*\(/.test(src);
 const codeLines = src => src.split("\n").map((s, i) => `<div data-n="${i + 1}">${hl(s) || " "}</div>`).join("");
 const F = (tag, p, v, ph = "", { c = "", head, x = "" } = {}) => `<${tag}${c ? ` class="${c}"` : ""} data-f="${p}"${ph ? ` data-ph="${esc(ph)}"` : ""}${x}>${rich(v, head)}</${tag}>`;
 const IMG = (id, x = "") => `<img data-img="${esc(id)}" alt=""${x}>`;
-const P = (spec, p, c, al) => !spec && !c.edit ? "" : `<span class="ip${spec?.[0] === "#" ? " im" : ""}${spec ? "" : " no"}" data-pic="${p}">${!spec ? "" : spec[0] === "#" ? IMG(spec.slice(1)) : picSvg(spec, { al })}</span>`;
+const P = (spec, p, c, al, bx) => !spec && !c.edit ? "" : `<span class="ip${spec?.[0] === "#" ? " im" : ""}${spec ? "" : " no"}" data-pic="${p}"${bx ? ` data-bx="Nền hình"` : ""}>${!spec ? "" : spec[0] === "#" ? IMG(spec.slice(1)) : picSvg(spec, { al })}</span>`;
 const blank = v => Array.isArray(v) ? v.every(blank) : !plain(v).trim();
 const B = {
-  cards: (b, p, c) => `<div class="cards n${c.n(b.v, x => !blank(x.slice(0, 2)))}" data-ls="${p}.v">${b.v.map((x, i) => c.hide(x.slice(0, 2)) ? "" : `<div class="st" data-it="${p}.v.${i}" data-bx="Ý ${i + 1}">${P(x[2], `${p}.v.${i}.2`, c, "xMinYMid")}<div class="tx" data-tx>${F("h3", `${p}.v.${i}.0`, x[0], "Tên ý", { head: 1 })}${F("p", `${p}.v.${i}.1`, x[1], "Giải thích ngắn")}</div></div>`).join("")}</div>`,
+  cards: (b, p, c) => `<div class="cards n${c.n(b.v, x => !blank(x.slice(0, 2)))}" data-ls="${p}.v">${b.v.map((x, i) => c.hide(x.slice(0, 2)) ? "" : `<div class="st" data-it="${p}.v.${i}" data-bx="Ý ${i + 1}">${P(x[2], `${p}.v.${i}.2`, c, "xMidYMid", 1)}<div class="tx" data-tx>${F("h3", `${p}.v.${i}.0`, x[0], "Tên ý", { head: 1 })}${F("p", `${p}.v.${i}.1`, x[1], "Giải thích ngắn")}</div></div>`).join("")}</div>`,
   flow: (b, p, c) => `<div class="flow n${b.v.length}" data-ls="${p}.v">${b.v.map((x, i) => c.hide(x.slice(0, 2)) ? "" : `<div class="st" data-it="${p}.v.${i}" data-bx="Bước ${i + 1}"><div class="tile" data-bx="Hình bước ${i + 1}">${P(x[2], `${p}.v.${i}.2`, c)}</div><div class="tx" data-tx>${F("h3", `${p}.v.${i}.0`, x[0], "Bước " + (i + 1), { head: 1 })}${F("p", `${p}.v.${i}.1`, x[1], "Làm gì ở bước này")}</div></div>`).join("")}</div>`,
   list: (b, p, c) => `<ul class="list" data-ls="${p}.v">${b.v.map((x, i) => c.hide(x[0]) ? "" : `<li class="st" data-it="${p}.v.${i}" data-bx="Ý ${i + 1}">${P(x[1], `${p}.v.${i}.1`, c)}<div class="tx" data-tx="c">${F("p", `${p}.v.${i}.0`, x[0], b.ph || "Viết một ý")}</div></li>`).join("")}</ul>`,
   vs: (b, p, c) => `<div class="vs n${b.v.length}" data-ls="${p}.v">${b.v.map((x, i) => `<div class="st" data-it="${p}.v.${i}" data-bx="Cột ${i + 1}">${P(x[2], `${p}.v.${i}.2`, c, "xMinYMid")}<div class="tx" data-tx>${F("h3", `${p}.v.${i}.0`, x[0], "Bên " + (i + 1), { head: 1 })}<ul data-ls="${p}.v.${i}.1">${x[1].map((l, j) => c.hide(l) ? "" : `<li data-it="${p}.v.${i}.1.${j}">${F("p", `${p}.v.${i}.1.${j}`, l, "Một đặc điểm")}</li>`).join("")}</ul></div></div>`).join("")}</div>`,
@@ -112,29 +116,32 @@ const CHART = {
     l: [[[370, 58], [370, 96]], [[370, 176], [370, 218]], [[200, 286], [155, 286], [155, 374]], [[540, 286], [585, 286], [585, 374]], [[155, 468], [155, 531], [268, 531]], [[585, 468], [585, 531], [472, 531]]], t: [["Đúng", 88, 296], ["Sai", 596, 296]] }
 };
 const SHAPE = { pill: (x, y, w, h) => `M${x + h / 2} ${y}h${w - h}a${h / 2} ${h / 2} 0 0 1 0 ${h}h${h - w}a${h / 2} ${h / 2} 0 0 1 0 ${-h}z`, io: (x, y, w, h) => `M${x + w * .1} ${y}h${w * .9}l${-w * .1} ${h}h${-w * .9}z`, ask: (x, y, w, h) => `M${x + w / 2} ${y}l${w / 2} ${h / 2}l${-w / 2} ${h / 2}l${-w / 2} ${-h / 2}z`, box: (x, y, w, h) => `M${x} ${y}h${w}v${h}h${-w}z` };
+/* Nền: giấy chấm bi, trên đó là một cửa sổ máy tính chứa nội dung. Phần xuất PowerPoint vẽ nền này thành ảnh nền của bố cục. */
+const nenSvg = loai => { const u = "ch" + loai, cham = `<defs><pattern id="${u}" width="24" height="24" patternUnits="userSpaceOnUse"><circle class="ch" cx="4" cy="4" r="1.7"/></pattern></defs><rect class="ng" width="1280" height="720"/><rect width="1280" height="720" fill="url(#${u})"/>`, sao = (x, y, r, c) => `<path class="${c}" d="M${x} ${y - r}Q${x + r * .12} ${y - r * .12} ${x + r} ${y}Q${x + r * .12} ${y + r * .12} ${x} ${y + r}Q${x - r * .12} ${y + r * .12} ${x - r} ${y}Q${x - r * .12} ${y - r * .12} ${x} ${y - r}z"/>`;
+  return `<svg class="nen" viewBox="0 0 1280 720" aria-hidden="true">${cham}${loai === "bia" ? `<circle class="m2 vi" cx="1240" cy="30" r="120"/><circle class="m3 vi" cx="700" cy="742" r="74"/><path class="vi m0" d="M392 690c22-24 44 24 66 0s44 24 66 0s44 24 66 0"/>${sao(668, 112, 34, "m2 vi")}${sao(1216, 610, 26, "m3 vi")}${sao(620, 172, 15, "m4 vi")}` : `<rect class="bo" x="28" y="24" width="1232" height="684" rx="22"/><rect class="cs vi" x="22" y="18" width="1232" height="684" rx="22"/><path class="th vi" d="M22 60V40a22 22 0 0 1 22-22h1188a22 22 0 0 1 22 22v20z"/><circle class="m3 vi" cx="50" cy="39" r="8"/><circle class="m2 vi" cx="76" cy="39" r="8"/><circle class="m4 vi" cx="102" cy="39" r="8"/>`}</svg>`; };
 let dem = 0;
 /* mode: "edit" sửa được, "show" trình chiếu, "thumb" hình nhỏ, "x" để xuất PowerPoint */
 function slideHtml(d, s, mode = "thumb", me = {}) {
   const edit = mode === "edit", ghost = edit || mode === "ghost", hero = !!s.b?.length && s.b.every(b => /^(big|note|time)$/.test(b.k)), c = { edit, show: mode === "show", x: mode === "x", uid: ++dem, hero, hide: v => !ghost && blank(v), n: (a, f) => ghost ? a.length : Math.max(1, a.filter(f).length) };
   if (mode === "ghost") c.edit = false;
-  const std = s.k === "std", frame = std ? s.fr || "l" : "f", art = hero && !!s.pic, pc = `<div class="pic" data-pic="pic">${!s.pic ? "" : s.pic[0] === "#" ? IMG(s.pic.slice(1)) : picSvg(s.pic, { al: std && !art ? "xMaxYMin" : "xMidYMid" })}</div>`;
+  const std = s.k === "std", frame = std ? s.fr || "l" : "f", art = hero && !!s.pic, pc = `<div class="pic" data-pic="pic">${!s.pic ? "" : s.pic[0] === "#" ? IMG(s.pic.slice(1)) : picSvg(s.pic, { san: art || s.k === "cover" || s.k === "sec" })}</div>`;
   const who = [["@gv", me.gv, "Tên giáo viên"], ["@truong", me.truong, "Tên trường"], ["@lop", d.lop, "Lớp"]].filter(x => ghost || !blank(x[1])), tag = c.hide(s.tag) ? "" : `<div class="tg" data-bx="Nhãn"><div class="tx" data-tx="c">${F("p", "tag", s.tag, "Nhãn")}</div></div>`;
   const stt = d.s?.findIndex(x => x.id === s.id) ?? -1, bia = d.s?.[0]?.k === "cover" ? plain(d.s[0].no) : "", chan = stt < 0 || s.k === "cover" || s.k === "sec" ? "" : `<footer class="ft"><span>${esc(["Tin học 10", [bia, plain(d.t)].filter(Boolean).join(". ")].filter(Boolean).join("  ·  "))}</span><b>${stt + 1}</b></footer>`;
   const body = {
-    cover: () => `<div class="cv">${F("p", "cd", s.cd, "Tên chủ đề", { c: "cd" })}<div class="gi">${c.hide(s.no) ? "" : `<div class="no" data-bx="Số bài"><div class="tx" data-tx="c">${F("p", "no", s.no, "Bài số mấy")}</div></div>`}${F("h1", "t", s.t, "Tên bài học", { head: 1 })}${F("p", "lead", s.lead, "Một câu hỏi gợi mở cho học sinh", { c: "hook" })}</div>${who.length ? `<div class="who" data-tx>${who.map(([p, v, ph]) => F("p", p, v, ph)).join("")}</div>` : ""}</div><div class="art" data-bx="Khung hình">${pc}${c.hide(s.cap) ? "" : `<div class="cap" data-tx>${F("p", "cap", s.cap, "Chú thích dưới hình")}</div>`}</div>`,
-    sec: () => `<div class="art" data-bx="Khung hình">${pc}</div><div class="cv"><div class="gi">${F("h1", "t", s.t, "Tên phần", { head: 1 })}${F("p", "lead", s.lead, "Một câu giới thiệu phần này", { c: "hook" })}</div></div>`,
+    cover: () => `<div class="cv">${F("p", "cd", s.cd, "Tên chủ đề", { c: "cd" })}<div class="gi">${c.hide(s.no) ? "" : `<div class="no" data-bx="Số bài"><div class="tx" data-tx="c">${F("p", "no", s.no, "Bài số mấy")}</div></div>`}${F("h1", "t", s.t, "Tên bài học", { head: 1 })}${F("p", "lead", s.lead, "Một câu hỏi gợi mở cho học sinh", { c: "hook" })}</div>${who.length ? `<div class="who" data-tx>${who.map(([p, v, ph]) => F("p", p, v, ph)).join("")}</div>` : ""}</div><div class="art">${pc}${c.hide(s.cap) ? "" : `<div class="cap" data-tx>${F("p", "cap", s.cap, "Chú thích dưới hình")}</div>`}</div>`,
+    sec: () => `<div class="art">${pc}</div><div class="cv"><div class="gi">${F("h1", "t", s.t, "Tên phần", { head: 1 })}${F("p", "lead", s.lead, "Một câu giới thiệu phần này", { c: "hook" })}</div></div>`,
     quiz: () => `<div class="ask">${tag}${F("h2", "t", s.t, "Viết câu hỏi", { head: 1 })}${pc}</div><div class="quiz" data-ls="o">${s.o.map((o, i) => c.hide(o) ? "" : `<div class="opt${s.a === i ? " key" : ""}" data-it="o.${i}" data-bx="Đáp án ${"ABCDEF"[i]}"${c.show ? ' role="button" tabindex="0"' : ""}><b data-ans="${i}">${"abcdef"[i]})</b><div class="tx" data-tx="c">${F("p", "o." + i, o, "Phương án " + "ABCDEF"[i])}</div></div>`).join("")}</div>${c.hide(s.e) ? `<div class="ex" hidden></div>` : `<div class="ex"${c.show ? " hidden" : ""} data-bx="Giải thích"><div class="tx" data-tx="c">${F("p", "e", s.e, "Giải thích vì sao đúng (hiện sau khi trả lời)")}</div></div>`}`,
     tf: () => `<div class="ask">${tag}${F("h2", "t", s.t, "Các câu sau đúng hay sai?", { head: 1 })}${pc}</div><ul class="tf" data-ls="v">${s.v.map((x, i) => c.hide(x[0]) ? "" : `<li class="${x[1] ? "dung" : "sai"}" data-it="v.${i}" data-bx="Câu ${"abcdef"[i]}"><div class="tx" data-tx="c">${F("p", `v.${i}.0`, x[0], "Viết một câu khẳng định")}</div><span class="ds">${c.x ? "" : `<button data-ds="1" class="${x[1] ? "on" : ""}">Đúng</button><button data-ds="0" class="${x[1] ? "" : "on"}">Sai</button>`}</span></li>`).join("")}</ul>${c.hide(s.e) ? `<div class="ex" hidden></div>` : `<div class="ex"${c.show ? " hidden" : ""} data-bx="Giải thích"><div class="tx" data-tx="c">${F("p", "e", s.e, "Giải thích (hiện sau khi trả lời)")}</div></div>`}`,
-    std: () => `<header class="pn">${tag}${F("h2", "t", s.t, "Tiêu đề slide", { head: 1 })}${c.hide(s.lead) ? "" : F("p", "lead", s.lead, "Thêm một dòng dẫn", { c: "lead" })}${art ? "" : pc}</header><div class="bd">${s.b.map((b, i) => B[b.k] ? B[b.k](b, "b." + i, c) : "").join("")}</div>${art ? `<div class="art" data-bx="Khung hình">${pc}</div>` : ""}`
+    std: () => `<header class="pn">${tag}${F("h2", "t", s.t, "Tiêu đề slide", { head: 1 })}${c.hide(s.lead) ? "" : F("p", "lead", s.lead, "Thêm một dòng dẫn", { c: "lead" })}${art ? "" : pc}</header><div class="bd">${s.b.map((b, i) => B[b.k] ? B[b.k](b, "b." + i, c) : "").join("")}</div>${art ? `<div class="art">${pc}</div>` : ""}`
   };
-  return `<section class="s ${d.cls} k-${s.k} f-${frame}${art ? " coart" : ""}${std && !art && s.pic ? " cohinh" : ""}${d.dk ? " dk" : ""} m-${mode}" data-sid="${esc(s.id)}" style="--z:${s.z || 1}">${(body[s.k] || body.std)()}${chan}</section>`;
+  return `<section class="s ${d.cls} k-${s.k} f-${frame}${art ? " coart" : ""}${std && !art && s.pic ? " cohinh" : ""}${d.dk ? " dk" : ""} m-${mode}" data-sid="${esc(s.id)}" style="--z:${s.z || 1}">${nenSvg(s.k === "cover" || s.k === "sec" ? "bia" : frame)}${(body[s.k] || body.std)()}${chan}</section>`;
 }
 /* Dựng slide vào một phần tử, gắn hình minh hoạ, ảnh, rồi cho chữ vừa khung */
 function mount(box, d, s, mode, me) { box.innerHTML = slideHtml(d, s, mode, me); const el = box.firstElementChild; $$("[data-demo]", el).forEach(x => DEMOS[x.dataset.demo]?.(x)); $$("[data-img]", el).forEach(i => Img.into(i)); fit(el); return el; }
 
 /* ---- Cho chữ vừa khung ----
    Mỗi vùng có một hệ số cỡ chữ. Bắt đầu từ cỡ thiết kế nhân với cỡ người dùng chọn, tìm số lớn nhất không bị tràn. */
-const tran = (...els) => els.some(e => e && (e.scrollHeight > e.clientHeight + 1 || e.scrollWidth > e.clientWidth + 1));
+const tran = (...els) => els.some(e => e && (e.scrollHeight > e.clientHeight + 1 || e.scrollWidth > e.clientWidth + 1 && !e.matches(".hero")));
 const lot = e => { if (!e) return false; const g = getComputedStyle(e), day = e.clientHeight - parseFloat(g.paddingBottom) + 1, ben = e.clientWidth - parseFloat(g.paddingRight) + 1; for (const c of e.children) if (c.offsetHeight && c.nodeName !== "svg" && c.nodeName !== "FOOTER" && !c.matches(".pic") && (c.offsetTop + c.offsetHeight > day || c.offsetLeft + c.offsetWidth > ben || tran(c))) return true; return false; }; // có con nào lấn ra ngoài lề không
 function vua(el, name, lo, hi, over) { const put = v => el.style.setProperty(name, v.toFixed(3)); put(hi); if (!over()) return hi; put(lo); if (over()) return 0; let a = lo, b = hi; for (let i = 0; i < 6; i++) { const m = (a + b) / 2; put(m); over() ? b = m : a = m; } put(a); return a; }
 function fit(el) {

@@ -28,7 +28,8 @@ const App = (() => {
 
   /* ---- Danh sách bài ---- */
   const hay = new Map(lessons.map(L => [slug(L), bare([label(L), L.t, L.hook, ...L.goals, ...L.s.map(s => s.t || (s.quiz || s.tf).q)].join(" "))])), nho = L => isAI(L) ? "Bài " + L.id.slice(2) : "Bài " + L.id;
-  dsMau.innerHTML = topics.map(([t], i) => { const g = lessons.filter(L => L.topic === i), a = g[0].id, b = g[g.length - 1].id; return `<section class="topic" id="cd${i + 1}"><h2>${t}<small>${i === 6 ? "Khung nội dung 2422, 6 bài" : `Chủ đề ${i + 1}, ` + (a === b ? "bài " + a : `bài ${a} đến ${b}`)}</small></h2><div class="grid">${g.map((L, j) => `<article class="les m${j % 4}" data-l="${slug(L)}"><div class="hinh" aria-hidden="true">${picSvg(L.g)}</div><div class="tx"><span class="nh">${nho(L)}<i></i></span><button class="mo"><b>${esc(L.t)}</b></button></div>${nut2()}</article>`).join("")}</div></section>`; }).join("");
+  const HINH_CD = ["laptop", "globe", "scale", "palette", "snake", "cap", "robot"], soSlide = new Map(lessons.map(L => [slug(L), L.s.length + 3]));
+  dsMau.innerHTML = topics.map(([t], i) => { const g = lessons.filter(L => L.topic === i), a = g[0].id, b = g[g.length - 1].id; return `<section class="topic" id="cd${i + 1}"><h2>${picSvg(HINH_CD[i])}<span>${t}<small>${i === 6 ? "Khung nội dung 2422, 6 bài" : `Chủ đề ${i + 1}, ` + (a === b ? "bài " + a : `bài ${a} đến ${b}`)}</small></span></h2><div class="grid">${g.map(L => `<article class="les ${topics[i][1]}" data-l="${slug(L)}"><div class="hinh" aria-hidden="true">${picSvg(L.canh)}</div><div class="tx"><span class="nh">${nho(L)}<i></i></span><button class="mo"><b>${esc(L.t)}</b></button></div>${nut2()}</article>`).join("")}</div></section>`; }).join("");
   function nut2() { return `<div class="vl"><button class="tn" data-v="chieu">${ic("play")}Chiếu</button><button class="tn" data-v="pptx">${ic("down")}<span>PowerPoint</span></button></div>`; }
   $("#chips").innerHTML = topics.map((_, i) => `<button data-cd="${i + 1}">${["Máy tính, xã hội", "Mạng, Internet", "Đạo đức, pháp luật", "Đồ hoạ", "Lập trình Python", "Hướng nghiệp", "Trí tuệ nhân tạo"][i]}</button>`).join("");
   $("#chips").onclick = e => { const b = e.target.closest("[data-cd]"); if (b) { if ($("#find").value) { $("#find").value = ""; tim(); } $("#cd" + b.dataset.cd).scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "start" }); } };
@@ -39,7 +40,7 @@ const App = (() => {
     if (man !== "nha") return; const a = Kho.all(), q = bare($("#find").value.trim()); cua.hidden = !a.length; const luoi = $(".grid", cua), co = new Set(a.map(d => d.id)); for (const [id, e] of the) if (!co.has(id)) { e.remove(); the.delete(id); }
     a.forEach((d, i) => { let e = the.get(d.id); if (!e) { e = document.createElement("article"); e.className = "les cua"; e.dataset.l = d.id; e.innerHTML = `<div class="mini"></div><div class="tx"><span class="nh"></span><button class="mo"><b></b></button></div>${nut2()}`; $(".vl", e).insertAdjacentHTML("beforeend", `<button class="tn" data-v="khac" aria-label="Việc khác với bài này">${ic("more")}</button>`); the.set(d.id, e); } if (luoi.children[i] !== e) luoi.insertBefore(e, luoi.children[i] || null); e.classList.remove(...PAL.map(p => p[0])); e.classList.add(d.cls);
       const L = d.src && lessons.find(L => L.id === d.src); $(".nh", e).textContent = [L ? nho(L) : `${d.s.length} slide`, d.lop, "sửa " + ago(d.u)].filter(Boolean).join(", "); $("b", e).textContent = d.t || "Bài chưa đặt tên"; if (e.u !== d.u) { e.u = d.u; hinhNho($(".mini", e), d, d.s[0]); } e.hidden = !!q && !bare(d.t + " " + d.lop + " " + d.s.map(s => plain(s.t)).join(" ")).includes(q); });
-    for (const b of $$(".les", dsMau)) $("i", b).textContent = Kho.get(b.dataset.l) ? "Đã sửa" : ""; cua.hidden = !a.length || [...luoi.children].every(e => e.hidden);
+    for (const b of $$(".les", dsMau)) $("i", b).textContent = Kho.get(b.dataset.l) ? "Đã sửa" : soSlide.get(b.dataset.l) + " slide"; cua.hidden = !a.length || [...luoi.children].every(e => e.hidden);
   }
   function tim() { const q = bare($("#find").value.trim()); let c = 0; $$(".topic", dsMau).forEach(s => { let k = 0; $$(".les", s).forEach(b => { const y = hay.get(b.dataset.l).includes(q); b.hidden = !y; k += y; }); s.hidden = !k; c += k; }); $("#count").textContent = !q ? "" : c ? c + " bài mẫu" : "Không có bài mẫu nào khớp. Thử từ ngắn hơn."; ve(); }
   $("#find").oninput = tim;
@@ -64,7 +65,7 @@ const App = (() => {
   };
 
   Kho.on(k => { if (k === "ds" || k === "bai" || k === "ho-so") ve(); });
-  $("#oBit").innerHTML = picSvg("~TIN");
+  $("#oCua").innerHTML = picSvg("nv-wow+robot+snake+laptop+rocket");
   /* Trên claude.ai trang tự tải lại khi có bản mới: giữ nguyên chỗ đang xem */
   const hot = window.claude?.hot; hot?.snapshot?.(() => { Kho.xaHet(); return { q: $("#find").value, h: location.hash, y: scrollY }; }); let lai = null; hot?.ready?.(x => { if (!x) return; lai = x; if (daMo) khoi(); });
   let daMo = false; const khoi = () => { if (!lai) return; if (lai.q) { $("#find").value = lai.q; tim(); } if (lai.h && lai.h !== location.hash) nav("replace", lai.h); route(); if (man === "nha" && lai.y) scrollTo(0, lai.y); lai = null; };

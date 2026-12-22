@@ -12,7 +12,7 @@ Bài người dùng sửa chỉ lưu trong trình duyệt của họ, không g�
 | --- | --- |
 | Ngoài cùng | Trang web. GitHub Pages đọc thẳng `index.html` và các tệp đi kèm. |
 | `nguon/noi-dung/` | Nội dung 40 bài, viết bằng chữ thường, mỗi chủ đề một tệp. |
-| `nguon/hinh-net.json`, `nguon/icons.py` | 154 hình nét lấy từ bộ Lucide. Tên hình trong tệp này là tên dùng trong nội dung. |
+| `hinh/` | 289 hình minh hoạ, trong đó có 16 nhân vật. Tên tệp là tên dùng trong nội dung. |
 | `nguon/build.py` | Đọc nội dung, chạy thật các đoạn mã Python để lấy kết quả, rồi ghi ra `data.js`. |
 
 ## Sửa nội dung có sẵn cho mọi người
@@ -31,18 +31,18 @@ python3 nguon/build.py
 Mỗi dòng một ý, kí hiệu đầu dòng cho biết đó là gì.
 
 ```
-# số|tên bài|hình|BIT|câu hỏi mở đầu     BIT là ba kí tự A-Z, 0-9, hiện thành ba hàng bit trên bìa
+# số|tên bài|hình|cảnh bìa|câu hỏi mở đầu
 G một mục tiêu
 == [Nhãn] Tiêu đề slide {hình lớn}       nhãn và hình lớn có thể bỏ
 > dòng dẫn dưới tiêu đề
 * [hình] Tên ý :: giải thích             thẻ
-+ [hình] Tên bước :: giải thích          các bước nối bằng mũi tên
++ [hình] Tên bước :: giải thích          các bước nối bằng mũi tên, tối đa 6
 < [hình] Tên bên :: ý một ;; ý hai       cột so sánh
 - [hình] một ý                           danh sách
 | ô | ô                                  bảng, dòng đầu là tên cột
 ! câu hỏi hoặc câu chốt
 = đáp án, lúc chiếu bấm mới hiện
-N ghi chú trên slide
+N [hình] ghi chú trên slide              hình có thể bỏ, khi đó dùng bóng đèn
 % lời dặn cho giáo viên (phần Notes)
 : 5                                      đồng hồ 5 phút
 @ bin                                    hình minh hoạ bấm được
@@ -54,8 +54,10 @@ R một điều cần nhớ
 
 Mã Python đặt giữa hai dòng ` ``` `, dữ liệu nhập viết ở dòng bắt đầu bằng `<<`. Khối ` ```fix ` gồm mã có lỗi, một dòng `---`, rồi mã đã sửa. Chữ đậm viết `**như thế này**`.
 
+Hình là tên một tệp trong `hinh/`, ví dụ `laptop`, hoặc `=if` để hiện chữ "if". Cảnh bìa là một nhân vật với tối đa bốn hình quanh người, ví dụ `nv-doc+book+bulb+star+rocket`. Slide có câu hỏi hoặc mã Python mà không ghi hình thì trang tự chọn một nhân vật.
+
 ## Giấy phép của phần dùng lại
 
 - Pyodide 0.27.7 và thư viện chuẩn của Python: xem `py/README.md`.
 - Phông chữ Lexend, Be Vietnam Pro, JetBrains Mono: giấy phép OFL, tải từ Google Fonts.
-- Hình nét: bộ Lucide, giấy phép ISC, © Lucide Icons and Contributors.
+- Hình 3D: Fluent Emoji, giấy phép MIT, © Microsoft Corporation. Nhân vật: Open Peeps của Pablo Stanley, CC0. Một số hình và các nút: bộ Lucide, giấy phép ISC. Danh sách và nguyên văn giấy phép: xem `hinh/README.md`.
