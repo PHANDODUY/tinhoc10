@@ -1,300 +1,385 @@
-# 1|Thông tin và xử lí thông tin|i|Một bức ảnh 3 MB và một trang chữ 3 KB: cái nào chứa nhiều thông tin hơn?
+# 1|Thông tin và xử lí thông tin|info|TIN|Dữ liệu và thông tin có phải là một không?
 G Phân biệt được thông tin và dữ liệu
-G Mô tả được ba bước xử lí thông tin
-G Chuyển đổi được các đơn vị lưu trữ
-== Thông tin và dữ liệu khác nhau thế nào?
-< Thông tin :: Những gì đem lại hiểu biết cho con người ;; Tồn tại khách quan, không phụ thuộc vật mang ;; Ví dụ: “Hôm nay trời nóng”
-< Dữ liệu :: Thông tin đã được đưa vào máy tính để xử lí ;; Có dạng số, văn bản, hình ảnh, âm thanh ;; Ví dụ: tệp ghi nhiệt độ 38 °C
-N Cùng một thông tin có thể được thể hiện bằng nhiều loại dữ liệu khác nhau.
-== Dữ liệu và thông tin không tương ứng một – một
-* Một dữ liệu, nhiều thông tin :: Số 38 có thể là nhiệt độ, cỡ giày hoặc số thứ tự. Phải có ngữ cảnh mới hiểu đúng.
-* Một thông tin, nhiều dữ liệu :: Lời chúc mừng có thể là tin nhắn, bản ghi âm hoặc tấm thiệp.
-* Thiếu dữ liệu, sai thông tin :: Chỉ xem một phần bảng điểm có thể kết luận sai về cả học kì.
+G Kể được ba bước máy tính xử lí thông tin
+G Đổi được các đơn vị như KB, MB, GB
+== [Khởi động] Em thấy số 40 °C. Nó nói với em điều gì? {temp}
+! Trời rất nóng, hay ai đó đang sốt cao?
+= Chưa trả lời được. Phải biết số đó đo ở đâu, đo cái gì.
+% Cho học sinh đoán trong một phút rồi mới mở đáp án. Từ đây dẫn vào ý: một dữ liệu có thể mang nhiều thông tin.
+== Thông tin là gì, dữ liệu là gì?
+< [bulb] Thông tin :: Là những gì giúp ta hiểu biết ;; Ví dụ: “Hôm nay trời nóng”
+< [disk] Dữ liệu :: Là thông tin đã đưa vào máy tính để máy xử lí ;; Có thể là chữ, số, hình ảnh, âm thanh ;; Ví dụ: tệp ghi nhiệt độ 40 °C
+== [Hoạt động] Bạn nào nói đúng?
+> Ba bạn nói về dữ liệu của một bài giảng Ngữ văn.
+* [book] An :: Bài ghi trong vở của em là dữ liệu.
+* [doc] Minh :: Tệp Word bài soạn của cô là dữ liệu.
+* [film] Khoa :: Video quay lại tiết giảng là dữ liệu.
+= Cả ba bạn đều đúng. Một thông tin có thể nằm trong nhiều loại dữ liệu.
+== Một dữ liệu, nhiều thông tin
+> Cùng là “40 °C” nhưng đặt vào chỗ khác nhau thì nghĩa khác nhau.
+* [sun] Bản tin thời tiết :: 40 °C nghĩa là trời rất nóng.
+* [health] Hồ sơ bệnh án :: 40 °C nghĩa là sốt cao.
+N Thiếu dữ liệu thì dễ hiểu sai. Ta nói thông tin có **tính toàn vẹn**.
 == Máy tính xử lí thông tin qua ba bước
-+ Tiếp nhận dữ liệu :: Qua bàn phím, micro, máy quét, cảm biến
-+ Xử lí dữ liệu :: Biến đổi dữ liệu trong bộ nhớ theo chương trình
-+ Đưa ra kết quả :: Hiện chữ, hình, âm thanh hoặc lưu lại thành dữ liệu mới
-== Từ bit đến terabyte
-> Bit là đơn vị nhỏ nhất, chỉ nhận 0 hoặc 1. Tám bit là một byte. Mỗi bậc tiếp theo gấp 1024 lần bậc trước.
++ [in] Nhận dữ liệu :: Từ bàn phím, micro, máy quét, thẻ nhớ
++ [chip] Xử lí :: Biến đổi dữ liệu trong bộ nhớ
++ [out] Đưa ra kết quả :: Hiện chữ, hình, tiếng, hoặc lưu lại
+== Đo dữ liệu bằng gì?
+> **1 byte = 8 bit.** Từ KB trở đi, mỗi bậc gấp 1024 lần bậc đứng trước.
 @ units
-== Vì sao ta giao việc cho thiết bị số?
-* Lưu trữ :: Khối lượng rất lớn, chi phí thấp, tìm kiếm nhanh.
-* Xử lí :: Hàng tỉ phép tính mỗi giây, chính xác và không mệt.
-* Truyền thông tin :: Gửi đi khắp thế giới gần như tức thời.
-? Phát biểu nào đúng về dữ liệu?
-a Là thông tin đã được đưa vào máy tính để máy có thể nhận biết và xử lí
-a Là mọi hiểu biết của con người
-a Chỉ gồm các con số
-a Luôn chỉ cho đúng một thông tin
-E Dữ liệu có thể là số, văn bản, hình ảnh, âm thanh, và có thể được hiểu theo nhiều cách tuỳ ngữ cảnh.
-? Thẻ nhớ còn trống 2 GB. Lưu được khoảng bao nhiêu ảnh, mỗi ảnh 4 MB?
-a 512 ảnh
-a 200 ảnh
-a 2048 ảnh
-a 8 ảnh
-E 2 GB = 2 × 1024 MB = 2048 MB. Lấy 2048 : 4 = 512.
-R Thông tin đem lại hiểu biết, dữ liệu là thông tin đã đưa vào máy tính
-R Xử lí gồm: tiếp nhận, xử lí, đưa ra kết quả
-R 1 byte = 8 bit, 1 KB = 1024 byte
-# 2|Vai trò của thiết bị thông minh và tin học đối với xã hội|IoT|Đồng hồ kim và đồng hồ đo nhịp tim đều là đồng hồ. Vì sao chỉ một cái được gọi là thông minh?
-G Nhận biết được thiết bị thông minh
-G Giải thích được vai trò của thiết bị thông minh trong cách mạng công nghiệp 4.0
-G Nêu được các đóng góp của tin học với xã hội
+== Vì sao nên dùng thiết bị số?
+* [disk] Lưu được nhiều :: Ổ cứng 2 TB chứa được cả một thư viện sách.
+* [bolt] Tính rất nhanh :: Vài chục tỉ phép tính mỗi giây, lại chính xác.
+* [send] Gửi tức thì :: Thư điện tử tới nơi sau vài giây.
+? Định nghĩa nào về byte là đúng?
+a Là đơn vị dữ liệu gồm 8 bit
+a Là một kí tự
+a Là đơn vị đo tốc độ của máy tính
+a Là một dãy gồm 8 chữ số
+E 1 byte = 8 bit. Byte đo lượng dữ liệu, không đo tốc độ.
+? 3 MB bằng bao nhiêu KB?
+a 3072 KB
+a 3000 KB
+a 300 KB
+a 1024 KB
+E 1 MB = 1024 KB, nên 3 MB = 3 × 1024 = 3072 KB.
+== [Vận dụng] Số hoá cả thư viện trường
+> Trường có 2000 cuốn sách. Mỗi cuốn sau khi số hoá nặng khoảng 50 MB. Thẻ nhớ 256 GB có chứa hết không?
++ [=1] Tính tổng :: 2000 × 50 = 100 000 MB
++ [=2] Đổi ra GB :: 100 000 : 1024 ≈ 97,7 GB
++ [=3] So sánh :: 97,7 GB nhỏ hơn 256 GB
+= Chứa hết, và vẫn còn trống hơn một nửa.
+R Thông tin giúp ta hiểu biết. Dữ liệu là thông tin đã đưa vào máy tính.
+R Ba bước xử lí: nhận dữ liệu, xử lí, đưa ra kết quả.
+R 1 byte = 8 bit. 1 KB = 1024 byte, 1 MB = 1024 KB, 1 GB = 1024 MB.
+# 2|Vai trò của thiết bị thông minh và tin học đối với xã hội|watch|IOT|Đồng hồ treo tường và đồng hồ đo nhịp tim, vì sao chỉ một cái được gọi là thông minh?
+G Nhận ra được thiết bị thông minh
+G Hiểu IoT là gì qua ví dụ
+G Kể được tin học giúp gì cho xã hội
+== [Khởi động] Trong nhà em có món đồ nào “thông minh”? {house}
+! Kể tên một món và nói xem nó tự làm được việc gì.
+: 2
+% Ghi nhanh các câu trả lời lên bảng. Cuối bài quay lại kiểm tra xem món nào đúng là thiết bị thông minh.
 == Thế nào là thiết bị thông minh?
-> Thiết bị thông minh là thiết bị điện tử có thể hoạt động tự chủ ở một mức độ nhất định nhờ phần mềm điều khiển.
-* Kết nối :: Trao đổi dữ liệu với người dùng và thiết bị khác qua mạng.
-* Tự chủ :: Tự đưa ra phản ứng phù hợp với tình huống.
-* Thích ứng :: Nhiều thiết bị điều chỉnh theo thói quen người dùng, đôi khi nhờ AI.
-== Thiết bị số không phải lúc nào cũng thông minh
+> Là thiết bị điện tử có thể **tự làm việc ở một mức nào đó** nhờ phần mềm bên trong.
+* [wifi] Biết kết nối :: Trao đổi dữ liệu với người dùng và thiết bị khác.
+* [robot] Biết tự xử lí :: Gặp tình huống thì tự phản ứng phù hợp.
+* [user] Biết thích nghi :: Nhiều thiết bị học theo thói quen của người dùng.
+== Có điện chưa chắc đã thông minh
 | Thiết bị | Thông minh? | Vì sao
-| Máy ảnh số đời cũ | Chưa | Chỉ chụp và lưu, không tự kết nối hay phản ứng
-| Điện thoại thông minh | Có | Chạy ứng dụng, kết nối mạng, nhận dạng giọng nói
-| Camera nhận diện chuyển động | Có | Tự phát hiện bất thường và gửi cảnh báo
-| Cân điện tử thường | Chưa | Chỉ đo và hiện số
-== IoT: khi đồ vật biết nói chuyện với nhau
-+ Cảm biến đo :: Độ ẩm đất xuống thấp
-+ Gửi qua mạng :: Dữ liệu tới hệ thống xử lí
-+ Phần mềm quyết định :: So với ngưỡng cần tưới
-+ Thiết bị hành động :: Máy bơm tự bật
-N IoT (Internet of Things, Internet vạn vật) liên kết thiết bị thông minh để tự động thu thập, trao đổi và xử lí dữ liệu.
+| Cân điện tử thường | Chưa | Chỉ đo rồi hiện số
+| Máy ảnh số đời cũ | Chưa | Chỉ chụp và lưu ảnh
+| Điện thoại thông minh | Có | Chạy ứng dụng, nối mạng, nghe được giọng nói
+| Camera báo trộm | Có | Tự phát hiện người lạ rồi gửi cảnh báo
+== IoT: khi đồ vật biết “nói chuyện” với nhau
+> Ví dụ một vườn rau tự tưới nước:
++ [leaf] Cảm biến đo :: Thấy đất đang khô
++ [wifi] Gửi qua mạng :: Báo số đo về máy
++ [chip] Phần mềm quyết định :: Đất khô quá thì cần tưới
++ [drop] Máy bơm chạy :: Vòi nước tự mở
+N **IoT** (Internet vạn vật) là mạng nối các thiết bị thông minh, để chúng tự thu thập và trao đổi dữ liệu.
 == Bốn cuộc cách mạng công nghiệp
-+ Lần 1 :: Cơ khí hoá với động cơ hơi nước
-+ Lần 2 :: Điện khí hoá, dây chuyền sản xuất
-+ Lần 3 :: Máy tính và tự động hoá
-+ Lần 4 :: Thiết bị thông minh, IoT, AI, dữ liệu lớn
-== Tin học đã thay đổi xã hội ở đâu?
-* Quản lí :: Chính phủ điện tử, hồ sơ và thủ tục trực tuyến.
-* Kinh tế :: Thương mại điện tử, ngân hàng số, tiếp thị số.
-* Khoa học :: Mô phỏng, giải trình tự gene, dự báo thời tiết.
-* Đời sống :: Học trực tuyến, y tế từ xa, giao tiếp tức thời.
-? Dấu hiệu nào quan trọng nhất để gọi một thiết bị là thông minh?
-a Có thể hoạt động tự chủ ở mức độ nhất định và kết nối trao đổi dữ liệu
-a Có màn hình màu
-a Dùng pin sạc
-a Có giá thành cao
-E Màn hình, pin hay giá không nói lên khả năng tự phản ứng của thiết bị.
-? Hệ thống đèn đường tự sáng khi có người đi qua và báo hỏng về trung tâm là ví dụ của gì?
++ [factory] Lần 1 :: Máy hơi nước thay sức người
++ [bolt] Lần 2 :: Có điện và dây chuyền sản xuất
++ [monitor] Lần 3 :: Có máy tính, sản xuất tự động
++ [robot] Lần 4 :: Thiết bị thông minh, IoT, AI
+== Tin học giúp gì cho xã hội?
+* [gov] Quản lí :: Làm giấy tờ, nộp hồ sơ qua mạng.
+* [cart] Mua bán :: Đặt hàng và trả tiền trên điện thoại.
+* [flask] Khoa học :: Dự báo thời tiết, giải mã gene.
+* [health] Đời sống :: Học trực tuyến, khám bệnh từ xa.
+?? Các câu sau đúng hay sai?
+d Đồng hồ đo nhịp tim rồi gửi dữ liệu về điện thoại là thiết bị thông minh.
+s Cứ có màn hình màu thì là thiết bị thông minh.
+d Trong IoT, thiết bị có thể tự trao đổi dữ liệu với nhau.
+s Cách mạng công nghiệp lần thứ 4 bắt đầu từ máy hơi nước.
+E Thiết bị thông minh ở chỗ tự xử lí và kết nối, không ở chỗ có màn hình. Máy hơi nước thuộc cách mạng công nghiệp lần thứ 1.
+? Đèn đường tự sáng khi có người đi qua và tự báo hỏng về trung tâm. Đây là ví dụ của gì?
 a IoT
-a Đồ hoạ vectơ
-a Cơ khí hoá
 a Phần mềm soạn thảo
-E Các cảm biến và đèn kết nối với nhau để tự thu thập, trao đổi và xử lí dữ liệu.
-R Thiết bị thông minh có tính tự chủ, kết nối và thích ứng
-R IoT liên kết các thiết bị thông minh qua mạng
-R Tin học có mặt trong quản lí, kinh tế, khoa học và đời sống
-# 3|Một số kiểu dữ liệu và dữ liệu văn bản|Aa|Máy tính chỉ biết 0 và 1. Vậy nó lưu tên em bằng cách nào?
-G Phân loại được dữ liệu và giải thích vì sao cần phân loại
-G Hiểu vai trò của bảng mã ASCII và Unicode
-G Biết UTF-8 biểu diễn tiếng Việt ra sao
-== Vì sao phải phân loại dữ liệu?
-> Mỗi kiểu dữ liệu có cách biểu diễn và phép xử lí riêng. Số thì cộng được, văn bản thì ghép và tìm kiếm.
-| Kiểu dữ liệu | Ví dụ | Phép xử lí thường gặp
-| Số | 16; 8.75 | Cộng, trừ, so sánh
-| Văn bản | “Trường THPT” | Ghép, tìm, thay thế
+a Đồ hoạ vectơ
+a Máy tính bỏ túi
+E Đèn và cảm biến nối mạng, tự thu thập và gửi dữ liệu. Đó là IoT.
+== [Vận dụng] Lớp học thông minh của em {bulb}
+! Nếu được gắn cảm biến trong lớp, em sẽ đo gì và cho máy tự làm gì?
+= Ví dụ: đo ánh sáng, trời tối thì đèn tự bật, lớp trống thì đèn tự tắt.
+R Thiết bị thông minh biết kết nối và tự xử lí ở một mức nào đó.
+R IoT nối các thiết bị thông minh để chúng tự trao đổi dữ liệu.
+R Tin học có mặt trong quản lí, mua bán, khoa học và đời sống.
+# 3|Một số kiểu dữ liệu và dữ liệu văn bản|text|ABC|Máy tính chỉ biết 0 và 1. Vậy nó lưu tên em bằng cách nào?
+G Phân biệt được các kiểu dữ liệu thường gặp
+G Hiểu bảng mã dùng để làm gì
+G Biết vì sao gõ tiếng Việt cần Unicode
+== [Khởi động] Trên thẻ căn cước có những thông tin gì? {id}
+! Thông tin nào có thể đem cộng, trừ? Thông tin nào chỉ để đọc và tìm kiếm?
+= Ngày sinh có thể đem tính tuổi. Họ tên, quê quán, số căn cước chỉ để so sánh và tìm kiếm.
+== Các kiểu dữ liệu thường gặp
+> Mỗi kiểu có cách lưu và cách dùng riêng, nên phải phân loại.
+| Kiểu | Ví dụ | Làm được gì
+| Số | 16 hoặc 8,75 | Cộng, trừ, so sánh
+| Văn bản | “Trường THPT” | Ghép, tách, tìm kiếm
 | Lôgic | Đúng, Sai | AND, OR, NOT
-| Âm thanh, hình ảnh | Bài hát, tấm ảnh | Phát, cắt, chỉnh màu
-== Bảng mã biến kí tự thành số
-+ Kí tự :: A
-+ Mã thập phân :: 65
-+ Dãy bit :: 0100 0001
-N Biểu diễn thông tin trong máy tính là mã hoá nó thành dãy bit.
-== ASCII và Unicode
-< ASCII :: Bản gốc 7 bit, có 128 kí tự ;; Bản mở rộng 8 bit, có 256 kí tự ;; Đủ cho tiếng Anh, không đủ cho các ngôn ngữ khác
-< Unicode :: Bảng mã thống nhất cho hầu hết ngôn ngữ ;; Mỗi kí tự có một mã riêng, ví dụ ệ là U+1EC7 ;; Việt Nam dùng Unicode trong trao đổi dữ liệu theo TCVN 6909:2001
-== Thử mã hoá chữ của em
-> Gõ vài kí tự, có dấu càng tốt, để xem mã Unicode và số byte khi lưu bằng UTF-8.
+| Hình ảnh, âm thanh | Tấm ảnh, bài hát | Cắt, chỉnh, phát
+== [Câu hỏi] Số căn cước thuộc kiểu số hay kiểu văn bản? {hash}
+! Gợi ý: có ai đem cộng hai số căn cước không?
+= Kiểu văn bản. Ta không tính toán với nó, và phải giữ các số 0 ở đầu.
+% Tương tự: số điện thoại, biển số xe, mã học sinh đều nên lưu ở kiểu văn bản.
+== Bảng mã biến chữ thành số
+> Mỗi kí tự được gán một số. Máy tính lưu số đó bằng các bit.
++ [=A] Kí tự :: Em gõ chữ A
++ [=65] Mã số :: Bảng mã ghi A là 65
++ [=01] Dãy bit :: Máy lưu 01000001
+== Hai bảng mã quan trọng
+< [keys] ASCII :: Bản đầu có 128 kí tự, bản mở rộng có 256 ;; Đủ cho tiếng Anh ;; Không đủ chỗ cho mọi ngôn ngữ
+< [globe] Unicode :: Dùng chung cho hầu hết ngôn ngữ trên thế giới ;; Có đủ chữ tiếng Việt ;; Mỗi kí tự có một mã riêng
+== [Hoạt động] Tên em được lưu thế nào?
+> Gõ tên em, nhớ gõ có dấu, rồi xem mã của từng chữ.
 @ ascii
-== UTF-8 dùng số byte thay đổi
-* 1 byte :: Kí tự ASCII như A, b, 7. Nhờ vậy UTF-8 tương thích với ASCII.
-* 2 byte :: Một số chữ có dấu như â, đ, ơ, ư.
-* 3 byte :: Phần lớn chữ có hai dấu của tiếng Việt như ệ, ấ, ở.
-? Chữ “A” có mã ASCII là 65. Mã của “C” là bao nhiêu?
+== UTF-8: chữ dài, chữ ngắn
+> UTF-8 là cách lưu Unicode phổ biến nhất. Mỗi kí tự dùng từ 1 đến 4 byte.
+* [=a] 1 byte :: Chữ không dấu như a, b, 7
+* [=đ] 2 byte :: Một số chữ như â, đ, ơ, ư
+* [=ậ] 3 byte :: Nhiều chữ có hai dấu như ậ, ấ, ở
+? Chữ A có mã ASCII là 65. Mã của chữ C là bao nhiêu?
 a 67
 a 66
-a 97
 a 68
-E Các chữ cái in hoa có mã liên tiếp: A là 65, B là 66, C là 67.
-? Vì sao Unicode ra đời?
-a Để mã hoá thống nhất kí tự của nhiều ngôn ngữ trong một bảng mã
-a Để nén ảnh tốt hơn
-a Để máy tính tính nhanh hơn
-a Để thay thế hệ nhị phân
-E Với 256 mã, ASCII mở rộng không thể chứa chữ của mọi ngôn ngữ cùng lúc.
-R Phân loại dữ liệu để chọn cách biểu diễn và xử lí phù hợp
-R ASCII gồm 128 hoặc 256 kí tự, Unicode bao quát nhiều ngôn ngữ
-R UTF-8 dùng từ 1 đến 4 byte cho mỗi kí tự
-# 4|Hệ nhị phân và dữ liệu số nguyên|01|Chỉ với tám công tắc bật tắt, em đếm được tới bao nhiêu?
-G Giải thích được cách hệ nhị phân hoạt động
-G Chuyển đổi được giữa hệ nhị phân và hệ thập phân
-G Cộng và nhân được hai số nhị phân
-== Cùng một ý tưởng, hai cơ số
-< Hệ thập phân :: Mười chữ số từ 0 đến 9 ;; Mỗi vị trí gấp 10 lần vị trí bên phải ;; 19 = 1×10 + 9×1
-< Hệ nhị phân :: Hai chữ số 0 và 1 ;; Mỗi vị trí gấp 2 lần vị trí bên phải ;; 10011 = 16 + 2 + 1 = 19
-== Bật tắt từng bit để tạo số
-> Mỗi ô có trọng số là một luỹ thừa của 2. Giá trị là tổng trọng số của các ô đang bật.
+a 97
+E Các chữ cái in hoa có mã liền nhau: A là 65, B là 66, C là 67.
+? Vì sao cần có Unicode?
+a Để một bảng mã dùng được cho nhiều ngôn ngữ
+a Để máy tính chạy nhanh hơn
+a Để ảnh nhẹ hơn
+a Để thay cho hệ nhị phân
+E ASCII mở rộng chỉ có 256 chỗ, không đủ cho chữ của mọi nước.
+== [Vận dụng] Chọn kiểu cho từng thông tin
+> Đăng kí xe máy có các thông tin sau. Mỗi thông tin nên lưu ở kiểu nào?
+| Thông tin | Kiểu dữ liệu | Vì sao
+| Họ và tên chủ xe | Văn bản | Gồm các chữ cái
+| Biển số xe | Văn bản | Có cả chữ và số
+| Dung tích xi lanh | Số nguyên | Có thể so sánh, tính toán
+| Số khung | Văn bản | Có cả chữ và số
+R Các kiểu thường gặp: số, văn bản, lôgic, hình ảnh, âm thanh.
+R Bảng mã gán cho mỗi kí tự một số để máy tính lưu được.
+R Unicode dùng cho nhiều ngôn ngữ, có đủ chữ tiếng Việt.
+# 4|Hệ nhị phân và dữ liệu số nguyên|calc|BIN|Chỉ có tám công tắc bật tắt, em đếm được tới bao nhiêu?
+G Hiểu cách viết số bằng 0 và 1
+G Đổi được số qua lại giữa hai hệ
+G Cộng, nhân được hai số nhị phân nhỏ
+== [Khởi động] Ghép đủ 19 đồng {coin}
+! Em có các đồng xu 16, 8, 4, 2, 1, mỗi loại một đồng. Lấy những đồng nào để được đúng 19?
+= Lấy 16 + 2 + 1. Đồng nào lấy ghi 1, không lấy ghi 0, ta được 10011.
+== Hai cách viết cùng một số
+< [=10] Hệ thập phân :: Dùng mười chữ số từ 0 đến 9 ;; Sang trái một hàng thì gấp 10 lần ;; Số mười chín viết là 19
+< [=2] Hệ nhị phân :: Chỉ dùng 0 và 1 ;; Sang trái một hàng thì gấp 2 lần ;; Số mười chín viết là 10011
+== [Hoạt động] Bật tắt từng bit
+> Bật ô nào thì cộng số của ô đó. Thử tạo ra số 13, rồi tạo số lớn nhất.
 @ bin
-== Đổi thập phân sang nhị phân: chia liên tiếp cho 2
-| Phép chia | Thương | Dư
-| 13 : 2 | 6 | 1
-| 6 : 2 | 3 | 0
-| 3 : 2 | 1 | 1
+% Số lớn nhất với 8 bit là 255. Đây là câu trả lời cho câu hỏi ở trang bìa.
+== Đổi 19 sang nhị phân
+> Chia cho 2 liên tiếp cho đến khi thương bằng 0, ghi lại số dư.
+| Phép chia | Thương | Số dư
+| 19 : 2 | 9 | 1
+| 9 : 2 | 4 | 1
+| 4 : 2 | 2 | 0
+| 2 : 2 | 1 | 0
 | 1 : 2 | 0 | 1
-N Đọc các số dư từ dưới lên: 13 = 1101 trong hệ nhị phân.
-== Cộng và nhân trong hệ nhị phân
-| Phép cộng | Kết quả | Phép nhân | Kết quả
+N Đọc số dư **từ dưới lên**: 19 viết thành 10011.
+== Đổi 1101 sang thập phân
+> Ghi số 8, 4, 2, 1 lên đầu mỗi cột, rồi cộng các cột có chữ số 1.
+| 8 | 4 | 2 | 1
+| 1 | 1 | 0 | 1
+! 8 + 4 + 1 = 13
+== Cộng và nhân số nhị phân
+> Làm giống hệ thập phân, chỉ cần nhớ **1 + 1 = 10**, viết 0 nhớ 1.
+| Cộng | Kết quả | Nhân | Kết quả
 | 0 + 0 | 0 | 0 × 0 | 0
 | 0 + 1 | 1 | 0 × 1 | 0
 | 1 + 0 | 1 | 1 × 0 | 0
-| 1 + 1 | 10 (viết 0 nhớ 1) | 1 × 1 | 1
-N Ví dụ: 1101 + 110 = 10011, tức 13 + 6 = 19.
-== Biểu diễn số nguyên trong máy tính
-* Số không dấu :: Dùng tất cả các bit cho giá trị. 1 byte biểu diễn từ 0 đến 255.
-* Số có dấu :: Cần thể hiện cả dấu. Có các cách như mã thuận, mã bù 1 và mã bù 2.
-* Mã bù 2 :: Cách phổ biến nhất. 1 byte biểu diễn từ −128 đến 127.
+| 1 + 1 | 10 | 1 × 1 | 1
+== Máy tính lưu số nguyên thế nào?
+< [plus] Số không dấu :: Dùng cả 8 bit để ghi giá trị ;; 1 byte ghi được từ 0 đến 255
+< [minus] Số có dấu :: Bit ngoài cùng bên trái ghi dấu ;; 0 là dấu cộng, 1 là dấu trừ ;; Có ba cách ghi: mã thuận, mã bù 1, mã bù 2
 ? Số nhị phân 1010 bằng bao nhiêu trong hệ thập phân?
 a 10
 a 8
 a 12
 a 1010
-E 1×8 + 0×4 + 1×2 + 0×1 = 10.
-? Kết quả của 101 + 11 trong hệ nhị phân là gì?
+E 8 + 2 = 10.
+? Tính 101 + 11 trong hệ nhị phân.
 a 1000
 a 112
 a 110
 a 1001
-E 101 là 5, 11 là 3. Tổng là 8, viết là 1000.
-R Hệ nhị phân dùng hai chữ số 0 và 1, trọng số là luỹ thừa của 2
-R Đổi sang nhị phân: chia liên tiếp cho 2 rồi đọc số dư từ dưới lên
-R 1 byte không dấu biểu diễn được từ 0 đến 255
-# 5|Dữ liệu lôgic|T/F|“Trời đẹp và em rảnh.” Khi nào cả câu này là đúng?
-G Nhận biết được giá trị chân lí và các phép toán lôgic
-G Lập được bảng chân lí của AND, OR, XOR, NOT
-G Biết máy tính biểu diễn dữ liệu lôgic thế nào
-== Mệnh đề chỉ có thể đúng hoặc sai
-* Đúng (True) :: Thường được biểu diễn bằng 1.
-* Sai (False) :: Thường được biểu diễn bằng 0.
-* Không phải mệnh đề :: “Bạn tên gì?” không đúng cũng không sai.
-== Thử các phép toán lôgic
-> Bấm A và B để đổi giá trị, chọn phép toán và quan sát bóng đèn.
+E 101 là 5, còn 11 là 3. Tổng là 8, viết là 1000.
+== [Vận dụng] Tính như máy tính
+> Tính 7 + 19 bằng hệ nhị phân rồi kiểm tra lại.
++ [=1] Đổi sang nhị phân :: 7 là 00111, 19 là 10011
++ [=2] Cộng :: 00111 + 10011 = 11010
++ [=3] Đổi ngược lại :: 16 + 8 + 2 = 26
+= Đúng rồi, vì 7 + 19 = 26.
+R Hệ nhị phân chỉ dùng 0 và 1, mỗi hàng gấp 2 lần hàng bên phải.
+R Đổi sang nhị phân: chia liên tiếp cho 2, đọc số dư từ dưới lên.
+R 1 byte không dấu ghi được từ 0 đến 255.
+# 5|Dữ liệu lôgic|toggle|AND|“Mai trời lạnh và có mưa.” Khi nào thì dự báo này đúng?
+G Biết dữ liệu lôgic chỉ có Đúng và Sai
+G Tính được AND, OR, XOR, NOT
+G Thấy phép lôgic trong đời sống
+== [Khởi động] Khi nào dự báo đúng?
+> Dự báo nói: “Mai trời lạnh **và** có mưa.” Có bốn trường hợp xảy ra.
+| Trời lạnh? | Có mưa? | Dự báo
+| Đúng | Đúng | ?
+| Đúng | Sai | ?
+| Sai | Đúng | ?
+| Sai | Sai | ?
+= Chỉ trường hợp đầu là đúng. Các trường hợp còn lại đều sai.
+== Mệnh đề: hoặc đúng, hoặc sai
+* [check] Mệnh đề đúng :: “Hà Nội là Thủ đô của Việt Nam.”
+* [cross] Mệnh đề sai :: “9 là số nguyên tố.”
+* [ask] Không phải mệnh đề :: “Bạn tên gì?” Câu này không đúng cũng không sai.
+N Máy tính quy ước **1 là Đúng, 0 là Sai**. Chỉ cần 1 bit là đủ.
+== Bốn phép lôgic, nhớ bằng một câu
+* [=&] AND (và) :: Đúng khi cả hai cùng đúng.
+* [=|] OR (hoặc) :: Đúng khi có ít nhất một bên đúng.
+* [=≠] XOR (loại trừ) :: Đúng khi hai bên khác nhau.
+* [=!] NOT (không) :: Đúng thành sai, sai thành đúng.
+== [Hoạt động] Bật đèn bằng phép lôgic
+> Chọn một phép toán, bấm A và B, đoán xem đèn sáng hay tắt.
 @ logic
-== Bảng chân lí
+== Bảng kết quả đầy đủ
 | p | q | p AND q | p OR q | p XOR q | NOT p
 | 0 | 0 | 0 | 0 | 0 | 1
 | 0 | 1 | 0 | 1 | 1 | 1
 | 1 | 0 | 0 | 1 | 1 | 0
 | 1 | 1 | 1 | 1 | 0 | 0
-== Nhớ nhanh bốn phép toán
-* AND (và) :: Chỉ đúng khi cả hai cùng đúng.
-* OR (hoặc) :: Đúng khi có ít nhất một vế đúng.
-* XOR (hoặc loại trừ) :: Đúng khi hai vế khác nhau.
-* NOT (phủ định) :: Đảo ngược giá trị.
-== Dữ liệu lôgic được dùng ở đâu?
-* Tìm kiếm :: “python AND bài tập” thu hẹp kết quả, “OR” mở rộng kết quả.
-* Lập trình :: Điều kiện trong câu lệnh if và while.
-* Mạch điện tử :: Mọi phép tính của máy tính được xây từ các cổng lôgic.
-N Chỉ cần 1 bit là đủ biểu diễn, nhưng nhiều ngôn ngữ lập trình dành hẳn 1 byte hoặc hơn cho tiện xử lí.
-? Biểu thức 1 AND (0 OR 1) có giá trị bằng bao nhiêu?
+== Phép lôgic có ở đâu?
+* [search] Tìm kiếm :: Tìm trang có cả hai từ khoá là dùng AND.
+* [code] Lập trình :: “Nếu trời mưa thì mang ô” là một điều kiện.
+* [chip] Mạch điện tử :: Máy tính tính toán bằng các mạch AND, OR, NOT.
+? 1 AND (0 OR 1) bằng bao nhiêu?
 a 1
 a 0
 a 10
-a Không xác định
-E Tính trong ngoặc trước: 0 OR 1 = 1. Sau đó 1 AND 1 = 1.
-? p XOR q đúng khi nào?
-a Khi p và q khác nhau
-a Khi p và q cùng đúng
-a Khi p và q cùng sai
-a Luôn đúng
-E XOR là “hoặc loại trừ”: đúng một trong hai vế đúng.
-R Dữ liệu lôgic chỉ có hai giá trị Đúng và Sai
-R AND, OR, XOR, NOT là bốn phép toán cơ bản
-R Dữ liệu lôgic là nền tảng của điều kiện trong lập trình
-# 6|Dữ liệu âm thanh và hình ảnh|RGB|Vì sao phóng to một tấm ảnh thì thấy toàn ô vuông?
-G Mô tả được ba bước số hoá âm thanh
-G Hiểu điểm ảnh, độ phân giải và độ sâu màu
-G Ước lượng được dung lượng ảnh và âm thanh
-== Số hoá âm thanh gồm ba bước
-+ Lấy mẫu :: Đo biên độ sóng theo từng khoảng thời gian đều nhau
-+ Lượng tử hoá :: Làm tròn mỗi giá trị đo vào một mức cho trước
-+ Biểu diễn :: Ghi các mức thành dãy bit
-N Cách số hoá này gọi là điều chế mã xung, viết tắt là PCM.
-== Lấy mẫu càng dày, âm thanh càng giống bản gốc
-> Kéo thanh trượt để tăng số mẫu. Các cột sẽ bám sát đường sóng hơn.
+a 2
+E Làm trong ngoặc trước: 0 OR 1 = 1. Rồi 1 AND 1 = 1.
+? p là “Hùng khéo tay”, q là “Hùng chăm chỉ”. “p AND NOT q” nghĩa là gì?
+a Hùng khéo tay nhưng không chăm chỉ
+a Hùng không khéo tay và không chăm chỉ
+a Hùng khéo tay hoặc chăm chỉ
+a Hùng chăm chỉ nhưng không khéo tay
+E NOT q là “Hùng không chăm chỉ”. Ghép với p bằng AND thì cả hai cùng đúng.
+== [Vận dụng] Hai công tắc, một bóng đèn
+> Công tắc đóng là 1, đèn sáng là 1. Mỗi mạch ứng với phép lôgic nào?
+* [link] Mắc nối tiếp :: Phải đóng cả hai công tắc thì đèn mới sáng.
+* [branch] Mắc song song :: Chỉ cần đóng một công tắc là đèn sáng.
+= Nối tiếp là AND. Song song là OR.
+R Dữ liệu lôgic chỉ có hai giá trị: Đúng (1) và Sai (0).
+R AND cần cả hai đúng, OR cần ít nhất một, XOR cần khác nhau.
+R NOT đảo ngược giá trị.
+# 6|Dữ liệu âm thanh và hình ảnh|image|RGB|Vì sao phóng to một tấm ảnh thì thấy toàn ô vuông?
+G Kể được ba bước ghi âm thanh vào máy
+G Hiểu điểm ảnh và độ sâu màu
+G Tính được dung lượng của ảnh
+== [Khởi động] Phóng to tấm ảnh trong điện thoại {phone}
+! Phóng to hết cỡ, em nhìn thấy gì?
+= Rất nhiều ô vuông nhỏ, mỗi ô chỉ có một màu. Đó là các điểm ảnh.
+== Ghi âm thanh vào máy: ba bước
++ [ruler] Lấy mẫu :: Đo độ cao của sóng âm, cách đều nhau theo thời gian
++ [align] Làm tròn :: Đưa mỗi số đo về mức gần nhất
++ [=01] Ghi thành bit :: Lưu dãy số bằng 0 và 1
+N Cách làm này có tên là điều chế mã xung, viết tắt là **PCM**.
+== [Hoạt động] Lấy mẫu dày hơn thì sao?
+> Kéo thanh trượt. Các cột càng dày thì càng giống sóng âm gốc.
 @ wave
-== Tốc độ bit của âm thanh
-* 44 100 mẫu :: Số lần đo sóng âm trong mỗi giây.
-* 16 bit :: Dung lượng dành cho mỗi mẫu.
-* 2 kênh :: Loa trái và loa phải.
-! 44 100 × 16 × 2 = 1 411 200 bit/s
-N Đó là chất lượng đĩa CD. Tệp MP3 nén có mất dữ liệu nên nhỏ hơn tệp WAV nhiều lần.
-== Mỗi điểm ảnh là một công thức pha màu
-> Hệ màu RGB trộn ba màu đỏ, lục, lam. Mỗi màu có 256 mức, tức 8 bit.
+== Một giây nhạc nặng bao nhiêu?
+> Đĩa CD ghi âm như sau:
+* [wave] 44 100 lần đo :: trong mỗi giây
+* [=16] 16 bit :: cho mỗi lần đo
+* [headphones] 2 kênh :: tai trái và tai phải
+! 44 100 × 16 × 2 = 1 411 200 bit mỗi giây
+N Số bit của một giây âm thanh gọi là **tốc độ bit**. Tệp MP3 đã được nén nên nhẹ hơn nhiều.
+== Mỗi điểm ảnh là một màu pha
+> Máy pha ba màu đỏ, lục, lam (RGB). Mỗi màu có 256 mức.
 @ rgb
-== Ba khái niệm của ảnh số
-* Điểm ảnh (pixel) :: Ô nhỏ nhất, chỉ mang một màu.
-* Độ phân giải :: Số điểm ảnh, ví dụ 1920 × 1080.
-* Độ sâu màu :: Số bit cho mỗi điểm ảnh. 24 bit cho khoảng 16,7 triệu màu.
-N Ảnh 1920 × 1080, 24 bit, chưa nén: 1920 × 1080 × 3 byte ≈ 5,9 MB.
-== Các định dạng ảnh thường gặp
-| Định dạng | Kiểu nén | Hợp với
-| BMP | Thường không nén | Lưu nguyên dữ liệu gốc
-| JPEG | Nén mất dữ liệu | Ảnh chụp
-| PNG | Nén không mất dữ liệu | Logo, ảnh có nền trong suốt
-| GIF | Tối đa 256 màu | Hình động đơn giản
-? Thứ tự đúng khi số hoá âm thanh là gì?
-a Lấy mẫu, lượng tử hoá, biểu diễn thành dãy bit
-a Lượng tử hoá, biểu diễn, lấy mẫu
-a Biểu diễn, lấy mẫu, nén
-a Nén, lấy mẫu, phát
-E Phải đo trước, làm tròn, rồi mới ghi thành bit.
-? Màu RGB (255, 255, 0) là màu gì?
+== Ba từ cần biết về ảnh số
+* [grid] Điểm ảnh :: Ô nhỏ nhất của ảnh, chỉ có một màu.
+* [monitor] Độ phân giải :: Ảnh có bao nhiêu điểm, ví dụ 1920 × 1080.
+* [palette] Độ sâu màu :: Số bit cho mỗi điểm. 24 bit cho khoảng 16,7 triệu màu.
+== Nên lưu ảnh ở định dạng nào?
+| Định dạng | Đặc điểm | Hợp với
+| JPEG | Nén mạnh, mất một ít chi tiết | Ảnh chụp
+| PNG | Nén nhưng không mất chi tiết | Logo, ảnh nền trong suốt
+| GIF | Chỉ có 256 màu | Hình động đơn giản
+| BMP | Thường không nén nên rất nặng | Giữ nguyên dữ liệu gốc
+? Thứ tự đúng khi ghi âm thanh vào máy là gì?
+a Lấy mẫu, làm tròn, ghi thành bit
+a Làm tròn, ghi thành bit, lấy mẫu
+a Ghi thành bit, lấy mẫu, nén
+a Nén, lấy mẫu, phát ra loa
+E Phải đo trước, rồi làm tròn, cuối cùng mới ghi thành bit.
+? Trộn đỏ 255, lục 255, lam 0 thì được màu gì?
 a Vàng
 a Tím
 a Xanh lam
 a Trắng
-E Ánh sáng đỏ trộn với ánh sáng lục cho màu vàng.
-R Âm thanh được số hoá bằng lấy mẫu, lượng tử hoá và biểu diễn
-R Ảnh số là lưới điểm ảnh, mỗi điểm có một mã màu
-R Tăng chất lượng thường đi kèm tăng dung lượng
-# 7|Thực hành sử dụng thiết bị số thông dụng|TH|Điện thoại của em vừa là máy ảnh, vừa là sổ tay. Em đã dùng hết khả năng của nó chưa?
-G Biết các trợ thủ số cá nhân và chức năng chính
-G Thực hiện được thao tác cơ bản trên điện thoại thông minh
-G Kết nối và chuyển được tệp giữa điện thoại và máy tính
+E Ánh sáng đỏ trộn với ánh sáng lục cho màu vàng. Thử lại bằng bảng pha màu ở trên.
+== [Vận dụng] Tấm ảnh này nặng bao nhiêu?
+> Ảnh 1920 × 1080, mỗi điểm 24 bit, chưa nén.
++ [=1] Đếm điểm ảnh :: 1920 × 1080 = 2 073 600 điểm
++ [=2] Đổi bit ra byte :: 24 bit = 3 byte mỗi điểm
++ [=3] Nhân lại :: 2 073 600 × 3 = 6 220 800 byte
+= Khoảng 5,9 MB. Lưu thành JPEG thì nhẹ hơn nhiều.
+R Âm thanh: lấy mẫu, làm tròn, ghi thành bit.
+R Ảnh số là lưới điểm ảnh, mỗi điểm có một mã màu.
+R Muốn đẹp hơn, rõ hơn thì tệp thường nặng hơn.
+# 7|Thực hành sử dụng thiết bị số thông dụng|phone|PDA|Điện thoại của em vừa là máy ảnh, vừa là sổ tay. Em đã dùng hết khả năng của nó chưa?
+G Kể được các trợ thủ số và việc chúng làm
+G Dùng được các thao tác cơ bản trên điện thoại
+G Chuyển được ảnh sang máy tính
+== [Khởi động] Một chiếc điện thoại thay được mấy món đồ? {phone}
+! Thi kể nhanh: mỗi nhóm viết ra càng nhiều món càng tốt.
+: 2
+% Gợi ý: máy ảnh, đèn pin, bản đồ, đồng hồ báo thức, máy tính bỏ túi, sổ tay, máy ghi âm, lịch.
 == Trợ thủ số cá nhân
-> Trợ thủ số cá nhân (PDA) là thiết bị nhỏ gọn hỗ trợ nhiều hoạt động như ghi chép, liên lạc, tra cứu.
-* Điện thoại thông minh :: Gọi, nhắn, chụp, chạy ứng dụng.
-* Máy tính bảng :: Màn hình lớn, tiện đọc và ghi chú.
-* Đồng hồ thông minh :: Theo dõi sức khoẻ, nhận thông báo.
-== Hệ điều hành trên thiết bị di động
-< Android :: Do Google phát triển ;; Dùng trên thiết bị của nhiều hãng ;; Cài ứng dụng từ Google Play
-< iOS :: Do Apple phát triển ;; Chỉ dùng trên iPhone ;; Cài ứng dụng từ App Store
-== Nhiệm vụ 1: Làm quen giao diện
-+ Mở khoá :: Dùng mã PIN, vân tay hoặc khuôn mặt
-+ Chạm và giữ :: Mở tuỳ chọn hoặc di chuyển biểu tượng
-+ Vuốt :: Mở bảng thông báo và cài đặt nhanh
-+ Chụm hai ngón :: Phóng to, thu nhỏ ảnh
-== Nhiệm vụ 2: Chuyển ảnh sang máy tính
-+ Nối cáp USB :: Mở khoá điện thoại trước khi nối
-+ Cho phép truy cập :: Chọn chế độ truyền tệp trên điện thoại
-+ Tìm thư mục DCIM :: Ảnh chụp thường nằm ở đây
-+ Sao chép và ngắt :: Đợi chép xong rồi mới rút cáp
-N Cách khác: dùng dịch vụ lưu trữ đám mây như Google Drive hoặc OneDrive.
-== Dùng thiết bị an toàn
-* Khoá màn hình :: Đặt mã khó đoán, không dùng 1234.
-* Quyền ứng dụng :: Chỉ cấp quyền thật sự cần.
-* Cập nhật :: Bản cập nhật vá lỗ hổng bảo mật.
-* Pin :: Tránh để máy quá nóng khi sạc.
-? Nên làm gì khi ứng dụng đèn pin xin quyền đọc danh bạ?
-a Từ chối, vì quyền đó không cần cho chức năng của ứng dụng
-a Đồng ý để dùng cho nhanh
+> Là thiết bị nhỏ gọn giúp ta ghi chép, liên lạc, tra cứu. Tên tiếng Anh viết tắt là **PDA**.
+* [phone] Điện thoại thông minh :: Gọi, nhắn tin, chụp ảnh, chạy ứng dụng.
+* [tablet] Máy tính bảng :: Màn hình to, tiện đọc và vẽ.
+* [watch] Đồng hồ thông minh :: Đo bước chân, nhịp tim, báo tin nhắn.
+== Hai hệ điều hành phổ biến
+< [robot] Android :: Của Google ;; Nhiều hãng điện thoại cùng dùng ;; Tải ứng dụng ở Google Play
+< [phone] iOS :: Của Apple ;; Chỉ có trên iPhone ;; Tải ứng dụng ở App Store
+== [Thực hành] Nhiệm vụ 1. Làm quen màn hình
++ [lock] Mở khoá :: Dùng mã PIN, vân tay hoặc khuôn mặt
++ [hand] Chạm và giữ :: Giữ một biểu tượng để dời chỗ
++ [arrow] Vuốt :: Vuốt từ mép trên để mở thông báo
++ [search] Chụm hai ngón :: Phóng to, thu nhỏ ảnh
+: 5
+== [Thực hành] Nhiệm vụ 2. Chép ảnh sang máy tính
++ [usb] Nối cáp :: Mở khoá điện thoại rồi cắm cáp USB
++ [check] Cho phép :: Bấm chọn truyền tệp trên điện thoại
++ [folder] Mở thư mục DCIM :: Ảnh chụp thường nằm ở đây
++ [disk] Chép ảnh :: Chép xong mới rút cáp
+N Không có cáp? Đưa ảnh lên Google Drive hoặc OneDrive rồi tải về máy tính.
+== Dùng điện thoại an toàn
+* [lock] Khoá màn hình :: Đừng dùng mã dễ đoán như 1234.
+* [key] Quyền ứng dụng :: Chỉ cho phép những gì thật cần.
+* [refresh] Cập nhật :: Bản mới vá các lỗ hổng bảo mật.
+* [battery] Giữ pin :: Đừng để máy quá nóng khi sạc.
+? Ứng dụng đèn pin xin đọc danh bạ của em. Em nên làm gì?
+a Từ chối, vì đèn pin không cần danh bạ
+a Đồng ý cho nhanh
 a Đồng ý rồi khởi động lại máy
-a Xoá toàn bộ danh bạ
-E Ứng dụng chỉ nên có những quyền cần cho chức năng của nó.
-? Ảnh chụp trên điện thoại Android thường được lưu trong thư mục nào?
-a DCIM
-a System
-a Temp
-a Program Files
-E DCIM viết tắt của Digital Camera Images.
-R Trợ thủ số tích hợp nhiều chức năng trong một thiết bị nhỏ
-R Có thể chuyển tệp qua cáp, không dây hoặc đám mây
-R Khoá máy và kiểm soát quyền ứng dụng để bảo vệ dữ liệu
+a Xoá hết danh bạ
+E Ứng dụng chỉ nên có những quyền cần cho việc của nó.
+?? Các câu sau đúng hay sai?
+d Có thể chuyển ảnh từ điện thoại sang máy tính mà không cần cáp.
+s iOS dùng được trên điện thoại của mọi hãng.
+d Ảnh chụp trên máy Android thường nằm trong thư mục DCIM.
+s Đang chép ảnh dở vẫn rút cáp ngay được, không sao cả.
+E iOS chỉ có trên iPhone. Rút cáp khi đang chép có thể làm hỏng tệp.
+== [Vận dụng] Trợ thủ số giúp em học thế nào? {cap}
+! Chọn một ứng dụng có sẵn trong điện thoại và nói cách em dùng nó để học.
+= Ví dụ: đặt lịch nhắc nộp bài, chụp lại bảng, ghi âm phần luyện nói.
+R Điện thoại, máy tính bảng, đồng hồ thông minh là các trợ thủ số.
+R Chép ảnh bằng cáp USB hoặc qua dịch vụ lưu trữ trên mạng.
+R Khoá máy và kiểm tra quyền của ứng dụng để giữ dữ liệu.

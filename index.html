@@ -1,17 +1,17 @@
 <!DOCTYPE html>
 <html lang="vi"><head><meta charset="utf-8">
 <title>Slide Tin học 10</title>
-<meta name="claude:search" content="Công cụ soạn slide Tin học 10 cho giáo viên, tiếng Việt. Có sẵn 34 bài sách Kết nối tri thức và 6 bài trí tuệ nhân tạo; người dùng bấm vào chữ trên slide để sửa, đổi hình, đổi bố cục, thêm slide từ 25 mẫu, dán dàn ý, chạy thử mã Python, trình chiếu có hiệu ứng và tải PowerPoint sửa được. Grade 10 informatics slide editor with PowerPoint export.">
+<meta name="claude:search" content="Công cụ soạn slide Tin học 10 cho giáo viên, tiếng Việt. Có sẵn 34 bài sách Kết nối tri thức và 6 bài trí tuệ nhân tạo; người dùng bấm vào chữ trên slide để sửa, đổi hình, đổi bố cục, thêm slide từ 26 mẫu, dán dàn ý, chạy thử mã Python, trình chiếu và tải PowerPoint sửa được. Grade 10 informatics slide editor with PowerPoint export.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <!--web-->
-<meta name="description" content="Công cụ soạn slide Tin học 10 cho giáo viên: 34 bài sách Kết nối tri thức và 6 bài trí tuệ nhân tạo. Bấm vào chữ để sửa, trình chiếu có hiệu ứng, tải PowerPoint sửa tiếp được.">
+<meta name="description" content="Công cụ soạn slide Tin học 10 cho giáo viên: 34 bài sách Kết nối tri thức và 6 bài trí tuệ nhân tạo. Bấm vào chữ để sửa, trình chiếu, tải PowerPoint sửa tiếp được.">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-180.png">
-<meta name="theme-color" content="#2b4bff">
+<meta name="theme-color" content="#cdbbff">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:title" content="Slide Tin học 10">
-<meta property="og:description" content="40 bài soạn sẵn theo sách Kết nối tri thức. Bấm vào chữ để sửa, trình chiếu có hiệu ứng, tải PowerPoint.">
+<meta property="og:description" content="40 bài soạn sẵn theo sách Kết nối tri thức. Bấm vào chữ để sửa, trình chiếu, tải PowerPoint.">
 <meta property="og:url" content="https://phandoduy.github.io/tinhoc10/">
 <meta property="og:image" content="https://phandoduy.github.io/tinhoc10/anh-chia-se.png">
 <meta property="og:image:width" content="1200">
@@ -25,19 +25,20 @@
 </head><body>
 
 <div id="nha">
- <header class="band xanh"><canvas id="wall" aria-hidden="true"></canvas>
-  <div class="bt"><h1>Slide Tin học 10</h1>
-   <p>Chọn một bài, bấm vào chữ để sửa theo ý mình, rồi trình chiếu hoặc tải PowerPoint.</p>
-   <div class="row"><button id="hMoi" class="btn main" data-ic="plus">Tạo bài mới</button><button id="hMo" class="btn" data-ic="file">Mở tệp bài</button></div></div></header>
+ <header class="band">
+  <div class="bt"><span class="tg">Sách Kết nối tri thức</span><h1>Slide Tin học 10</h1>
+   <p>40 bài soạn sẵn, ngắn gọn, dễ hiểu. Chọn một bài, bấm vào chữ để sửa theo ý mình, rồi trình chiếu hoặc tải PowerPoint.</p>
+   <div class="row"><button id="hMoi" class="btn main" data-ic="plus">Tạo bài mới</button><button id="hMo" class="btn" data-ic="file">Mở tệp bài</button></div></div>
+  <div class="obit" aria-hidden="true"><div id="oBit"></div><p>Ba hàng này là ba chữ cái viết bằng bit. Em đọc được không?</p></div></header>
  <main>
   <section id="cuaToi" class="topic" hidden><div class="dm"><h2>Bài của tôi</h2><button id="hSao" class="tn" data-ic="down">Sao lưu tất cả</button></div><div class="grid"></div></section>
   <div class="loc"><div class="tk"><label for="find">Tìm bài</label><input id="find" type="search" placeholder="VD: vòng lặp, bản quyền, danh sách" autocomplete="off"><span id="count" role="status"></span></div><nav id="chips" aria-label="Đi tới chủ đề"></nav></div>
   <div id="list"></div>
-  <section class="bo xanh"><div><h2>Cần cả bộ một lần?</h2><p>Tải 40 bài thành một tệp zip, mỗi bài một tệp PowerPoint. Bài nào bạn đã sửa thì lấy bản đã sửa.</p></div><button id="hBo" class="btn main" data-ic="down"><span>Tải cả 40 bài</span></button></section>
+  <section class="bo"><div><h2>Cần cả bộ một lần?</h2><p>Tải 40 bài thành một tệp zip, mỗi bài một tệp PowerPoint. Bài nào bạn đã sửa thì lấy bản đã sửa.</p></div><button id="hBo" class="btn main" data-ic="down"><span>Tải cả 40 bài</span></button></section>
  </main>
  <footer><p><b>Về nội dung.</b> Tên và thứ tự 34 bài theo sách giáo khoa Tin học 10 Kết nối tri thức với cuộc sống, bộ sách dùng thống nhất từ năm học 2026–2027. Phần trí tuệ nhân tạo bám theo bốn mạch nội dung của Quyết định 2422/QĐ-BGDĐT; tên 6 bài do trang này đặt. Đây là tài liệu tham khảo, không thay cho sách giáo khoa.</p>
  <!--rieng--><p><b>Bài của bạn nằm ở đâu.</b> Bài bạn sửa chỉ lưu trong trình duyệt này, không gửi đi đâu. Đổi máy hoặc xoá dữ liệu trình duyệt thì mất, nên thỉnh thoảng hãy bấm Sao lưu tất cả để giữ một bản; mở lại bằng nút Mở tệp bài.</p><!--/rieng-->
- <p><b>Phần mềm và phông chữ.</b> Mã Python chạy bằng Pyodide (giấy phép MPL 2.0). Phông Lexend, Be Vietnam Pro và JetBrains Mono (giấy phép OFL).</p></footer>
+ <p><b>Phần mềm và phông chữ.</b> Mã Python chạy bằng Pyodide (giấy phép MPL 2.0). Phông Lexend, Be Vietnam Pro và JetBrains Mono (giấy phép OFL). Hình nét lấy từ bộ Lucide (giấy phép ISC, © Lucide Icons and Contributors).</p></footer>
 </div>
 
 <div id="soan" hidden>
@@ -76,23 +77,23 @@
 </div>
 
 <div id="chieu" tabindex="-1" hidden>
- <canvas id="field" aria-hidden="true"></canvas><div id="cS"></div><canvas id="cVe" aria-hidden="true"></canvas>
+ <div id="cS"></div><canvas id="cVe" aria-hidden="true"></canvas>
  <div id="cLuoi" hidden></div>
  <button id="cGio" hidden aria-label="Đồng hồ đang chạy"></button>
  <nav id="cBar" aria-label="Điều khiển trình chiếu">
   <i id="cTien"></i>
   <button id="cThoat" class="tn" data-ic="x" title="Thoát trình chiếu (Esc)" aria-label="Thoát trình chiếu"></button>
   <button id="cDs" class="tn" data-ic="grid" title="Mọi slide (G)"><span id="cSo"></span></button>
-  <button id="cHet" class="tn" aria-pressed="false" title="Hiện mọi ý cùng lúc (A)">Hiện hết</button>
+  <button id="cHet" class="tn" aria-pressed="true" title="Hiện mọi ý cùng lúc, tắt để từng ý hiện theo mỗi lần bấm (A)">Hiện hết</button>
   <button id="cBut" class="tn" data-ic="pen" aria-pressed="false" title="Bút viết lên slide (P)" aria-label="Bút"></button>
-  <span id="cMau" hidden><button data-but="#e5261b" style="--b:#e5261b" aria-label="Bút đỏ"></button><button data-but="#2b4bff" style="--b:#2b4bff" aria-label="Bút xanh"></button><button data-but="#ffd21f" style="--b:#ffd21f" aria-label="Bút vàng"></button><button id="cTay" class="tn" hidden>Xoá nét</button></span>
+  <span id="cMau" hidden><button data-but="#e5261b" style="--b:#e5261b" aria-label="Bút đỏ"></button><button data-but="#4527b8" style="--b:#4527b8" aria-label="Bút tím"></button><button data-but="#1c1530" style="--b:#1c1530" aria-label="Bút đen"></button><button id="cTay" class="tn" hidden>Xoá nét</button></span>
   <button id="cFull" class="tn" data-ic="full" title="Toàn màn hình (F)" aria-label="Toàn màn hình"></button>
   <button id="cLui" class="tn" data-ic="back" title="Lùi (←)" aria-label="Lùi"></button>
   <button id="cTiep" class="tn" data-ic="next" title="Tiếp (→)" aria-label="Tiếp"></button>
  </nav>
 </div>
 
-<div id="lop"></div><div id="toasts" role="status"></div><div id="wipe" aria-hidden="true"></div>
+<div id="lop"></div><div id="toasts" role="status"></div>
 <script src="data.js"></script>
 <script src="core.js"></script>
 <script src="demos.js"></script>

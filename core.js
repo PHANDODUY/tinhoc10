@@ -1,16 +1,15 @@
 "use strict";
-/* Đồ dùng chung cho cả trang: chọn phần tử, chữ, hình điểm ảnh, mép mảng màu, hộp thoại. */
+/* Đồ dùng chung cho cả trang: chọn phần tử, chữ, hình nét, hộp thoại. */
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
 const clamp = (a, b, v) => Math.max(a, Math.min(b, v));
 const uid = () => { const a = new Uint8Array(9); crypto.getRandomValues(a); return [...a].map(x => (x % 36).toString(36)).join(""); };
-const hash = (a, b) => { const v = Math.sin(a * 127.1 + b * 311.7) * 43758.5; return v - Math.floor(v); };
 const cssv = (el, ...n) => { const g = getComputedStyle(el); return n.map(k => g.getPropertyValue(k).trim()); };
 const copy = o => JSON.parse(JSON.stringify(o));
 const calm = matchMedia("(prefers-reduced-motion:reduce)");
 const mini = { get(k, d) { try { return JSON.parse(localStorage.getItem("tin10-" + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem("tin10-" + k, JSON.stringify(v)); } catch {} } };
-const { topics, lessons, icons, font } = DATA;
-const PAL = [["xanh", "Xanh dương"], ["ngoc", "Ngọc"], ["hong", "Hồng"], ["cam", "Cam"], ["vang", "Vàng"], ["man", "Mận"], ["do", "Đỏ"]];
+const { topics, lessons, icons } = DATA;
+const PAL = [["tim", "Tím"], ["xanh", "Xanh dương"], ["ngoc", "Ngọc"], ["hong", "Hồng"], ["cam", "Cam"], ["vang", "Vàng"], ["man", "Mận"], ["do", "Đỏ"]];
 
 /* ---- Chữ ----
    Trong dữ liệu, chữ đậm nằm giữa hai kí tự riêng ON…OFF (vùng dùng riêng của Unicode, không trùng với ** trong Python). */
@@ -39,63 +38,18 @@ function dom2txt(el) {
   return s.replace(/[\u00a0\t]/g, " ").replace(/[\u200b\ufeff\r]/g, "").replace(/\ue001(\n*)\ue000/g, "$1").replace(/\ue000\s*\ue001/g, "").replace(/\n+$/, "");
 }
 
-/* ---- Hình điểm ảnh ----
-   "disk" là hình trong bộ, "star+star" ghép nhiều hình, "=if" là chữ, "#abc" là ảnh của người dùng.
-   Kết quả: { w, h, on: [[cột, hàng, màu 1 hoặc 2], …] } */
-const TEN_HINH = { disk: "đĩa mềm lưu trữ", chip: "chip vi xử lí cpu", globe: "địa cầu internet mạng", monitor: "màn hình máy tính", phone: "điện thoại", tablet: "máy tính bảng", watch: "đồng hồ đeo tay thông minh", cam: "máy ảnh camera", wifi: "wifi sóng không dây", cloud: "đám mây", server: "máy chủ", lock: "ổ khoá bảo mật", key: "chìa khoá", shield: "khiên bảo vệ an toàn", bug: "con bọ lỗi virus", warn: "cảnh báo nguy hiểm", mail: "thư email", chat: "trò chuyện tin nhắn", search: "kính lúp tìm kiếm", book: "sách", pen: "bút viết", palette: "bảng màu vẽ", image: "bức ảnh hình", note: "nốt nhạc âm thanh", mic: "micro thu âm", heart: "trái tim yêu thích", user: "người dùng", users: "nhóm nhiều người", star: "ngôi sao", check: "dấu đúng tích", cross: "dấu sai chéo", bulb: "bóng đèn ý tưởng", gear: "bánh răng cài đặt", clock: "đồng hồ thời gian", chart: "biểu đồ", cart: "giỏ hàng mua sắm", gov: "toà nhà cơ quan pháp luật", flask: "bình thí nghiệm khoa học", robot: "rô bốt ai", nodes: "mạng nơ ron nút kết nối", doc: "tài liệu văn bản", folder: "thư mục", usb: "usb", hand: "bàn tay chạm bấm", loop: "vòng lặp", branch: "rẽ nhánh", list: "danh sách", arrow: "mũi tên", in: "vào nhập", out: "ra xuất", scale: "cái cân công bằng", copyright: "bản quyền", battery: "pin", trash: "thùng rác xoá", scissors: "cái kéo cắt", layers: "lớp chồng", align: "căn chỉnh", grid: "lưới bảng", target: "mục tiêu đích", flag: "lá cờ", trophy: "cúp giải thưởng", play: "phát chạy", eye: "con mắt xem", factory: "nhà máy công nghiệp", bolt: "tia sét điện nhanh", snake: "con rắn python", code: "mã lệnh lập trình", leaf: "chiếc lá môi trường", drop: "giọt nước", car: "xe ô tô", rain: "mưa thời tiết", coin: "đồng tiền", bag: "túi cặp", house: "ngôi nhà", toggle: "công tắc", shapes: "hình khối", curve: "đường cong", info: "thông tin", keys: "bàn phím", horn: "loa thông báo", id: "thẻ căn cước", sad: "mặt buồn", smile: "mặt cười", hide: "ẩn che", glass: "kính cốc", rect: "hình chữ nhật", oval: "hình bầu dục elip", moon: "mặt trăng đêm", ask: "dấu hỏi câu hỏi", box: "hộp" };
-// Bộ chữ 5×7 cho mọi kí tự gõ được (mỗi chữ 5 cột, bit thấp ở trên); chữ có dáng riêng thì lấy trong font
-const CHU = "0000000000|00005f0000|0007000700|147f147f14|242a7f2a12|2313086462|3649562050|0008070300|001c224100|0041221c00|2a1c7f1c2a|08083e0808|0080703000|0808080808|0000606000|2010080402|3e5149453e|00427f4000|7249494946|2141494d33|1814127f10|2745454539|3c4a494931|4121110907|3649494936|464949291e|0000140000|0040340000|0008142241|1414141414|0041221408|0201590906|3e415d594e|7c1211127c|7f49494936|3e41414122|7f4141413e|7f49494941|7f09090901|3e41415173|7f0808087f|00417f4100|2040413f01|7f08142241|7f40404040|7f021c027f|7f0408107f|3e4141413e|7f09090906|3e4151215e|7f09192946|2649494932|03017f0103|3f4040403f|1f2040201f|3f4038403f|6314081463|0304780403|6159494d43|007f414141|0204081020|004141417f|0402010204|4040404040|0003070800|2054547840|7f28444438|3844444428|384444287f|3854545418|00087e0902|18a4a49c78|7f08040478|00447d4000|2040403d00|7f10284400|00417f4000|7c04780478|7c08040478|3844444438|fc18242418|18242418fc|7c08040408|4854545424|04043f4424|3c4040207c|1c2040201c|3c4030403c|4428102844|4c9090907c|4464544c44|0008364100|0000770000|0041360800|0201020402".split("|");
-function glyph(ch) {
-  if (font[ch]) return font[ch];
-  const c = (ch === "Đ" ? "D" : ch.normalize("NFD")[0]).charCodeAt(0) - 32, b = (CHU[c] || CHU[31]).match(/../g).map(x => parseInt(x, 16)); if (ch === " ") return font[" "];
-  let a = 0, z = 4; while (a < 4 && !b[a]) a++; while (z > a && !b[z]) z--;
-  return Array.from({ length: b.some(x => x & 128) ? 8 : 7 }, (_, r) => b.slice(a, z + 1).map(x => x >> r & 1 ? "#" : ".").join(""));
+/* ---- Hình nét ----
+   "disk" là hình trong bộ, "star+star" ghép nhiều hình, "=if" là chữ, "~TIN" là chữ viết bằng bit (vòng tròn là 0, vạch là 1), "#abc" là ảnh của người dùng. */
+const TEN_HINH = { wave: "sóng âm thanh", but: "ngòi bút vẽ đường cong", paint: "thùng sơn tô màu", blend: "hai hình chồng nhau", combine: "ghép hình", rotate: "xoay", recycle: "tái chế môi trường", contrast: "tương phản", stamp: "con dấu", swap: "đổi chỗ hai chiều", disk: "đĩa mềm lưu trữ", chip: "chip vi xử lí cpu", globe: "địa cầu internet mạng", monitor: "màn hình máy tính", phone: "điện thoại", tablet: "máy tính bảng", watch: "đồng hồ đeo tay thông minh", cam: "máy ảnh camera", wifi: "wifi sóng không dây", cloud: "đám mây", server: "máy chủ", lock: "ổ khoá bảo mật", key: "chìa khoá", shield: "khiên bảo vệ an toàn", bug: "con bọ lỗi virus", warn: "cảnh báo nguy hiểm", mail: "thư email", chat: "trò chuyện tin nhắn", search: "kính lúp tìm kiếm", book: "sách", pen: "bút viết", palette: "bảng màu vẽ", image: "bức ảnh hình", note: "nốt nhạc âm thanh", mic: "micro thu âm", heart: "trái tim yêu thích", user: "người dùng", users: "nhóm nhiều người", star: "ngôi sao", check: "dấu đúng tích", cross: "dấu sai chéo", bulb: "bóng đèn ý tưởng", gear: "bánh răng cài đặt", clock: "đồng hồ thời gian", chart: "biểu đồ", cart: "giỏ hàng mua sắm", gov: "toà nhà cơ quan pháp luật", flask: "bình thí nghiệm khoa học", robot: "rô bốt ai", nodes: "mạng nơ ron nút kết nối", doc: "tài liệu văn bản", folder: "thư mục", usb: "usb", hand: "bàn tay chạm bấm", loop: "vòng lặp", branch: "rẽ nhánh", list: "danh sách", arrow: "mũi tên", in: "vào nhập", out: "ra xuất", scale: "cái cân công bằng", copyright: "bản quyền", battery: "pin", trash: "thùng rác xoá", scissors: "cái kéo cắt", layers: "lớp chồng", align: "căn chỉnh", grid: "lưới bảng", target: "mục tiêu đích", flag: "lá cờ", trophy: "cúp giải thưởng", play: "phát chạy", eye: "con mắt xem", factory: "nhà máy công nghiệp", bolt: "tia sét điện nhanh", snake: "con rắn python", code: "mã lệnh lập trình", leaf: "chiếc lá môi trường", drop: "giọt nước", car: "xe ô tô", rain: "mưa thời tiết", coin: "đồng tiền", bag: "túi cặp", house: "ngôi nhà", toggle: "công tắc", shapes: "hình khối", curve: "đường cong", info: "thông tin", keys: "bàn phím", horn: "loa thông báo", id: "thẻ căn cước", sad: "mặt buồn", smile: "mặt cười", hide: "ẩn che", glass: "kính cốc", rect: "hình chữ nhật", oval: "hình bầu dục elip", moon: "mặt trăng đêm", ask: "dấu hỏi câu hỏi", box: "hộp", tv: "ti vi truyền hình", sun: "mặt trời nắng", temp: "nhiệt kế nhiệt độ", calc: "máy tính cầm tay", film: "phim video", game: "trò chơi điện tử", truck: "xe tải giao hàng", health: "sức khoẻ y tế nhịp tim", school: "trường học", cap: "mũ tốt nghiệp", lang: "ngôn ngữ dịch", hash: "dấu thăng số", text: "chữ văn bản", link: "liên kết đường dẫn", send: "gửi", save: "tải xuống", up: "tải lên", refresh: "làm mới cập nhật", deal: "bắt tay hợp tác", law: "búa toà án pháp luật", brush: "cọ vẽ", ruler: "thước kẻ", crop: "cắt khung ảnh", map: "bản đồ vị trí", calendar: "lịch ngày tháng", headphones: "tai nghe", printer: "máy in", scan: "máy quét", qr: "mã qr", plug: "phích cắm", bell: "chuông", gift: "hộp quà sinh nhật", news: "báo tin tức", math: "tổng toán", sort: "sắp xếp", quote: "trích dẫn", puzzle: "mảnh ghép", rocket: "tên lửa", stop: "dừng lại", steps: "các bước", money: "tiền", pill: "viên thuốc", bus: "xe buýt", tree: "cây", fish: "con cá", bike: "xe đạp", laptop: "máy tính xách tay", terminal: "cửa sổ lệnh", brain: "bộ não trí tuệ", table: "bảng dữ liệu", undo: "quay lại", plus: "dấu cộng", minus: "dấu trừ", equal: "dấu bằng" };
+const hopLe = v => typeof v === "string" && (/^=[^\n]{1,12}$/u.test(v) || /^~[A-Z0-9]{1,3}$/.test(v) || v.split("+").every(x => Object.hasOwn(icons, x))); // tên hình có dùng được không
+function picSvg(spec, { al = "xMidYMid", at = "" } = {}) {
+  if (!hopLe(spec)) spec = "box"; let w = 24, h = 24, ins;
+  if (spec[0] === "=") { const t = spec.slice(1); w = Math.max(24, [...t].reduce((n, c) => n + (/[ .,:;'()[\]|!il]/.test(c) ? 7 : /[A-ZÀ-ỸĐmw+=<>]/.test(c) ? 15 : 12.5), 2)); ins = `<text x="${w / 2}" y="19.2" text-anchor="middle">${esc(t)}</text>`; }
+  else if (spec[0] === "~") { const t = [...spec.slice(1)]; w = 154; h = t.length * 44 - 12; ins = t.map((c, r) => { const b = c.charCodeAt(0).toString(2).padStart(8, "0"), y = r * 44 + 16; return `<g class="bit b${r}">${[...b].map((v, i) => v === "1" ? `<path d="M${i * 20 + 7} ${y - 9}v18"/>` : `<circle cx="${i * 20 + 7}" cy="${y}" r="5.4"/>`).join("")}</g>`; }).join(""); }
+  else { const a = spec.split("+"); w = a.length * 27 - 3; ins = a.map((n, i) => i ? `<g transform="translate(${i * 27} 0)">${icons[n]}</g>` : icons[n]).join(""); }
+  return `<svg class="px${spec[0] === "=" ? " ct" : spec[0] === "~" ? " bt" : ""}" viewBox="0 0 ${w} ${h}" aria-hidden="true" preserveAspectRatio="${al} meet" data-px="${esc(spec)}"${at}>${ins}</svg>`;
 }
-const cacheP = new Map();
-function pic(spec) {
-  spec = spec && spec[0] !== "#" && spec !== "=" ? spec : "box"; let p = cacheP.get(spec); if (p) return p; const on = [];
-  if (spec[0] !== "=") spec.split("+").forEach((n, i) => [...(icons[n] || icons.box)].forEach((c, k) => c !== "." && on.push([k % 12 + i * 14, k / 12 | 0, c === "#" ? 1 : 2])));
-  else { // chữ cái màu chính, số và dấu màu phụ
-    const L = /\p{L}/u, mix = L.test(spec) || spec === "=01"; let o = 0;
-    for (const ch of [...spec.slice(1)].slice(0, 12)) {
-      const g = glyph(ch), c = mix && !/[\p{L} ]/u.test(ch) && !(spec === "=01" && ch === "0") ? 2 : 1;
-      g.forEach((r, y) => [...r].forEach((v, k) => { if (v === "#") for (let n = 0; n < 4; n++) on.push([(o + k) * 2 + n % 2, y * 2 + (n >> 1), c]); }));
-      o += g[0].length + 1;
-    }
-  }
-  if (!on.length) return pic("box");
-  const xs = on.map(q => q[0]), ys = on.map(q => q[1]), x0 = Math.min(...xs), y0 = Math.min(...ys);
-  p = { w: Math.max(...xs) - x0 + 1, h: Math.max(...ys) - y0 + 1, on: on.map(q => [q[0] - x0, q[1] - y0, q[2]]) }; cacheP.set(spec, p); return p;
-}
-/* split: mỗi điểm một hình chữ nhật để từng điểm bật lên được; không split thì gộp thành hai đường cho nhẹ */
-function picSvg(spec, { split = false, al = "xMidYMid", at = "" } = {}) {
-  const p = pic(spec), w = Math.max(12, p.w), h = Math.max(12, p.h), a = (w - p.w) / 2, b = (h - p.h) / 2;
-  const one = t => p.on.filter(q => q[2] === t).map(([x, y]) => `M${+(x + a + .05).toFixed(2)} ${+(y + b + .05).toFixed(2)}h.9v.9h-.9z`).join("");
-  return `<svg class="px" viewBox="0 0 ${w} ${h}" aria-hidden="true" preserveAspectRatio="${al} meet" data-px="${esc(spec)}"${at}>` + (split ? p.on.map(([x, y, t]) => `<rect class="${t === 1 ? "a" : "b"}" x="${x + a + .05}" y="${y + b + .05}" width=".9" height=".9" style="--d:${(x + y) * 14 | 0}ms"/>`).join("") : `<path class="a" d="${one(1)}"/><path class="b" d="${one(2)}"/>`) + "</svg>";
-}
-
-/* ---- Mép mảng màu ----
-   Slide có khổ 1280×720, chia lưới ô 20. Mảng màu nằm bên trái (l) hoặc bên trên (t), mép tan dần thành ô vuông.
-   Trang soạn, hình nhỏ, lúc trình chiếu và tệp PowerPoint đều vẽ từ cùng phép tính này. */
-const W = 1280, H = 720, S = 20, FR = { l: { b: 4.5, E: 380 }, t: { b: 2.5, E: 140 } };
-const cell = (E, b, i, j) => clamp(0, 1, (E + (hash(i, j) * b - b / 3) * S - (i + .5) * S) / S + .5); // phần của ô (i tính theo hướng loang) được tô
-function edgeRects(kind) { // các hình chữ nhật [x, y, w, h]
-  const { b, E } = FR[kind], up = kind === "t", out = [], n0 = Math.max(0, Math.floor(E / S - b / 3) - 1), m = (up ? W : H) / S; out.push(up ? [0, 0, W, n0 * S] : [0, 0, n0 * S, H]);
-  for (let i = n0; i < Math.ceil(E / S + b); i++) for (let j = 0; j < m; j++) { const c = cell(E, b, i, j); if (c <= .06) continue; const k = c > .55 ? 1 : c, o = (S - S * k) / 2, u = i * S + o, v = j * S + o, last = out[out.length - 1];
-    if (k === 1 && last && last.full === i && (up ? last[0] + last[2] === v : last[1] + last[3] === v)) { up ? last[2] += S : last[3] += S; continue; }
-    const r = up ? [v, u, S * k, S * k] : [u, v, S * k, S * k]; if (k === 1) r.full = i; out.push(r); }
-  return out;
-}
-/* Vân ô vuông mờ trong mảng màu, xếp theo bốn độ đậm: [[alpha, [[x, y, cạnh], …]], …] */
-function dust(kind, z = kind === "f" ? 1 : .55) {
-  const cols = kind === "l" ? Math.floor(FR.l.E / S - FR.l.b / 3) - 1 : W / S, rows = kind === "t" ? Math.floor(FR.t.E / S - FR.t.b / 3) - 1 : H / S, lv = [[], [], [], []];
-  for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) { const n = hash(c + 9, r + 4), a = (.03 + n * .09) * (kind === "f" ? c / cols : kind === "l" ? r / rows : .6) * z, q = S * (.4 + n * .2), k = Math.min(3, a / (.12 * z) * 4 | 0); if (a > .004) lv[k].push([+(c * S + (S - q) / 2).toFixed(1), +(r * S + (S - q) / 2).toFixed(1), +q.toFixed(1)]); }
-  return lv.map((l, k) => [(k + .5) / 4 * .12 * z, l]).filter(x => x[1].length);
-}
-{ // mỗi kiểu nền là một <symbol>, slide chỉ việc trỏ tới
-  const p = a => a.map(([x, y, w, h = w]) => `M${x} ${y}h${w}v${h}h${-w}z`).join(""), d = k => dust(k).map(([a, l]) => `<path fill="var(--on)" opacity="${a.toFixed(3)}" d="${p(l)}"/>`).join("");
-  document.body.insertAdjacentHTML("afterbegin", `<svg width="0" height="0" style="position:absolute" aria-hidden="true">${["l", "t"].map(k => `<symbol id="ne-${k}" viewBox="0 0 ${W} ${H}"><path fill="var(--c)" d="${p(edgeRects(k))}"/>${d(k)}</symbol>`).join("")}<symbol id="ne-f" viewBox="0 0 ${W} ${H}"><path fill="var(--c)" d="M0 0h${W}v${H}H0z"/>${d("f")}</symbol></svg>`);
-}
+const W = 1280, H = 720; // khổ slide
 
 /* ---- Biểu tượng của nút ---- */
 const IC = {
