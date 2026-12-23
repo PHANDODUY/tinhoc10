@@ -4,7 +4,7 @@ const fs = require("fs"), path = require("path"), { chromium } = require("playwr
 const RA = path.join(__dirname, "../../hinh"), chon = process.argv.slice(2);
 const T = require("./tat-ca.js");
 (async () => {
-  const b = await chromium.launch(), viec = Object.entries(T).filter(([ten]) => !chon.length || chon.some(c => c === ten || c.endsWith("-") && ten.startsWith(c))); let n = 0; // "7-" là mọi tranh của Bài 7
+  const b = await chromium.launch(), viec = Object.entries(T).filter(([ten]) => !chon.length || chon.some(c => c === ten || c.endsWith("-") && ten.startsWith(c) || c === "thieu" && !fs.existsSync(path.join(RA, `ve-${ten}.webp`)))); let n = 0; // "7-" là mọi tranh của Bài 7, "thieu" là tranh chưa có tệp
   await Promise.all([1, 2, 3, 4].map(async () => { // bốn trang vẽ cùng lúc
   const pg = await b.newPage({ viewport: { width: 1600, height: 1300 } });
   await pg.setContent(`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700&family=JetBrains+Mono:wght@700&display=swap"><style>body{margin:0;background:transparent}svg{display:block}</style><b style="font:700 20px 'Be Vietnam Pro'">Đọc mã ₫ ấ</b><b style="font:700 20px 'JetBrains Mono'">print("Xin chào")</b><div id="a"></div>`);

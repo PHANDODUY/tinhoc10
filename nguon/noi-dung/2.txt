@@ -1,90 +1,158 @@
-# 8|Mạng máy tính trong cuộc sống hiện đại|globe|nv-may+globe+wifi+chat+cloud|Nếu mất Internet một ngày, việc gì của em phải dừng đầu tiên?
-G Phân biệt được mạng LAN và Internet
-G Kể được Internet đã thay đổi cuộc sống ra sao
-G Hiểu “đám mây” là gì qua ví dụ
-== [Khởi động] Điện thoại của em vào Internet bằng cách nào? {phone}
-! Qua wifi, qua 4G, 5G, hay cả hai?
-= Cả hai. Ở nhà thường dùng wifi, ra đường dùng 4G hoặc 5G.
-== LAN và Internet khác nhau thế nào? {globe}
-> Nhiều mạng nhỏ nối với nhau thành mạng diện rộng (**WAN**). Internet là mạng diện rộng phủ cả thế giới.
-| So sánh | LAN (mạng cục bộ) | Internet
-| Phạm vi | Một nhà, một trường, một công ty | Toàn cầu
-| Cách kết nối | Dây mạng hoặc wifi, qua hub, switch | Qua router và nhà cung cấp dịch vụ
-| Chủ sở hữu | Có: gia đình, cơ quan | Không của riêng ai
-| Mất Internet thì sao? | Máy trong mạng vẫn thấy nhau, vẫn in được | Không vào được trang web
+# 8|Mạng máy tính trong cuộc sống hiện đại|globe|ve-8-bia|Mất Internet một ngày, việc gì phải dừng đầu tiên?
+G [ve-lan] Phân biệt LAN và Internet
+G [ve-8-dammay-nho] Hiểu “đám mây” là gì
+G [ve-8-thuphi] Kể ví dụ về IoT
+=== Kiểm tra bài cũ|5|
+? Câu 1. Đâu là trợ thủ số cá nhân?
+a [ve-7-tablet] Máy tính bảng
+a [ve-1-wifi] Bộ phát wifi
+a [ve-o-quat] Quạt máy
+a [ve-o-mayin] Máy in
+E Nhỏ gọn, giúp ghi chép, liên lạc, tra cứu.
+? Câu 2. iOS chạy trên máy nào? {ve-7-ios-to}
+a iPhone
+a Mọi hãng điện thoại
+a Máy tính để bàn
+a Tivi
+E iOS là của Apple. Android thì nhiều hãng cùng dùng.
+? Câu 3. Đèn pin đòi đọc danh bạ? {ve-7-quyen-to}
+a Từ chối
+a Đồng ý
+a Xoá danh bạ
+a Tắt máy
+E Chỉ cho phép những quyền thật cần.
+=== Khởi động|5|
+== Vào Internet bằng cách nào? {ve-8-vaomang}
+! Wifi, 4G hay cả hai?
+= Cả hai!
+% Ở nhà thường dùng wifi, ra đường dùng 4G hoặc 5G.
+== Mất Internet, việc nào dừng?
+* [ve-8-nhantin] Nhắn tin: dừng
+* [ve-8-xemphim] Xem phim: dừng
+* [ve-8-inlop] In trong phòng máy: vẫn được
+% Máy in và máy tính trong phòng máy nối với nhau bằng mạng LAN, nên mất Internet vẫn in được. Đây là chỗ dẫn vào bài.
+=== Hình thành kiến thức|20|
+== 1. LAN và Internet
+< [ve-lan] LAN :: Trong nhà, trường;;Có chủ sở hữu
+< [ve-internet] Internet :: Phủ toàn cầu;;Không của riêng ai
+% Nhiều mạng nhỏ nối với nhau thành mạng diện rộng (WAN). Internet là mạng diện rộng phủ cả thế giới.
+% Phạm vi: LAN (mạng cục bộ) Một nhà, một trường, một công ty; internet Toàn cầu.
+% Cách kết nối: LAN (mạng cục bộ) Dây mạng hoặc wifi, qua hub, switch; internet Qua router và nhà cung cấp dịch vụ.
+% Chủ sở hữu: LAN (mạng cục bộ) Có: gia đình, cơ quan; internet Không của riêng ai.
+% Mất Internet thì sao?: LAN (mạng cục bộ) Máy trong mạng vẫn thấy nhau, vẫn in được; internet Không vào được trang web.
 == Ba thiết bị nối mạng
-* [server] Hub và switch :: Nối các máy trong cùng một LAN. Hub gửi cho tất cả, switch gửi đúng máy cần nhận.
-* [compass] Router :: Người chỉ đường. Nhận ra dữ liệu cần ra ngoài thì chuyển qua cổng Internet.
-* [wifi] Bộ phát wifi :: Cho điện thoại, laptop vào mạng không cần dây.
-N [nerd] **Em có biết?** Cục phát wifi ở nhà thường là ba trong một: vừa là router, vừa là switch, vừa phát wifi. Vì vậy nó có cả cổng LAN và cổng Internet.
-== [Hoạt động] Tin nhắn đi qua mạng ra sao?
-> Bấm gửi. Tin nhắn được chia thành nhiều gói nhỏ, đi qua các bộ định tuyến rồi ghép lại.
+* [ve-8-switch] Switch :: Nối máy trong LAN
+* [ve-8-router] Router :: Nối LAN ra Internet
+* [ve-1-wifi] Bộ phát wifi :: Không cần dây
+% Hub và switch: Nối các máy trong cùng một LAN. Hub gửi cho tất cả, switch gửi đúng máy cần nhận.
+% Router: Người chỉ đường. Nhận ra dữ liệu cần ra ngoài thì chuyển qua cổng Internet.
+% Bộ phát wifi: Cho điện thoại, laptop vào mạng không cần dây.
+% Em có biết? Cục phát wifi ở nhà thường là ba trong một: vừa là router, vừa là switch, vừa phát wifi. Vì vậy nó có cả cổng LAN và cổng Internet.
+== Tin nhắn đi qua mạng ra sao?
 @ net
-== Internet đã thay đổi điều gì?
-* [cap] Học tập :: Kho bài giảng khổng lồ, lớp học trực tuyến, ôn thi mọi lúc mọi nơi.
-* [laptop] Làm việc :: Họp từ xa, nhiều người cùng sửa một tệp.
-* [chat] Giao tiếp :: Gọi video, nhắn tin, kết nối bạn bè ở xa.
-* [game] Giải trí :: Nghe nhạc, xem phim, chơi game cùng nhau.
-* [health] Sức khoẻ :: Đặt lịch khám, theo dõi nhịp tim, hỏi bác sĩ từ xa.
-* [warn] Mặt trái :: Tin giả, nghiện mạng, lộ thông tin cá nhân.
-== [Hoạt động] Mua hay thuê?
-> Ổ cứng của An đã đầy ảnh. An không mua ổ mới mà thuê chỗ chứa trên mạng.
-* [disk] Mua ổ cứng :: Trả tiền một lần. Hỏng hay mất thì mất ảnh.
-* [cloud] Thuê trên mạng :: Dùng ít trả ít. Có mạng là xem được, trên máy nào cũng được.
-= An đang dùng dịch vụ đám mây.
-== Điện toán đám mây là gì?
-> Là **thuê tài nguyên máy tính qua Internet**, dùng bao nhiêu trả bấy nhiêu.
-* [doc] Thuê phần mềm (SaaS) :: Dùng ngay: Gmail, Google Docs, Canva.
-* [code] Thuê nền tảng (PaaS) :: Có sẵn chỗ để viết và chạy ứng dụng.
-* [server] Thuê hạ tầng (IaaS) :: Thuê máy chủ, thuê ổ đĩa.
-== Vì sao nhiều người chọn đám mây? {cloud}
-* [globe] Dùng ở đâu cũng được :: Chỉ cần có mạng và tài khoản. Máy hỏng, dữ liệu vẫn còn.
-* [shield] Ổn định, an toàn :: Nhà cung cấp có đội ngũ chuyên nghiệp và máy chủ dự phòng.
-* [coin] Tiết kiệm :: Không phải mua máy, chỉ trả theo mức dùng. Nhiều dịch vụ miễn phí cho cá nhân.
-N Đổi lại, em phải có Internet và phải giữ kĩ mật khẩu tài khoản.
-== [Hoạt động] Có phải dịch vụ đám mây không?
-| Dịch vụ | Đám mây? | Vì sao
-| Gmail | Có | Dùng phần mềm thư và chỗ chứa của Google
-| Google Drive | Có | Thuê chỗ lưu trữ trên mạng
-| Canva | Có | Dùng phần mềm thiết kế ngay trên trình duyệt
-| Đọc báo điện tử | Không | Chỉ xem nội dung, không thuê tài nguyên nào
+% Bấm gửi. Tin nhắn được chia thành nhiều gói nhỏ, đi qua các bộ định tuyến rồi ghép lại.
+== 2. Internet thay đổi cuộc sống
+* [ve-8-hoctap] Học tập
+* [ve-2-tuxa] Làm việc
+* [ve-2-giaotiep] Giao tiếp
+* [ve-8-giaitri] Giải trí
+* [ve-2-yte] Sức khoẻ
+* [ve-8-mattrai] Mặt trái
+% Học tập: Kho bài giảng khổng lồ, lớp học trực tuyến, ôn thi mọi lúc mọi nơi.
+% Làm việc: Họp từ xa, nhiều người cùng sửa một tệp.
+% Giao tiếp: Gọi video, nhắn tin, kết nối bạn bè ở xa.
+% Giải trí: Nghe nhạc, xem phim, chơi game cùng nhau.
+% Sức khoẻ: Đặt lịch khám, theo dõi nhịp tim, hỏi bác sĩ từ xa.
+% Mặt trái: Tin giả, nghiện mạng, lộ thông tin cá nhân.
+== 3. Mua hay thuê chỗ chứa ảnh?
+< [ve-8-mua] Mua ổ cứng :: Trả tiền một lần;;Hỏng là mất ảnh
+< [ve-8-thue] Thuê trên mạng :: Dùng ít trả ít;;Xem trên máy nào cũng được
+% Ổ cứng của An đã đầy ảnh. An không mua ổ mới mà thuê chỗ chứa trên mạng.
+% Mua ổ cứng: Trả tiền một lần. Hỏng hay mất thì mất ảnh.
+% Thuê trên mạng: Dùng ít trả ít. Có mạng là xem được, trên máy nào cũng được.
+% An đang dùng dịch vụ đám mây.
+== Điện toán đám mây {ve-8-dammay}
+! **Thuê** phần mềm, chỗ chứa, máy chủ qua Internet.
+% Điện toán đám mây là thuê tài nguyên máy tính qua Internet, dùng bao nhiêu trả bấy nhiêu.
+== Ba kiểu thuê
+* [ve-8-saas] Phần mềm :: SaaS
+* [ve-8-paas] Nền tảng :: PaaS
+* [ve-8-iaas] Hạ tầng :: IaaS
+% Thuê phần mềm (SaaS), dùng ngay: Gmail, Google Docs, Canva. Thuê nền tảng (PaaS): có sẵn chỗ để viết và chạy ứng dụng. Thuê hạ tầng (IaaS): thuê máy chủ, thuê ổ đĩa.
+== Vì sao chọn đám mây?
+* [ve-8-moinoi] Dùng ở mọi nơi
+* [ve-8-antoan] Ổn định, an toàn
+* [ve-8-tietkiem] Tiết kiệm
+% Dùng ở đâu cũng được: Chỉ cần có mạng và tài khoản. Máy hỏng, dữ liệu vẫn còn.
+% Ổn định, an toàn: Nhà cung cấp có đội ngũ chuyên nghiệp và máy chủ dự phòng.
+% Tiết kiệm: Không phải mua máy, chỉ trả theo mức dùng. Nhiều dịch vụ miễn phí cho cá nhân.
+% Đổi lại, em phải có Internet và phải giữ kĩ mật khẩu tài khoản.
+== Có phải đám mây không?
+* [ve-8-gmail] Gmail :: Có
+* [ve-8-drive] Google Drive :: Có
+* [ve-8-canva] Canva :: Có
+* [ve-8-bao] Đọc báo :: Không
+% Gmail: đám mây? Có; vì sao Dùng phần mềm thư và chỗ chứa của Google.
+% Google Drive: đám mây? Có; vì sao Thuê chỗ lưu trữ trên mạng.
+% Canva: đám mây? Có; vì sao Dùng phần mềm thiết kế ngay trên trình duyệt.
+% Đọc báo điện tử: đám mây? Không; vì sao Chỉ xem nội dung, không thuê tài nguyên nào.
 % Che cột thứ hai và thứ ba, cho học sinh giơ tay chọn trước.
-== IoT: đồ vật cũng lên mạng
-> Trước đây nhân viên phải đến từng nhà đọc công tơ điện. Nay công tơ điện tử tự gửi số về.
-+ [plug] Công tơ đo :: Ghi số điện nhà em dùng
-+ [wifi] Gửi đi :: Truyền số liệu về công ty điện
-+ [server] Máy tính tiền :: Lập hoá đơn tự động
-N Trong IoT, thiết bị không bắt buộc phải qua Internet. Chúng có thể nối gần nhau bằng Bluetooth hoặc wifi.
+== 4. IoT: công tơ tự báo số
++ [ve-8-congto] 1. Công tơ đo
++ [ve-8-guiso] 2. Gửi số điện
++ [ve-8-hoadon] 3. Lập hoá đơn
+% Trước đây nhân viên phải đến từng nhà đọc công tơ điện. Nay công tơ điện tử tự gửi số về.
+% Công tơ đo: Ghi số điện nhà em dùng
+% Gửi đi: Truyền số liệu về công ty điện
+% Máy tính tiền: Lập hoá đơn tự động
+% Trong IoT, thiết bị không bắt buộc phải qua Internet. Chúng có thể nối gần nhau bằng Bluetooth hoặc wifi.
 == IoT quanh ta
-* [car] Thu phí không dừng :: Thẻ dán trên kính xe báo cho trạm thu phí, xe chạy qua không cần dừng.
-* [house] Nhà thông minh :: Bật máy lạnh từ xa, đèn tự sáng khi có người.
-* [farmer] Trang trại thông minh :: Theo dõi nhiệt độ chuồng nuôi, tự tưới cây.
-* [watch] Thiết bị đeo :: Đo nhịp tim, giấc ngủ rồi gửi cảnh báo.
-N Lợi ích chung: thu thập dữ liệu trên diện rộng, chạy liên tục ngày đêm, làm được cả ở nơi nguy hiểm cho con người.
-? Mạng wifi trong nhà em là loại mạng nào?
+* [ve-8-thuphi] Thu phí không dừng
+* [ve-2-nhatm] Nhà thông minh
+* [ve-2-nongnghiep] Trang trại
+* [ve-2-dhtm] Thiết bị đeo
+% Thu phí không dừng: Thẻ dán trên kính xe báo cho trạm thu phí, xe chạy qua không cần dừng.
+% Nhà thông minh: Bật máy lạnh từ xa, đèn tự sáng khi có người.
+% Trang trại thông minh: Theo dõi nhiệt độ chuồng nuôi, tự tưới cây.
+% Thiết bị đeo: Đo nhịp tim, giấc ngủ rồi gửi cảnh báo.
+% Lợi ích chung: thu thập dữ liệu trên diện rộng, chạy liên tục ngày đêm, làm được cả ở nơi nguy hiểm cho con người.
+=== Luyện tập|10|
+? Câu 1. Wifi ở nhà là mạng gì? {ve-8-wifinha}
 a LAN
 a Internet
-a Điện toán đám mây
+a Đám mây
 a Bluetooth
-E Wifi gia đình là mạng cục bộ. Nó nối ra Internet nhờ nhà cung cấp dịch vụ.
-? Em soạn bài trên Google Docs bằng trình duyệt. Em đang dùng dịch vụ gì?
-a Thuê phần mềm (SaaS)
-a Thuê hạ tầng (IaaS)
-a Thuê nền tảng (PaaS)
-a Không phải dịch vụ đám mây
-E Em dùng ngay phần mềm có sẵn, không cần cài đặt hay lo máy chủ.
-?? Các câu sau đúng hay sai?
-d Mất Internet, các máy trong LAN vẫn có thể gửi tệp cho nhau.
-s Internet thuộc sở hữu của một công ty lớn ở Mĩ.
-d Router dùng để nối các mạng LAN với nhau.
-s Muốn có IoT thì bắt buộc phải có Internet.
-E Internet không của riêng ai. Thiết bị IoT có thể nối với nhau bằng Bluetooth hoặc wifi trong phạm vi gần.
-== [Vận dụng] Xe khách và bộ giám sát hành trình {bus}
-! Cứ 30 giây, bộ giám sát trên xe lại gửi vị trí và tốc độ về máy chủ. Từ đó biết được tài xế vi phạm gì?
-= Ví dụ: chạy quá tốc độ, đi sai tuyến, dừng đỗ sai chỗ, lái quá giờ.
-R LAN ở phạm vi nhỏ, Internet phủ toàn cầu.
-R Đám mây là thuê phần mềm, nền tảng hoặc hạ tầng qua Internet.
-R IoT nối đồ vật thông minh để chúng tự gửi dữ liệu.
+E Đó là mạng cục bộ, nối ra Internet nhờ nhà mạng.
+? Câu 2. Google Docs là kiểu thuê nào? {ve-8-docs}
+a Phần mềm (SaaS)
+a Hạ tầng (IaaS)
+a Nền tảng (PaaS)
+a Không phải đám mây
+E Dùng ngay phần mềm có sẵn, không cần cài đặt.
+?? Câu 3. Đúng hay sai?
+d [ve-lan] Mất Internet, LAN vẫn gửi tệp được.
+s [ve-internet] Internet là của một công ty ở Mĩ.
+d [ve-8-router] Router nối các mạng với nhau.
+s [ve-8-bluetooth] IoT bắt buộc phải có Internet.
+E Internet không của riêng ai. IoT có thể nối bằng Bluetooth.
+=== Vận dụng|5|
+== Xe khách tự gửi dữ liệu {ve-8-xekhach}
+! Gửi vị trí và tốc độ. Từ đó biết được gì?
+% Cứ 30 giây, bộ giám sát trên xe lại gửi vị trí và tốc độ về máy chủ. Từ đó biết được tài xế vi phạm gì? Cho các nhóm bàn 2 phút.
+== Phát hiện bốn vi phạm
+* [ve-8-quatocdo] Quá tốc độ
+* [ve-8-saituyen] Sai tuyến
+* [ve-8-saicho] Đỗ sai chỗ
+* [ve-8-quagio] Lái quá giờ
+== Việc về nhà
+* [ve-8-v1] Kể 5 dịch vụ đám mây
+* [ve-8-v2] Tìm router ở nhà
+* [ve-doc-9] Đọc trước Bài 9
+% Bộ phát wifi ở nhà thường là ba trong một: vừa là router, vừa là switch, vừa phát wifi. Tìm cổng LAN và cổng Internet ở mặt sau. Bài 9 là An toàn trên không gian mạng.
+R [ve-lan] LAN nhỏ, có chủ sở hữu
+R [ve-internet] Internet phủ toàn cầu
+R [ve-8-dammay-nho] Đám mây là thuê qua Internet
+R [ve-8-thuphi] IoT: đồ vật tự gửi dữ liệu
 # 9|An toàn trên không gian mạng|shield|ve-bia-an-toan|“Bạn đã trúng thưởng, bấm vào đây để nhận.” Em sẽ làm gì?
 G [ve-nhan-ra] Nhận ra nguy cơ trên mạng
 G [ve-phan-biet] Phân biệt virus, worm, trojan
@@ -233,83 +301,151 @@ R [ve-giu-mk] Giữ kín thông tin
 R [ve-khong-bam] Không mở thứ lạ
 R [ve-phan-biet] Virus bám, worm lan, trojan lừa
 R [ve-ke] Bị bắt nạt thì nói ra
-# 10|Thực hành khai thác tài nguyên trên Internet|search|nv-hijab+search+globe+cap+books|Có hàng triệu bài giảng miễn phí ngoài kia. Làm sao tìm đúng cái em cần?
-G Tìm được tài liệu học tập miễn phí
-G Dùng được công cụ dịch tự động
-G Biết kiểm tra nguồn có đáng tin không
-== [Khởi động] Em muốn luyện nghe tiếng Anh {headphones}
-! Em sẽ gõ gì vào ô tìm kiếm? Kết quả đầu tiên có chắc là tốt nhất không?
-= Chưa chắc. Nhiều kết quả đầu là quảng cáo. Cần biết cách tìm và cách chọn.
-== Bốn kho học liệu nên thử
-> Đây là các trang **học liệu mở**: chia sẻ miễn phí để mọi người cùng học.
-* [play] Khan Academy :: Video bài giảng và bài tập nhiều môn.
-* [flask] PhET :: Thí nghiệm ảo Vật lí, Hoá học, Toán.
-* [globe] Wikipedia :: Bắt đầu tìm hiểu rất tốt, nhớ xem nguồn dẫn.
-* [book] igiaoduc.vn :: Kho bài giảng của ngành giáo dục.
+# 10|Thực hành khai thác tài nguyên trên Internet|search|ve-10-bia|Hàng triệu bài giảng miễn phí ngoài kia. Tìm sao cho đúng?
+G [ve-10-filetype] Tìm học liệu miễn phí
+G [ve-10-go] Dùng công cụ dịch tự động
+G [ve-10-ai] Kiểm tra nguồn tin
+=== Kiểm tra bài cũ|5|
+? Câu 1. Worm lây thế nào?
+a [ve-worm-n] Tự lan qua mạng
+a [ve-virus-n] Bám vào tệp
+a [ve-trojan-n] Lừa em tự cài
+a [ve-o-mayin] Qua máy in
+E Virus bám vào tệp. Trojan giả làm thứ có ích.
+? Câu 2. Gặp đường dẫn lạ? {ve-link-la-to}
+a Không bấm
+a Bấm thử xem sao
+a Gửi cho bạn bè
+a Để dành mở sau
+E Đường dẫn lạ có thể dẫn tới trang lừa đảo.
+? Câu 3. Bị bắt nạt, không nên làm gì?
+a [ve-bat-nat] Cãi lại
+a [ve-chup] Lưu bằng chứng
+a [ve-ke] Kể với người lớn
+a [ve-goi-111] Gọi 111
+E Cãi lại chỉ làm mọi chuyện nặng thêm.
+=== Khởi động|5|
+== Muốn luyện nghe tiếng Anh {ve-10-nghe}
+! Em gõ gì vào ô tìm kiếm?
+% Mời hai, ba bạn đọc từ khoá của mình. Ghi lên bảng để cuối bài so lại.
+== Kết quả đầu đã tốt nhất? {ve-10-quangcao}
+! Nhìn kĩ dòng trên cùng.
+= Chưa chắc!
+% Nhiều kết quả đầu là quảng cáo. Cần biết cách tìm và cách chọn.
+=== Hình thành kiến thức|15|
+== 1. Bốn kho học liệu mở
+* [ve-10-khan] Khan Academy :: Video bài giảng
+* [ve-10-phet] PhET :: Thí nghiệm ảo
+* [ve-10-wiki] Wikipedia :: Bách khoa
+* [ve-10-igd] igiaoduc.vn :: Bài giảng Việt
+% Đây là các trang học liệu mở: chia sẻ miễn phí để mọi người cùng học.
+% Khan Academy: Video bài giảng và bài tập nhiều môn.
+% PhET: Thí nghiệm ảo Vật lí, Hoá học, Toán.
+% Wikipedia: Bắt đầu tìm hiểu rất tốt, nhớ xem nguồn dẫn.
+% igiaoduc.vn: Kho bài giảng của ngành giáo dục.
 == Dạo một vòng igiaoduc.vn
-> Kho học liệu của ngành giáo dục Việt Nam, dùng miễn phí.
-+ [globe] Vào trang :: Gõ igiaoduc.vn trên trình duyệt
-+ [folder] Mở Học liệu số :: Danh mục ở bên trái, chia theo môn học
-+ [cap] Chọn môn và lớp :: Ví dụ Toán, lớp 10
-+ [play] Xem bài giảng :: Bấm vào ảnh bài học rồi chọn Học trực tuyến
-== Mẹo tìm kiếm chính xác {search}
-| Gõ thêm | Để làm gì | Ví dụ
-| “ ” | Tìm đúng nguyên cụm từ | “hệ nhị phân”
-| site: | Chỉ tìm trong một trang | thi học kì site:edu.vn
-| filetype: | Tìm theo loại tệp | tin học 10 filetype:pdf
-| − | Bỏ bớt một từ | python −rắn
-== Từ khoá tốt, từ khoá chưa tốt
-< [thumbdown] Chưa tốt :: “bài tập” ;; “cho em hỏi cách học tiếng Anh sao cho giỏi ạ” ;; Quá chung hoặc quá dài, máy khó hiểu
-< [thumb] Tốt hơn :: “bài tập hệ nhị phân lớp 10 có đáp án” ;; “luyện nghe tiếng Anh A2 phụ đề” ;; Có chủ đề, có trình độ, có loại tài liệu
-== [Thực hành] Nhiệm vụ 1. Tìm học liệu
-+ [=1] Chọn chủ đề :: Ví dụ: hệ nhị phân
-+ [=2] Tìm :: Dùng ít nhất một mẹo ở slide trước
-+ [=3] Chọn :: Lấy hai kết quả tốt nhất
-+ [=4] Ghi lại :: Tên trang, tác giả, đường dẫn
-: 7
-== Ba cách đưa nội dung vào Google Dịch
-* [keys] Gõ hoặc dán chữ :: Bản dịch hiện ra ngay ở khung bên cạnh.
-* [mic] Nói vào micro :: Máy nghe, viết ra chữ rồi dịch.
-* [doc] Tải tệp lên :: Dịch cả tệp Word, Excel, PowerPoint hay PDF.
-N [headphones] Bấm biểu tượng **loa** để nghe máy đọc. Bấm lần thứ hai, máy đọc chậm hơn. Rất hợp để luyện phát âm.
-== [Thực hành] Nhiệm vụ 2. Dịch tự động
-+ [lang] Mở Google Dịch :: Chọn ngôn ngữ nguồn và ngôn ngữ đích
-+ [keys] Đưa nội dung vào :: Gõ, nói hoặc tải tệp
-+ [eye] Đọc lại :: Tìm chỗ dịch chưa ổn
-+ [pen] Sửa :: Chỉnh cho tự nhiên, đúng nghĩa
-: 7
++ [ve-10-i1] 1. Vào trang
++ [ve-10-i2] 2. Mở Học liệu số
++ [ve-10-i3] 3. Chọn môn, lớp
++ [ve-10-i4] 4. Xem bài giảng
+% Kho học liệu của ngành giáo dục Việt Nam, dùng miễn phí.
+% Vào trang: Gõ igiaoduc.vn trên trình duyệt
+% Mở Học liệu số: Danh mục ở bên trái, chia theo môn học
+% Chọn môn và lớp: Ví dụ Toán, lớp 10
+% Xem bài giảng: Bấm vào ảnh bài học rồi chọn Học trực tuyến
+== 2. Bốn mẹo tìm kiếm
+* [ve-10-ngoackep] “ ” :: Đúng cả cụm từ
+* [ve-10-site] site: :: Trong một trang
+* [ve-10-filetype] filetype: :: Theo loại tệp
+* [ve-10-tru] Dấu trừ :: Bỏ bớt một từ
+% “ ”: để làm gì Tìm đúng nguyên cụm từ; ví dụ “hệ nhị phân”
+% site:: để làm gì Chỉ tìm trong một trang; ví dụ thi học kì site:edu.vn.
+% filetype:: để làm gì Tìm theo loại tệp; ví dụ tin học 10 filetype:pdf.
+% −: để làm gì Bỏ bớt một từ; ví dụ python −rắn.
+== Từ khoá tốt, chưa tốt
+< [ve-10-xau] Chưa tốt :: Quá chung;;Hoặc quá dài
+< [ve-10-tot] Tốt hơn :: Rõ chủ đề, trình độ;;Rõ loại tài liệu
+% Chưa tốt: “bài tập”; “cho em hỏi cách học tiếng Anh sao cho giỏi ạ”; Quá chung hoặc quá dài, máy khó hiểu.
+% Tốt hơn: “bài tập hệ nhị phân lớp 10 có đáp án”; “luyện nghe tiếng Anh A2 phụ đề”; Có chủ đề, có trình độ, có loại tài liệu.
+== 3. Ba cách nhập vào Google Dịch
+* [ve-10-go] Gõ chữ
+* [ve-10-noi] Nói vào micro
+* [ve-10-tai] Tải tệp lên
+% Gõ hoặc dán chữ: Bản dịch hiện ra ngay ở khung bên cạnh.
+% Nói vào micro: Máy nghe, viết ra chữ rồi dịch.
+% Tải tệp lên: Dịch cả tệp Word, Excel, PowerPoint hay PDF.
+% Bấm biểu tượng loa để nghe máy đọc. Bấm lần thứ hai, máy đọc chậm hơn. Rất hợp để luyện phát âm.
 == Máy dịch hay sai ở đâu?
-| Kiểu câu | Ví dụ | Vì sao dễ sai
-| Từ nhiều nghĩa | “bank” là ngân hàng hay bờ sông? | Máy phải đoán theo ngữ cảnh
-| Thành ngữ | “It’s raining cats and dogs” | Dịch từng chữ thì thành vô nghĩa
-| Từ chuyên môn | “mouse” trong Tin học là chuột máy tính | Cần biết bài đang nói về môn gì
-| Tên riêng | Tên người, tên đường | Đôi khi bị dịch luôn thành nghĩa
-== Nguồn này có đáng tin không?
-* [user] Ai viết? :: Có tên tác giả hoặc cơ quan rõ ràng.
-* [clock] Viết khi nào? :: Thông tin có quá cũ không?
-* [link] Dựa vào đâu? :: Có dẫn nguồn, có số liệu.
-* [users] Nơi khác nói sao? :: So với ít nhất hai nguồn nữa.
-? Muốn tìm tệp PDF về Python, em gõ gì?
+* [ve-10-bank] Từ nhiều nghĩa
+* [ve-10-thanhngu] Thành ngữ
+* [ve-10-mouse] Từ chuyên môn
+* [ve-10-tenrieng] Tên riêng
+% Từ nhiều nghĩa: ví dụ “bank” là ngân hàng hay bờ sông?; vì sao dễ sai Máy phải đoán theo ngữ cảnh.
+% Thành ngữ: ví dụ “It’s raining cats and dogs”; vì sao dễ sai Dịch từng chữ thì thành vô nghĩa.
+% Từ chuyên môn: ví dụ “mouse” trong Tin học là chuột máy tính; vì sao dễ sai Cần biết bài đang nói về môn gì.
+% Tên riêng: ví dụ Tên người, tên đường; vì sao dễ sai Đôi khi bị dịch luôn thành nghĩa.
+% “It’s raining cats and dogs” nghĩa là mưa rất to.
+== 4. Nguồn có đáng tin không?
+* [ve-10-ai] Ai viết?
+* [ve-10-khinao] Viết khi nào?
+* [ve-10-dauvao] Dựa vào đâu?
+* [ve-10-noikhac] Nơi khác nói sao?
+% Ai viết?: Có tên tác giả hoặc cơ quan rõ ràng.
+% Viết khi nào?: Thông tin có quá cũ không?
+% Dựa vào đâu?: Có dẫn nguồn, có số liệu.
+% Nơi khác nói sao?: So với ít nhất hai nguồn nữa.
+=== Luyện tập|15|
+== Nhiệm vụ 1. Tìm học liệu
++ [ve-10-n1] 1. Chọn chủ đề
++ [ve-10-n2] 2. Tìm bằng mẹo
++ [ve-10-n3] 3. Chọn hai trang
++ [ve-10-n4] 4. Ghi lại
+% Chọn chủ đề: Ví dụ: hệ nhị phân
+% Tìm: Dùng ít nhất một mẹo ở slide trước
+% Chọn: Lấy hai kết quả tốt nhất
+% Ghi lại: Tên trang, tác giả, đường dẫn
+% Thời gian: 5 phút.
+== Nhiệm vụ 2. Dịch tự động
++ [ve-10-d1] 1. Mở Google Dịch
++ [ve-10-go] 2. Đưa nội dung vào
++ [ve-10-d3] 3. Đọc lại
++ [ve-10-d4] 4. Sửa cho đúng
+% Mở Google Dịch: Chọn ngôn ngữ nguồn và ngôn ngữ đích
+% Đưa nội dung vào: Gõ, nói hoặc tải tệp
+% Đọc lại: Tìm chỗ dịch chưa ổn
+% Sửa: Chỉnh cho tự nhiên, đúng nghĩa
+% Thời gian: 5 phút.
+? Câu 1. Tìm tệp PDF, gõ gì? {ve-10-pdf}
 a python filetype:pdf
 a python site:pdf
-a “python pdf” −pdf
+a python −pdf
 a pdf:python.com
-E filetype: giúp lọc theo loại tệp.
-? Dịch bằng máy xong, em nên làm gì?
-a Đọc lại và sửa chỗ chưa đúng
-a Nộp luôn vì máy luôn đúng
+E filetype: lọc theo loại tệp.
+? Câu 2. Dịch máy xong, làm gì? {ve-10-dichxong}
+a Đọc lại và sửa
+a Nộp luôn
 a Dịch lại mười lần
 a Xoá bản gốc
-E Máy hay nhầm từ chuyên môn và câu nhiều nghĩa.
-?? Các câu sau đúng hay sai?
-s Kết quả tìm kiếm đứng đầu luôn là kết quả đúng nhất.
-d Gõ “site:edu.vn” thì chỉ tìm trong các trang có đuôi edu.vn.
-d Google Dịch nghe được giọng nói và đọc được bản dịch.
-s Bài viết trên mạng không ghi tác giả vẫn dùng làm nguồn chính được.
-E Kết quả đầu có thể là quảng cáo. Nguồn không rõ tác giả chỉ nên dùng để tham khảo, phải so với nơi khác.
-== [Vận dụng] Sổ tay học liệu của lớp {book}
-! Mỗi nhóm giới thiệu một trang học tập hay: dùng để học gì, vì sao đáng tin.
-= Gộp lại thành một bảng chung để cả lớp cùng dùng.
-R Dùng “ ”, site:, filetype: để tìm nhanh và đúng.
-R Máy dịch giúp được nhiều, nhưng phải đọc lại.
-R Luôn hỏi: ai viết, khi nào, dựa vào đâu.
+E Máy hay nhầm từ chuyên môn, từ nhiều nghĩa.
+?? Câu 3. Đúng hay sai?
+s [ve-10-hangdau] Kết quả đứng đầu luôn đúng nhất.
+d [ve-10-site] site:edu.vn chỉ tìm trong trang edu.vn.
+d [ve-10-noi] Google Dịch nghe được giọng nói.
+s [ve-10-khongten] Bài không tên tác giả là nguồn tốt.
+E Kết quả đầu có thể là quảng cáo. Nguồn không rõ tác giả phải so với nơi khác.
+=== Vận dụng|5|
+== Sổ tay học liệu của lớp {ve-10-sotay}
+! Mỗi nhóm giới thiệu một trang hay.
+% Gộp lại thành một bảng chung để cả lớp cùng dùng.
+== Ghi đủ ba điều
+* [ve-10-s1] Tên trang
+* [ve-10-s2] Để học gì
+* [ve-10-s3] Vì sao đáng tin
+== Việc về nhà
+* [ve-10-v1] Tìm thêm 3 trang học tập
+* [ve-10-v2] Dịch một đoạn, sửa lại
+* [ve-doc-11] Đọc trước Bài 11
+% Bài 11 là Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền.
+R [ve-10-ngoackep] Dùng “ ”, site:, filetype:
+R [ve-10-d4] Máy dịch xong phải đọc lại
+R [ve-10-ai] Ai viết, khi nào, dựa vào đâu?
