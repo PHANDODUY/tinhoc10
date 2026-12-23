@@ -1,343 +1,601 @@
-# 12|Phần mềm thiết kế đồ hoạ|palette|nv-vay+palette+pencil+shapes+image|Logo in trên cây bút và trên tấm biển 10 mét, vì sao đều sắc nét?
-G Phân biệt được hình vectơ và hình điểm ảnh
-G Nhận ra các phần trên màn hình Inkscape
-G Tạo và lưu được bản vẽ đầu tiên
-== [Khởi động] Phóng to hai hình này
-> Kéo thanh trượt. Hình nào vỡ, hình nào vẫn nét?
+# 12|Phần mềm thiết kế đồ hoạ|palette|ve-12-bia|Logo trên cây bút và trên biển 10 mét, sao đều nét?
+G [ve-12-vecto] Phân biệt vectơ, điểm ảnh
+G [ve-12-inkscape] Làm quen Inkscape
+G [ve-12-b4] Tạo và lưu bản vẽ
+=== Kiểm tra bài cũ|5|
+? Câu 1. Việc nào vi phạm bản quyền?
+a [ve-11-be] Phá khoá phần mềm
+a [ve-11-inkscape] Cài phần mềm nguồn mở
+a [ve-11-xinphep] Xin phép tác giả
+a [ve-11-giayphep] Đọc giấy phép
+E Phá khoá là phá lớp bảo vệ của tác giả.
+? Câu 2. Có quyền tác giả từ khi nào? {ve-11-tacgia}
+a Ngay khi làm xong
+a Khi đã đăng kí
+a Khi bán được
+a Khi đủ 18 tuổi
+E Không cần đăng kí vẫn có quyền.
+? Câu 3. Chia sẻ tin giả thì sao? {ve-11-chiase}
+a Vẫn có thể bị phạt
+a Không sao cả
+a Chỉ người bịa bị phạt
+a Được khen thưởng
+E Người chia sẻ cũng chịu trách nhiệm.
+=== Khởi động|5|
+== Phóng to hai hình này
+> Hình nào vỡ, hình nào vẫn nét?
 @ zoom
-== Thiết kế đồ hoạ là gì?
-> Là dùng **hình ảnh, chữ và ý tưởng** để truyền thông điệp tới người xem.
-* [star] Logo, nhận diện :: Nhìn là nhớ ngay thương hiệu, câu lạc bộ, trường học.
-* [horn] Quảng bá :: Poster, tờ rơi, ảnh bìa mạng xã hội.
-* [box] Bao bì, ấn phẩm :: Vỏ hộp, bìa sách, thiệp mời.
-* [phone] Giao diện :: Màn hình ứng dụng, trang web, trò chơi.
-== Hai loại hình trên máy tính
-< [but] Hình vectơ :: Vẽ bằng đường nét và công thức toán học ;; Phóng to vẫn nét, tệp không nặng thêm ;; Hợp với logo, biểu tượng, bản vẽ kĩ thuật ;; Phần mềm: Inkscape, Illustrator, CorelDRAW
-< [grid] Hình điểm ảnh :: Ghép từ nhiều ô màu nhỏ ;; Phóng to thì vỡ, ảnh càng to tệp càng nặng ;; Hợp với ảnh chụp nhiều chi tiết ;; Phần mềm: GIMP, Photoshop
-N Đổi vectơ sang điểm ảnh thì dễ. Đổi ngược lại thì khó giữ được chất lượng.
-== Inkscape: phần mềm vẽ miễn phí
-> Tải tại inkscape.org, có bản cho Windows, macOS và Linux.
-* [toolbox] Hộp công cụ :: Bên trái. Chọn, vẽ hình, viết chữ.
-* [doc] Vùng làm việc :: Ở giữa. Vẽ được cả bên ngoài trang giấy.
-* [palette] Bảng màu :: Bên dưới. Bấm để tô màu.
-* [gear] Thanh điều khiển thuộc tính :: Bên trên. Chỉnh thông số của công cụ đang chọn.
-* [list] Bảng chọn :: Trên cùng. File, Edit, Object, Path, Text.
-* [magnet] Thanh kết dính :: Giúp hình tự bắt dính vào mép, vào tâm.
-== Lớp: vẽ sau nằm trên {layers}
-> Các hình xếp chồng lên nhau như những tờ giấy trên bàn.
-* [layers] Quy tắc :: Hình vẽ trước nằm dưới. Hình vẽ sau nằm trên và che hình dưới.
-* [up] Đưa lên :: Chọn hình, bấm Page Up. Bấm Home để lên trên cùng.
-* [down] Đưa xuống :: Chọn hình, bấm Page Down. Bấm End để xuống dưới cùng.
-N Vẽ xong mà không thấy hình đâu? Có thể nó đang bị hình khác che mất.
-== [Thực hành] Bản vẽ đầu tiên
-+ [doc] Tạo tệp mới :: Bấm Ctrl + N
-+ [shapes] Vẽ hình :: Chọn công cụ rồi kéo chuột
-+ [paint] Tô màu :: Chọn hình, bấm một màu
-+ [disk] Lưu lại :: Bấm Ctrl + S
-N Giữ **Ctrl** khi kéo để có hình vuông hoặc hình tròn thật đều.
-== Tô màu bằng bảng màu
-< [paint] Màu bên trong (Fill) :: Chọn hình ;; Bấm vào một màu
-< [pen] Màu viền (Stroke) :: Chọn hình ;; Giữ **Shift** rồi bấm vào một màu
-== Lưu tệp nào để làm gì?
-* [but] SVG :: Lưu để lần sau mở ra sửa tiếp.
-* [image] PNG :: Xuất ra để gửi bạn bè, chèn vào slide.
-! Sửa tiếp thì giữ SVG. Chia sẻ thì xuất PNG.
-== [Thực hành] Nhiệm vụ 1. Vẽ bông hoa
-+ [oval] Vẽ nhuỵ :: Một hình tròn, giữ Ctrl khi kéo
-+ [brush] Vẽ một cánh :: Một hình elip dài, tô màu em thích
-+ [layers] Nhân đôi :: Ctrl + D để có thêm cánh hoa
-+ [rotate] Xoay :: Bấm vào cánh hai lần, kéo mũi tên ở góc
-+ [flower] Ghép lại :: Kéo từng cánh vào quanh nhuỵ
-: 8
-== [Thực hành] Nhiệm vụ 2. Vẽ Quốc kì Việt Nam
-+ [star] Vẽ ngôi sao :: Công cụ sao, Corners 5, Spoke ratio 0.4, tô vàng
-+ [rect] Vẽ nền :: Hình chữ nhật dài 3 phần, rộng 2 phần, tô đỏ
-+ [layers] Đổi lớp :: Nền vẽ sau nên che sao. Bấm End để đưa nền xuống
-+ [target] Canh giữa :: Đặt ngôi sao vào chính giữa lá cờ
-N Sao phải có một cánh hướng thẳng lên trên.
-: 8
-? Thiết kế logo cho trường thì nên dùng loại hình nào?
+% Kéo thanh trượt. Hình bên trái là hình vectơ, hình bên phải là hình điểm ảnh.
+== Cùng một logo {ve-12-logo}
+! In nhỏ hay in to đều nét. Vì sao?
+% Logo được vẽ bằng hình vectơ. Bài học hôm nay sẽ giải thích.
+=== Hình thành kiến thức|20|
+== 1. Thiết kế đồ hoạ quanh em
+* [ve-12-logo1] Logo
+* [ve-12-poster] Poster
+* [ve-12-baobi] Bao bì
+* [ve-12-giaodien] Giao diện
+% Là dùng hình ảnh, chữ và ý tưởng để truyền thông điệp tới người xem.
+% Logo, nhận diện: Nhìn là nhớ ngay thương hiệu, câu lạc bộ, trường học.
+% Quảng bá: Poster, tờ rơi, ảnh bìa mạng xã hội.
+% Bao bì, ấn phẩm: Vỏ hộp, bìa sách, thiệp mời.
+% Giao diện: Màn hình ứng dụng, trang web, trò chơi.
+== 2. Hai loại hình
+< [ve-12-vecto] Hình vectơ :: Vẽ bằng đường, công thức;;Phóng to vẫn nét;;Hợp với logo
+< [ve-12-diemanh] Hình điểm ảnh :: Ghép từ các ô màu;;Phóng to thì vỡ;;Hợp với ảnh chụp
+% Hình vectơ: Vẽ bằng đường nét và công thức toán học; Phóng to vẫn nét, tệp không nặng thêm; Hợp với logo, biểu tượng, bản vẽ kĩ thuật; Phần mềm: Inkscape, Illustrator, CorelDRAW.
+% Hình điểm ảnh: Ghép từ nhiều ô màu nhỏ; Phóng to thì vỡ, ảnh càng to tệp càng nặng; Hợp với ảnh chụp nhiều chi tiết; Phần mềm: GIMP, Photoshop.
+% Đổi vectơ sang điểm ảnh thì dễ. Đổi ngược lại thì khó giữ được chất lượng.
+== 3. Màn hình Inkscape {ve-12-manhinh}
+- [=1] Bảng chọn
+- [=2] Thanh thuộc tính
+- [=3] Hộp công cụ
+- [=4] Vùng làm việc
+- [=5] Bảng màu
+% Tải tại inkscape.org, có bản cho Windows, macOS và Linux.
+% Hộp công cụ: Bên trái. Chọn, vẽ hình, viết chữ.
+% Vùng làm việc: Ở giữa. Vẽ được cả bên ngoài trang giấy.
+% Bảng màu: Bên dưới. Bấm để tô màu.
+% Thanh điều khiển thuộc tính: Bên trên. Chỉnh thông số của công cụ đang chọn.
+% Bảng chọn: Trên cùng. File, Edit, Object, Path, Text.
+% Thanh kết dính: Giúp hình tự bắt dính vào mép, vào tâm.
+== Vẽ sau nằm trên
+* [ve-12-lop] Hình 2 che hình 1
+* [ve-12-len] Page Up: đưa lên
+* [ve-12-xuong] Page Down: đưa xuống
+% Các hình xếp chồng lên nhau như những tờ giấy trên bàn.
+% Quy tắc: Hình vẽ trước nằm dưới. Hình vẽ sau nằm trên và che hình dưới.
+% Đưa lên: Chọn hình, bấm Page Up. Bấm Home để lên trên cùng.
+% Đưa xuống: Chọn hình, bấm Page Down. Bấm End để xuống dưới cùng.
+% Vẽ xong mà không thấy hình đâu? Có thể nó đang bị hình khác che mất.
+== Bản vẽ đầu tiên
++ [ve-12-b1] 1. Tạo tệp mới
++ [ve-12-b2] 2. Vẽ hình
++ [ve-12-b3] 3. Tô màu
++ [ve-12-b4] 4. Lưu lại
+% Tạo tệp mới: Bấm Ctrl + N
+% Vẽ hình: Chọn công cụ rồi kéo chuột
+% Tô màu: Chọn hình, bấm một màu
+% Lưu lại: Bấm Ctrl + S
+% Giữ Ctrl khi kéo để có hình vuông hoặc hình tròn thật đều.
+== Tô bên trong, tô viền
+< [ve-12-fill] Bên trong (Fill) :: Bấm vào một màu
+< [ve-12-stroke] Đường viền (Stroke) :: Giữ Shift, bấm một màu
+% Màu bên trong (Fill): Chọn hình; Bấm vào một màu.
+% Màu viền (Stroke): Chọn hình; Giữ Shift rồi bấm vào một màu.
+== Lưu tệp nào?
+< [ve-12-svg] SVG :: Để mở ra sửa tiếp
+< [ve-12-png] PNG :: Để gửi bạn, chèn vào slide
+% SVG: Lưu để lần sau mở ra sửa tiếp.
+% PNG: Xuất ra để gửi bạn bè, chèn vào slide.
+% Sửa tiếp thì giữ SVG. Chia sẻ thì xuất PNG.
+=== Luyện tập|10|
+== Nhiệm vụ 1. Vẽ bông hoa
++ [ve-12-h1] 1. Vẽ nhuỵ
++ [ve-12-h2] 2. Vẽ một cánh
++ [ve-12-h3] 3. Nhân đôi, xoay
++ [ve-12-h4] 4. Ghép lại
+% Vẽ nhuỵ: Một hình tròn, giữ Ctrl khi kéo
+% Vẽ một cánh: Một hình elip dài, tô màu em thích
+% Nhân đôi: Ctrl + D để có thêm cánh hoa
+% Xoay: Bấm vào cánh hai lần, kéo mũi tên ở góc
+% Ghép lại: Kéo từng cánh vào quanh nhuỵ
+== Nhiệm vụ 2. Vẽ Quốc kì
++ [ve-12-q1] 1. Vẽ ngôi sao
++ [ve-12-q2] 2. Vẽ nền đỏ
++ [ve-12-q3] 3. Đưa nền xuống
++ [ve-12-q4] 4. Canh giữa
+% Vẽ ngôi sao: Công cụ sao, Corners 5, Spoke ratio 0.4, tô vàng
+% Vẽ nền: Hình chữ nhật dài 3 phần, rộng 2 phần, tô đỏ
+% Đổi lớp: Nền vẽ sau nên che sao. Bấm End để đưa nền xuống
+% Canh giữa: Đặt ngôi sao vào chính giữa lá cờ
+% Sao phải có một cánh hướng thẳng lên trên.
+? Câu 1. Logo trường nên dùng gì?
+a [ve-12-vecto] Hình vectơ
+a [ve-12-diemanh] Hình điểm ảnh
+a [ve-12-chupman] Ảnh chụp màn hình
+a [ve-7-gif] Ảnh động
+E Logo in nhỏ, in to đều phải nét.
+?? Câu 2. Đúng hay sai?
+s [ve-12-vecto] Phóng to hình vectơ thì bị vỡ.
+d [ve-12-inkscape] Inkscape là phần mềm miễn phí.
+d [ve-12-lop] Hình vẽ sau nằm ở trên.
+s [ve-12-tren] Chỉ vẽ được trong trang giấy.
+E Vectơ luôn nét. Vẽ được cả bên ngoài trang giấy.
+% Tệp Inkscape lưu mặc định có đuôi SVG, là định dạng hình vectơ phổ biến trên web.
+=== Vận dụng|5|
+== Hình tròn có màu gì? {ve-12-tron}
+! Bấm đỏ, giữ Shift bấm đỏ, rồi bấm cam.
+= Trong màu cam, viền màu đỏ
+% Màu tô bấm sau thay màu tô bấm trước. Bấm màu khi giữ Shift thì đổi màu viền.
+== Logo của lớp em {ve-12-lopem}
+! Em sẽ vẽ hình gì, dùng màu gì?
+% Cho mỗi nhóm phác ra giấy một logo chỉ gồm hình tròn, hình chữ nhật, ngôi sao và tên lớp.
+== Việc về nhà
+* [ve-12-inkscape] Cài Inkscape
+* [ve-12-v2] Vẽ logo lớp em
+* [ve-doc-13] Đọc trước Bài 13
+% Tải tại inkscape.org, có bản cho Windows, macOS và Linux. Bài 13 là Bổ sung các đối tượng đồ hoạ.
+R [ve-12-vecto] Vectơ phóng to vẫn nét
+R [ve-12-diemanh] Điểm ảnh phóng to thì vỡ
+R [ve-12-svg] SVG để sửa, PNG để chia sẻ
+R [ve-12-lop] Hình vẽ sau nằm trên
+# 13|Bổ sung các đối tượng đồ hoạ|shapes|ve-13-bia|Vẽ mặt trăng khuyết chỉ từ hai hình tròn, làm sao?
+G [ve-13-sao] Vẽ hình có sẵn
+G [ve-13-sp] Chỉnh màu tô, đường viền
+G [ve-13-diff] Ghép hai hình thành hình mới
+=== Kiểm tra bài cũ|5|
+? Câu 1. Loại hình nào phóng to vẫn nét? {ve-12-logo}
 a Hình vectơ
 a Hình điểm ảnh
-a Ảnh chụp màn hình
-a Ảnh động GIF
-E Logo phải in nhỏ, in to đều nét, nên cần hình vectơ.
-? Tệp Inkscape lưu mặc định có đuôi gì?
+a Ảnh chụp
+a Ảnh quét
+E Vectơ vẽ bằng đường và công thức.
+? Câu 2. Muốn sửa tiếp, lưu đuôi gì? {ve-13-sua}
 a SVG
+a PNG
 a JPEG
-a DOCX
 a MP3
-E SVG là định dạng hình vectơ phổ biến trên web.
-?? Các câu sau đúng hay sai?
-s Phóng to hình vectơ nhiều lần thì hình bị vỡ.
-d Inkscape là phần mềm miễn phí.
-d Trong Inkscape, hình vẽ sau nằm ở lớp trên.
-s Chỉ vẽ được hình bên trong khung trang giấy.
-E Hình vectơ vẽ lại bằng công thức nên luôn nét. Vẽ được trên toàn vùng làm việc, cả bên ngoài trang giấy.
-== [Vận dụng] Hình tròn sẽ có màu gì? {oval}
-! Chọn hình tròn. Bấm màu đỏ, rồi giữ Shift bấm màu đỏ, cuối cùng bấm màu cam. Hình trông thế nào?
-= Bên trong màu cam, viền màu đỏ. Màu tô bấm sau thay màu tô bấm trước.
-R Vectơ phóng to vẫn nét, hợp với logo.
-R Điểm ảnh hợp với ảnh chụp, phóng to thì vỡ.
-R Lưu SVG để sửa, xuất PNG để chia sẻ.
-R Hình vẽ sau nằm trên hình vẽ trước, đổi được bằng Page Up, Page Down.
-# 13|Bổ sung các đối tượng đồ hoạ|shapes|nv-hoodie+shapes+moon+combine+star|Làm sao vẽ mặt trăng khuyết chỉ từ hai hình tròn?
-G Vẽ được hình chữ nhật, hình tròn, ngôi sao
-G Chỉnh được màu tô và đường viền
-G Ghép được hai hình thành hình mới
-== [Khởi động] Miếng dưa hấu gồm những hình nào? {shapes}
-! Vỏ xanh, ruột đỏ, hạt đen. Muốn vẽ thì cần những hình cơ bản nào? Hình nào nằm trên cùng?
-= Nửa hình tròn xanh ở dưới, nửa hình tròn đỏ nhỏ hơn ở trên, hạt nằm trên cùng.
-== Ba công cụ vẽ hình có sẵn
-* [rect] Hình chữ nhật :: Phím R. Kéo chấm tròn ở góc để bo góc.
-* [oval] Hình tròn, elip :: Phím E. Kéo chấm để tạo miếng bánh, cung tròn.
-* [star] Sao, đa giác :: Chọn số cánh ở thanh phía trên.
-N Giữ **Ctrl** khi kéo để có hình vuông, hình tròn đều.
-== Chỉnh thông số, đổi hình dạng {ruler}
-| Hình | Thông số | Ý nghĩa
-| Chữ nhật | W, H | Chiều rộng, chiều cao
-| Chữ nhật | Rx, Ry | Độ bo góc, bằng 0 là góc vuông
-| Tròn, elip | Start, End | Góc bắt đầu, góc kết thúc của cung tròn
-| Sao, đa giác | Corners | Số cánh hoặc số đỉnh
-| Sao | Spoke ratio | Cánh mập hay cánh gầy
-| Sao, đa giác | Rounded | Đỉnh nhọn hay đỉnh cong
-N [flower] Thử vẽ ngôi sao rồi tăng **Rounded**: ngôi sao biến thành bông hoa.
-== Màu tô và đường viền
-> Bấm Ctrl + Shift + F để mở bảng **Fill and Stroke**.
-* [paint] Fill :: Màu bên trong. Có thể tô chuyển màu.
-* [brush] Stroke paint :: Màu của đường viền.
-* [minus] Stroke style :: Độ dày viền, nét liền hay nét đứt.
-== Các kiểu tô màu
-* [rect] Màu đơn (Flat color) :: Tô một màu đều khắp hình.
-* [rainbow] Chuyển màu thẳng (Linear gradient) :: Màu đổi dần từ bên này sang bên kia, như bầu trời hoàng hôn.
-* [sun] Chuyển màu tròn (Radial gradient) :: Màu đổi dần từ tâm ra ngoài, làm hình cầu trông nổi khối.
-* [glass] Độ trong suốt (Opacity) :: Càng nhỏ càng trong, nhìn thấy hình bên dưới.
-* [grid] Hoa văn (Pattern) :: Lấp đầy hình bằng một mẫu lặp lại.
-* [no] Không màu (No paint) :: Bỏ màu tô hoặc bỏ đường viền.
-== [Hoạt động] Ghép hai hình tròn
-> Bấm từng phép và xem phần nào được giữ lại.
+E PNG chỉ để xem và chia sẻ.
+? Câu 3. Hình vẽ sau nằm ở đâu? {ve-12-lop-to}
+a Trên hình vẽ trước
+a Dưới hình vẽ trước
+a Ngoài trang giấy
+a Ở bảng màu
+E Đổi thứ tự bằng Page Up, Page Down.
+=== Khởi động|5|
+== Miếng dưa hấu {ve-13-dua}
+! Gồm những hình cơ bản nào?
+= Hai nửa hình tròn và các hạt
+% Nửa hình tròn xanh ở dưới, nửa hình tròn đỏ nhỏ hơn ở trên, hạt nằm trên cùng.
+== Xếp từ dưới lên
++ [ve-13-d1] 1. Vỏ xanh
++ [ve-13-d2] 2. Ruột đỏ
++ [ve-13-d3] 3. Hạt đen
+=== Hình thành kiến thức|15|
+== 1. Ba công cụ vẽ hình
+* [ve-13-cn] Chữ nhật :: Phím R
+* [ve-13-tron] Tròn, elip :: Phím E
+* [ve-13-sao] Sao, đa giác :: Chọn số cánh
+% Hình chữ nhật: Phím R. Kéo chấm tròn ở góc để bo góc.
+% Hình tròn, elip: Phím E. Kéo chấm để tạo miếng bánh, cung tròn.
+% Sao, đa giác: Chọn số cánh ở thanh phía trên.
+% Giữ Ctrl khi kéo để có hình vuông, hình tròn đều.
+== Đổi thông số, đổi hình
+* [ve-13-rx] Rx, Ry :: Bo góc
+* [ve-13-cung] Start, End :: Cung tròn
+* [ve-13-corners] Corners :: Số cánh
+* [ve-13-rounded] Rounded :: Đỉnh cong
+% Chữ nhật: thông số W, H; Ý nghĩa Chiều rộng, chiều cao.
+% Chữ nhật: thông số Rx, Ry; Ý nghĩa Độ bo góc, bằng 0 là góc vuông.
+% Tròn, elip: thông số Start, End; Ý nghĩa Góc bắt đầu, góc kết thúc của cung tròn.
+% Sao, đa giác: thông số Corners; Ý nghĩa Số cánh hoặc số đỉnh.
+% Sao: thông số Spoke ratio; Ý nghĩa Cánh mập hay cánh gầy.
+% Sao, đa giác: thông số Rounded; Ý nghĩa Đỉnh nhọn hay đỉnh cong.
+% Thử vẽ ngôi sao rồi tăng Rounded: ngôi sao biến thành bông hoa.
+== 2. Màu tô và đường viền
+* [ve-13-fill] Fill :: Màu bên trong
+* [ve-13-sp] Stroke paint :: Màu viền
+* [ve-13-ss] Stroke style :: Kiểu nét
+% Bấm Ctrl + Shift + F để mở bảng Fill and Stroke.
+% Fill: Màu bên trong. Có thể tô chuyển màu.
+% Stroke paint: Màu của đường viền.
+% Stroke style: Độ dày viền, nét liền hay nét đứt.
+== Sáu kiểu tô màu
+* [ve-13-flat] Màu đơn
+* [ve-13-linear] Chuyển màu thẳng
+* [ve-13-radial] Chuyển màu tròn
+* [ve-13-opacity] Trong suốt
+* [ve-13-pattern] Hoa văn
+* [ve-13-none] Không màu
+% Màu đơn (Flat color): Tô một màu đều khắp hình.
+% Chuyển màu thẳng (Linear gradient): Màu đổi dần từ bên này sang bên kia, như bầu trời hoàng hôn.
+% Chuyển màu tròn (Radial gradient): Màu đổi dần từ tâm ra ngoài, làm hình cầu trông nổi khối.
+% Độ trong suốt (Opacity): Càng nhỏ càng trong, nhìn thấy hình bên dưới.
+% Hoa văn (Pattern): Lấp đầy hình bằng một mẫu lặp lại.
+% Không màu (No paint): Bỏ màu tô hoặc bỏ đường viền.
+== 3. Ghép hai hình tròn
 @ shape
-== Các phép ghép hình
-> Chọn các hình rồi vào bảng chọn **Path**.
-| Phép | Phím tắt | Giữ lại phần nào? | Dùng để vẽ
-| Hợp (Union) | Ctrl + + | Cả hai hình gộp làm một | Đám mây
-| Hiệu (Difference) | Ctrl + − | Hình dưới trừ đi hình trên | Trăng khuyết
-| Giao (Intersection) | Ctrl + * | Chỉ phần chung | Chiếc lá
-| Loại trừ (Exclusion) | Ctrl + ^ | Tất cả, bỏ phần chung | Hoa văn
-| Chia (Division) | Ctrl + / | Hình dưới bị cắt thành nhiều mảnh | Miếng ghép
-== [Thực hành] Nhiệm vụ 1. Vẽ trăng khuyết
-+ [oval] Vẽ hình tròn :: Giữ Ctrl cho tròn đều
-+ [layers] Nhân đôi :: Ctrl + D rồi kéo lệch sang phải
-+ [hand] Chọn cả hai :: Giữ Shift, bấm từng hình
-+ [moon] Trừ đi :: Vào Path, chọn Difference
-: 7
-== [Thực hành] Nhiệm vụ 2. Vẽ cái cây
-+ [oval] Tán cây :: Vẽ ba hình tròn chồng lên nhau
-+ [rect] Thân cây :: Vẽ một hình chữ nhật đứng
-+ [scissors] Làm thân cong :: Đặt hai hình tròn hai bên thân, dùng Difference để khoét
-+ [tree] Ghép và tô :: Chọn tất cả, dùng Union, tô màu xanh
-: 8
-== [Thực hành] Nhiệm vụ 3. Vẽ quả cầu nổi khối
-+ [oval] Hình tròn lớn :: Tô chuyển màu thẳng, đậm dần xuống dưới
-+ [oval] Hình tròn nhỏ :: Tô chuyển màu tròn từ trắng sang trong suốt
-+ [sparkles] Ghép lại :: Đặt hình nhỏ ở góc trên làm vệt sáng
-N Ba nhiệm vụ này không cần giỏi vẽ, chỉ cần ghép đúng thứ tự.
-: 8
-? Muốn giữ lại đúng phần chung của hai hình, chọn phép nào?
-a Giao (Intersection)
-a Hợp (Union)
-a Hiệu (Difference)
-a Loại trừ (Exclusion)
+% Bấm từng phép và xem phần nào được giữ lại.
+== Năm phép ghép
+* [ve-13-union] Hợp
+* [ve-13-diff] Hiệu
+* [ve-13-inter] Giao
+* [ve-13-excl] Loại trừ
+* [ve-13-div] Chia
+% Chọn các hình rồi vào bảng chọn Path.
+% Hợp (Union): phím tắt Ctrl + +; giữ lại phần nào? Cả hai hình gộp làm một; dùng để vẽ Đám mây.
+% Hiệu (Difference): phím tắt Ctrl + −; giữ lại phần nào? Hình dưới trừ đi hình trên; dùng để vẽ Trăng khuyết.
+% Giao (Intersection): phím tắt Ctrl + *; giữ lại phần nào? Chỉ phần chung; dùng để vẽ Chiếc lá.
+% Loại trừ (Exclusion): phím tắt Ctrl + ^; giữ lại phần nào? Tất cả, bỏ phần chung; dùng để vẽ Hoa văn.
+% Chia (Division): phím tắt Ctrl + /; giữ lại phần nào? Hình dưới bị cắt thành nhiều mảnh; dùng để vẽ Miếng ghép.
+=== Luyện tập|15|
+== Nhiệm vụ 1. Vẽ trăng khuyết
++ [ve-13-t1] 1. Vẽ hình tròn
++ [ve-13-t2] 2. Nhân đôi, kéo lệch
++ [ve-13-t3] 3. Chọn cả hai
++ [ve-13-t4] 4. Dùng phép hiệu
+% Vẽ hình tròn: Giữ Ctrl cho tròn đều
+% Nhân đôi: Ctrl + D rồi kéo lệch sang phải
+% Chọn cả hai: Giữ Shift, bấm từng hình
+% Trừ đi: Vào Path, chọn Difference
+== Nhiệm vụ 2. Vẽ cái cây
++ [ve-13-c1] 1. Tán: ba hình tròn
++ [ve-13-c2] 2. Thân: chữ nhật
++ [ve-13-c3] 3. Khoét thân cong
++ [ve-13-c4] 4. Ghép và tô
+% Tán cây: Vẽ ba hình tròn chồng lên nhau
+% Thân cây: Vẽ một hình chữ nhật đứng
+% Làm thân cong: Đặt hai hình tròn hai bên thân, dùng Difference để khoét
+% Ghép và tô: Chọn tất cả, dùng Union, tô màu xanh
+== Nhiệm vụ 3. Quả cầu nổi khối
++ [ve-13-k1] 1. Tô chuyển màu thẳng
++ [ve-13-k2] 2. Hình nhỏ sáng màu
++ [ve-13-k3] 3. Ghép làm vệt sáng
+% Hình tròn lớn: Tô chuyển màu thẳng, đậm dần xuống dưới
+% Hình tròn nhỏ: Tô chuyển màu tròn từ trắng sang trong suốt
+% Ghép lại: Đặt hình nhỏ ở góc trên làm vệt sáng
+% Ba nhiệm vụ này không cần giỏi vẽ, chỉ cần ghép đúng thứ tự.
+? Câu 1. Phép nào chỉ giữ phần chung?
+a [ve-13-inter] Giao
+a [ve-13-union] Hợp
+a [ve-13-diff] Hiệu
+a [ve-13-excl] Loại trừ
 E Giao là phần thuộc về cả hai hình.
-? Muốn đường viền thành nét đứt, em mở thẻ nào?
+? Câu 2. Đổi viền thành nét đứt ở đâu? {ve-13-ss-to}
 a Stroke style
 a Fill
 a Stroke paint
 a Export
 E Stroke style chỉnh độ dày và kiểu nét.
-?? Các câu sau đúng hay sai?
-d Vẽ hình bằng công cụ sao, đổi Rounded thì đỉnh sao cong lại.
-s Với phép hiệu, hình nằm trên được giữ lại.
-d Mỗi hình có thể có màu tô và màu viền khác nhau.
-s Radial gradient là màu đổi dần từ trái sang phải.
-E Phép hiệu lấy hình dưới trừ hình trên. Radial gradient đổi màu từ tâm ra ngoài.
-== [Vận dụng] Vẽ đám mây {cloud}
-! Chỉ dùng hình tròn và một phép ghép, em vẽ đám mây thế nào?
-= Vẽ vài hình tròn chồng lên nhau, chọn tất cả rồi dùng phép hợp (Union).
-== [Vận dụng] Trái tim từ ba hình {heart}
-! Có một hình vuông và hai hình tròn. Làm sao ghép thành trái tim?
-= Xoay hình vuông 45 độ. Đặt hai hình tròn lên hai cạnh phía trên, đường kính bằng cạnh hình vuông. Rồi dùng Union.
-R Hình cơ bản ghép lại thành hình phức tạp.
-R Fill là màu bên trong, Stroke là đường viền.
-R Các phép ghép hay dùng: hợp, hiệu, giao, loại trừ.
-# 14|Làm việc với đối tượng đường và văn bản|but|nv-chi+but+text+curve+pencil|Chữ cong chạy quanh logo được làm như thế nào?
-G Vẽ được đường cong bằng công cụ Pen
-G Sửa được hình bằng cách kéo điểm neo
-G Đặt được chữ chạy theo đường cong
-== [Khởi động] Vẽ đường này không cần giỏi vẽ
-> Kéo hai chấm tròn và xem đường cong đổi theo.
+?? Câu 3. Đúng hay sai?
+d [ve-13-rounded] Tăng Rounded thì đỉnh sao cong lại.
+s [ve-13-diff] Phép hiệu giữ lại hình nằm trên.
+d [ve-13-fill] Màu tô và màu viền có thể khác nhau.
+s [ve-13-radial] Radial đổi màu từ trái sang phải.
+E Phép hiệu lấy hình dưới trừ hình trên. Radial đổi màu từ tâm ra.
+=== Vận dụng|5|
+== Vẽ đám mây {ve-13-may}
+! Chỉ dùng hình tròn và một phép ghép.
+= Dùng phép hợp (Union)
+% Vẽ vài hình tròn chồng lên nhau, chọn tất cả rồi dùng phép hợp (Union).
+== Trái tim từ ba hình
++ [ve-13-tim1] 1. Xoay hình vuông
++ [ve-13-tim2] 2. Đặt hai hình tròn
++ [ve-13-tim3] 3. Hợp lại
+% Có một hình vuông và hai hình tròn. Làm sao ghép thành trái tim?
+% Xoay hình vuông 45 độ. Đặt hai hình tròn lên hai cạnh phía trên, đường kính bằng cạnh hình vuông. Rồi dùng Union.
+== Việc về nhà
+* [ve-13-v1] Vẽ ngôi nhà
+* [ve-13-v2] Vẽ mặt cười
+* [ve-doc-14] Đọc trước Bài 14
+% Chỉ dùng hình chữ nhật, hình tròn, đa giác và các phép ghép. Bài 14 là Làm việc với đối tượng đường và văn bản.
+R [ve-13-d3] Ghép hình cơ bản thành hình phức tạp
+R [ve-13-fill] Fill: màu bên trong
+R [ve-13-sp] Stroke: đường viền
+R [ve-13-inter] Năm phép ghép hình
+# 14|Làm việc với đối tượng đường và văn bản|but|ve-14-bia|Chữ cong chạy quanh logo được làm thế nào?
+G [ve-14-p2] Vẽ đường cong bằng Pen
+G [ve-14-neotron] Kéo điểm neo để sửa hình
+G [ve-14-c4] Đặt chữ theo đường cong
+=== Kiểm tra bài cũ|5|
+? Câu 1. Vẽ trăng khuyết, dùng phép gì? {ve-13-t4-to}
+a Hiệu
+a Hợp
+a Giao
+a Loại trừ
+E Lấy hình tròn dưới trừ hình tròn trên.
+? Câu 2. Fill là gì?
+a [ve-13-fill] Màu bên trong
+a [ve-13-sp] Màu viền
+a [ve-13-ss] Kiểu nét
+a [ve-13-corners] Số cánh
+E Stroke là đường viền.
+? Câu 3. Giữ phím nào để tròn đều? {ve-13-tron-to}
+a Ctrl
+a Shift
+a Tab
+a Delete
+E Giữ Ctrl khi kéo chuột.
+=== Khởi động|5|
+== Vẽ đường cong thật dễ
+> Kéo hai chấm tròn, xem đường đổi theo.
 @ bezier
-== Hình khối và đường khác nhau thế nào?
-< [rect] Hình khối có sẵn :: Vẽ bằng công cụ chữ nhật, tròn, sao ;; Chỉnh bằng thông số: rộng, cao, bo góc ;; Luôn giữ dáng ban đầu
-< [but] Đường tự do :: Vẽ bằng công cụ Pen ;; Chỉnh bằng cách kéo từng điểm ;; Biến thành hình gì cũng được
-N Muốn kéo từng điểm của hình có sẵn, chọn hình rồi dùng **Path, Object to Path** để đổi thành đường.
-== Một đường cong có gì?
-> Mỗi đoạn cong được tạo bởi bốn điểm: hai điểm ở hai đầu và hai điểm điều khiển.
-* [target] Điểm neo :: Đường **đi qua** điểm này.
-* [hand] Điểm chỉ hướng :: Kéo đường cong **về phía** nó, càng kéo xa càng cong.
-* [curve] Đoạn :: Phần nối hai điểm neo, thẳng hoặc cong.
+== Chữ chạy vòng quanh {ve-14-chucong}
+! Làm sao để chữ uốn cong như vậy?
+=== Hình thành kiến thức|20|
+== 1. Hình có sẵn và đường
+< [ve-14-hinhsan] Hình có sẵn :: Chỉnh bằng thông số;;Luôn giữ dáng ban đầu
+< [ve-14-duong] Đường :: Kéo từng điểm;;Thành hình gì cũng được
+% Hình khối có sẵn: Vẽ bằng công cụ chữ nhật, tròn, sao; Chỉnh bằng thông số: rộng, cao, bo góc; Luôn giữ dáng ban đầu.
+% Đường tự do: Vẽ bằng công cụ Pen; Chỉnh bằng cách kéo từng điểm; Biến thành hình gì cũng được.
+% Muốn kéo từng điểm của hình có sẵn, chọn hình rồi dùng Path, Object to Path để đổi thành đường.
+== Một đoạn cong có gì? {ve-14-doancong}
+- [=1] **Điểm neo:** đường đi qua
+- [=2] **Điểm chỉ hướng:** kéo đường về phía nó
+- [=3] **Đoạn:** nối hai điểm neo
+% Mỗi đoạn cong được tạo bởi bốn điểm: hai điểm ở hai đầu và hai điểm điều khiển.
+% Điểm neo: Đường đi qua điểm này.
+% Điểm chỉ hướng: Kéo đường cong về phía nó, càng kéo xa càng cong.
+% Đoạn: Phần nối hai điểm neo, thẳng hoặc cong.
 == Hai kiểu điểm neo
-< [curve] Neo trơn :: Đường đi qua mềm mại ;; Hiện thành hình vuông hoặc tròn ;; Dùng vẽ sóng, cánh hoa
-< [bolt] Neo góc :: Đường gãy góc tại đó ;; Hiện thành hình thoi ;; Dùng vẽ đỉnh nhọn, đầu lá
-== [Thực hành] Dùng công cụ Pen
-+ [hand] Bấm :: Tạo đoạn thẳng
-+ [curve] Bấm rồi kéo :: Tạo đoạn cong
-+ [loop] Bấm lại điểm đầu :: Khép kín hình
-+ [check] Bấm Enter :: Kết thúc đường hở
-N Vẽ chưa đẹp? Chọn công cụ **Node** (phím N) rồi kéo các điểm để sửa.
-== Chỉnh điểm neo bằng công cụ Node
-* [plus] Thêm điểm :: Bấm đúp lên đường tại chỗ cần thêm.
-* [trash] Xoá điểm :: Chọn điểm rồi bấm Delete.
-* [combine] Gộp hai điểm :: Chọn hai điểm, bấm nút gộp trên thanh điều khiển.
-* [swap] Đổi kiểu neo :: Shift + S thành neo trơn, Shift + C thành neo góc.
-N Càng ít điểm neo, đường càng mượt. Đừng thêm điểm khi chưa cần.
-== [Thực hành] Cho chữ chạy theo đường cong
-+ [text] Gõ chữ :: Chọn công cụ Text, phím T
-+ [oval] Vẽ đường :: Vẽ hình tròn hoặc đường cong
-+ [hand] Chọn cả hai :: Giữ Shift, bấm từng cái
-+ [curve] Ghép :: Vào Text, chọn Put on Path
-: 7
-== Trang trí cho chữ {text}
-* [text] Đổi phông, cỡ, kiểu :: Chỉnh ở thanh phía trên: phông chữ, cỡ chữ, in đậm, in nghiêng, giãn dòng.
-* [palette] Mỗi chữ một màu :: Bôi đen từng chữ rồi bấm màu trên bảng màu.
-* [sort] Cao thấp khác nhau :: Bôi đen một chữ, chỉnh để nó nâng lên, hạ xuống hoặc xoay nghiêng.
-* [undo] Gỡ ra :: Text, Remove from Path để chữ thẳng lại như cũ.
-== Muốn sửa từng nét của chữ?
-> Dùng lệnh **Path, Object to Path** để biến chữ thành đường.
-* [check] Được :: Kéo từng nét, tạo kiểu chữ riêng.
-* [cross] Mất :: Không gõ lại nội dung chữ được nữa.
-== [Thực hành] Chiếc lá từ hình chữ nhật
-+ [rect] Vẽ chữ nhật :: Chọn Path, Object to Path
-+ [combine] Gộp hai góc trên :: Hình trở thành tam giác
-+ [curve] Làm cong đáy :: Đổi hai góc dưới thành neo trơn
-+ [but] Thêm cuống :: Vẽ một nét bằng Pen
-+ [leaf] Tô màu :: Tô xanh chuyển màu cho lá
-: 10
-? Đường cong luôn đi qua điểm nào?
+< [ve-14-neotron] Neo trơn :: Đường mềm mại;;Vẽ sóng, cánh hoa
+< [ve-14-neogoc] Neo góc :: Đường gãy góc;;Vẽ đỉnh nhọn
+% Neo trơn: Đường đi qua mềm mại; Hiện thành hình vuông hoặc tròn; Dùng vẽ sóng, cánh hoa.
+% Neo góc: Đường gãy góc tại đó; Hiện thành hình thoi; Dùng vẽ đỉnh nhọn, đầu lá.
+== 2. Dùng công cụ Pen
++ [ve-14-p1] 1. Bấm: đoạn thẳng
++ [ve-14-p2] 2. Bấm, kéo: đoạn cong
++ [ve-14-p3] 3. Bấm điểm đầu: khép kín
++ [ve-14-p4] 4. Enter: kết thúc
+% Bấm: Tạo đoạn thẳng
+% Bấm rồi kéo: Tạo đoạn cong
+% Bấm lại điểm đầu: Khép kín hình
+% Bấm Enter: Kết thúc đường hở
+% Vẽ chưa đẹp? Chọn công cụ Node (phím N) rồi kéo các điểm để sửa.
+== Sửa điểm bằng công cụ Node
+* [ve-14-n1] Thêm: bấm đúp
+* [ve-14-n2] Xoá: Delete
+* [ve-14-n3] Gộp hai điểm
+* [ve-14-n4] Đổi kiểu neo
+% Thêm điểm: Bấm đúp lên đường tại chỗ cần thêm.
+% Xoá điểm: Chọn điểm rồi bấm Delete.
+% Gộp hai điểm: Chọn hai điểm, bấm nút gộp trên thanh điều khiển.
+% Đổi kiểu neo: Shift + S thành neo trơn, Shift + C thành neo góc.
+% Càng ít điểm neo, đường càng mượt. Đừng thêm điểm khi chưa cần.
+== 3. Chữ chạy theo đường cong
++ [ve-14-c1] 1. Gõ chữ
++ [ve-14-c2] 2. Vẽ đường
++ [ve-14-c3] 3. Chọn cả hai
++ [ve-14-c4] 4. Put on Path
+% Gõ chữ: Chọn công cụ Text, phím T
+% Vẽ đường: Vẽ hình tròn hoặc đường cong
+% Chọn cả hai: Giữ Shift, bấm từng cái
+% Ghép: Vào Text, chọn Put on Path
+== Trang trí cho chữ
+* [ve-14-t1] Đổi phông, cỡ chữ
+* [ve-14-t2] Mỗi chữ một màu
+* [ve-14-t3] Nâng lên, xoay nghiêng
+% Đổi phông, cỡ, kiểu: Chỉnh ở thanh phía trên: phông chữ, cỡ chữ, in đậm, in nghiêng, giãn dòng.
+% Mỗi chữ một màu: Bôi đen từng chữ rồi bấm màu trên bảng màu.
+% Cao thấp khác nhau: Bôi đen một chữ, chỉnh để nó nâng lên, hạ xuống hoặc xoay nghiêng.
+% Gỡ ra: Text, Remove from Path để chữ thẳng lại như cũ.
+== Biến chữ thành đường
+< [ve-14-duoc] Được :: Kéo sửa từng nét chữ
+< [ve-14-mat] Mất :: Không gõ lại chữ được nữa
+% Dùng lệnh Path, Object to Path để biến chữ thành đường.
+% Được: Kéo từng nét, tạo kiểu chữ riêng.
+% Mất: Không gõ lại nội dung chữ được nữa.
+=== Luyện tập|10|
+== Nhiệm vụ. Lá từ hình chữ nhật
++ [ve-14-l1] 1. Vẽ chữ nhật
++ [ve-14-l2] 2. Gộp góc trên
++ [ve-14-l3] 3. Uốn cong đáy
++ [ve-14-l4] 4. Thêm cuống
++ [ve-14-l5] 5. Tô màu
+% Vẽ chữ nhật: Chọn Path, Object to Path
+% Gộp hai góc trên: Hình trở thành tam giác
+% Làm cong đáy: Đổi hai góc dưới thành neo trơn
+% Thêm cuống: Vẽ một nét bằng Pen
+% Tô màu: Tô xanh chuyển màu cho lá
+? Câu 1. Đường cong đi qua điểm nào? {ve-14-doancong2}
 a Điểm neo
 a Điểm chỉ hướng
 a Cả hai loại điểm
-a Không đi qua điểm nào
-E Điểm chỉ hướng chỉ kéo đường cong về phía nó, không nằm trên đường.
-? Lệnh nào cho chữ chạy theo đường cong?
+a Không điểm nào
+E Điểm chỉ hướng chỉ kéo đường về phía nó.
+? Câu 2. Lệnh nào uốn chữ theo đường? {ve-14-c4-to}
 a Text, Put on Path
 a Path, Union
 a File, Export
 a Edit, Duplicate
-E Nhớ chọn cả chữ và đường trước khi dùng lệnh.
-?? Các câu sau đúng hay sai?
-d Có thể tô mỗi chữ trong một dòng bằng một màu khác nhau.
-s Đã đặt chữ theo đường cong thì không gỡ ra được nữa.
-d Kéo điểm chỉ hướng thì đường cong đổi hình.
-s Neo góc dùng để vẽ sóng mềm mại.
-E Chọn Text, Remove from Path để gỡ chữ khỏi đường. Sóng mềm mại dùng neo trơn.
-== [Vận dụng] Vẽ chiếc lá {leaf}
-! Cần mấy điểm neo để vẽ chiếc lá? Đầu lá dùng neo trơn hay neo góc?
-= Hai điểm neo là đủ, đều là neo góc. Mỗi bên lá là một đoạn cong.
-R Đường đi qua điểm neo, bị kéo về phía điểm chỉ hướng.
-R Neo trơn cho đường mềm, neo góc cho đỉnh nhọn.
-R Put on Path đặt chữ chạy theo đường.
-R Object to Path biến hình khối hay chữ thành đường để sửa từng điểm.
-# 15|Hoàn thiện hình ảnh đồ hoạ|star|nv-ao+sparkles+image+palette+starface|Hai tấm poster cùng nội dung. Vì sao một tấm nhìn đẹp hơn hẳn?
-G Xếp được các hình thẳng hàng, cách đều
-G Biết bốn mẹo để bố cục gọn đẹp
-G Làm xong một tờ rơi và xuất ra PNG
-== [Khởi động] Tờ rơi Hội chợ sách {book}
-! Lớp em làm tờ rơi cho Hội chợ sách. Người xem cần biết những gì đầu tiên?
-= Tên sự kiện, thời gian, địa điểm. Hình minh hoạ và lời mời đứng sau.
-== Chia nhỏ tờ rơi trước khi vẽ
-> Việc lớn trở nên dễ khi tách thành từng nhóm hình.
-* [rect] Nền :: Mảng xanh ở trên, mảng vàng ở dưới, mép hình răng cưa.
-* [flag] Dây cờ tam giác :: Nhiều tam giác nhỏ, mỗi lá một màu.
-* [books] Sách và giá sách :: Nhiều hình chữ nhật cao thấp khác nhau.
-* [text] Các khối chữ :: Tên sự kiện, thời gian, địa điểm, lời mời.
-* [chat] Bong bóng thoại :: Hình elip ghép với tam giác.
-* [minus] Đường nét đứt :: Ngăn giữa thời gian và địa điểm.
-== Bốn mẹo để nhìn gọn đẹp
-> Dùng được cho poster, slide và cả bài đăng mạng xã hội.
-* [contrast] Tương phản :: Thứ quan trọng phải khác hẳn: to hơn, đậm hơn, màu nổi hơn.
-* [loop] Lặp lại :: Dùng ít màu, ít phông, lặp lại chúng cho đồng bộ.
-* [align] Thẳng hàng :: Mọi thứ dóng theo một đường, đừng đặt lung tung.
-* [users] Gần nhau :: Cái gì liên quan thì đặt cạnh nhau, khác nhóm thì để cách ra.
-== Xếp thứ tự thông tin
-| Mức | Thông tin | Cách làm nổi bật
-| 1 | HỘI CHỢ SÁCH | Chữ to nhất, đậm, màu nổi
-| 2 | Thời gian, địa điểm | Chữ vừa, đặt cạnh nhau
-| 3 | Lời mời, điểm hấp dẫn | Chữ nhỏ hơn, đặt trong bong bóng thoại
-| 4 | Ban tổ chức, liên hệ | Chữ nhỏ nhất, đặt ở cuối trang
-N Người đi đường chỉ nhìn tờ rơi khoảng 3 giây. Trong 3 giây đó họ phải đọc được mức 1 và mức 2.
-== Xếp hình cho ngay ngắn
-* [align] Align :: Dóng các hình thẳng hàng. Mở bằng Ctrl + Shift + A.
-* [grid] Distribute :: Chia khoảng cách đều nhau.
-* [layers] Đổi lớp :: Page Up đưa hình lên, Page Down đưa xuống.
-* [box] Nhóm lại :: Ctrl + G gộp nhiều hình thành một.
-== [Thực hành] Làm tờ rơi, phần 1
-+ [rect] Vẽ nền :: Một hình chữ nhật xanh, một hình vàng ở dưới
-+ [flag] Dây cờ :: Vẽ một tam giác, Ctrl + D thành dãy, nhóm lại bằng Ctrl + G
-+ [book] Kệ sách :: Mỗi cuốn là một hình chữ nhật, đổi màu, đổi cao thấp
-: 15
-== Vẽ một cuốn sách cho đẹp
-+ [rect] Gáy sách :: Một hình chữ nhật đứng
-+ [contrast] Tạo độ cong :: Thêm dải hẹp ở mép, tô chuyển màu từ đậm sang nhạt
-+ [star] Trang trí :: Thêm vạch ngang, ngôi sao, tên sách xoay dọc
-+ [books] Nhân ra :: Sao chép, đổi màu, đổi chiều cao, nghiêng vài cuốn
-N Nghiêng một hai cuốn thì kệ sách trông tự nhiên hơn nhiều.
-== [Thực hành] Làm tờ rơi, phần 2
-+ [text] Gõ chữ :: Mỗi nội dung là một khối riêng
-+ [chat] Bong bóng thoại :: Elip ghép tam giác bằng Union
-+ [align] Căn chỉnh :: Dùng Align và Distribute
-+ [image] Xuất PNG :: Vào File, chọn Export
-: 15
-== Xuất ảnh cho đúng
-| Thông số | Chọn gì | Vì sao
-| Vùng xuất: Page | Cả trang giấy | Dùng khi đã vẽ xong tờ rơi
-| Vùng xuất: Selection | Chỉ hình đang chọn | Dùng khi cần lấy riêng một logo
-| Độ phân giải 96 dpi | Xem trên màn hình | Tệp nhẹ, đăng mạng nhanh
-| Độ phân giải 300 dpi | In ra giấy | Nét, không bị rỗ
-N Mở bằng **File, Export**. Luôn giữ lại tệp SVG để còn sửa.
+E Nhớ chọn cả chữ và đường trước.
+?? Câu 3. Đúng hay sai?
+d [ve-14-t2] Tô được mỗi chữ một màu.
+s [ve-14-c4] Chữ đã uốn cong thì không gỡ ra được.
+d [ve-14-p2] Kéo điểm chỉ hướng thì đường đổi hình.
+s [ve-14-neogoc] Neo góc dùng để vẽ sóng mềm.
+E Dùng Remove from Path để gỡ chữ. Sóng mềm dùng neo trơn.
+=== Vận dụng|5|
+== Vẽ chiếc lá này {ve-14-la}
+! Cần mấy điểm neo? Neo trơn hay neo góc?
+= Hai điểm, đều là neo góc
+% Mỗi bên lá là một đoạn cong. Hai đầu lá nhọn nên dùng neo góc.
+== Logo câu lạc bộ {ve-14-logoclb}
+! Hình ở giữa, chữ chạy vòng quanh.
+% Mỗi nhóm chọn một câu lạc bộ, phác logo ra giấy: hình ở giữa, tên câu lạc bộ uốn theo vòng tròn.
+== Việc về nhà
+* [ve-14-v2] Uốn cong tên em
+* [ve-14-v1] Vẽ một con sóng
+* [ve-doc-15] Đọc trước Bài 15
+% Bài 15 là Hoàn thiện hình ảnh đồ hoạ.
+R [ve-14-duong] Đường luôn đi qua điểm neo
+R [ve-14-neotron] Neo trơn: đường mềm
+R [ve-14-neogoc] Neo góc: đỉnh nhọn
+R [ve-14-c4] Put on Path: uốn chữ
+# 15|Hoàn thiện hình ảnh đồ hoạ|star|ve-15-bia|Hai tấm poster cùng nội dung. Vì sao một tấm đẹp hơn?
+G [ve-15-can] Xếp hình thẳng, đều
+G [ve-15-tuongphan] Biết bốn mẹo bố cục
+G [ve-15-dep] Làm xong một tờ rơi
+=== Kiểm tra bài cũ|5|
+? Câu 1. Vẽ đỉnh nhọn, dùng neo nào? {ve-14-neogoc-to}
+a Neo góc
+a Neo trơn
+a Điểm chỉ hướng
+a Không cần neo
+E Neo trơn dùng cho đường mềm mại.
+? Câu 2. Phép nào gộp hai hình làm một?
+a [ve-13-union] Hợp
+a [ve-13-diff] Hiệu
+a [ve-13-inter] Giao
+a [ve-13-div] Chia
+E Hợp (Union) giữ lại cả hai hình.
+? Câu 3. Bấm lại điểm đầu tiên để làm gì? {ve-14-p3-to}
+a Khép kín hình
+a Xoá hình
+a Tô màu
+a Lưu tệp
+E Hình khép kín thì tô màu được bên trong.
+=== Khởi động|5|
+== Tấm nào dễ đọc hơn?
+* [ve-15-xau] Tấm A
+* [ve-15-dep] Tấm B
+% Hỏi học sinh: vì sao? Gợi ý: tấm A dùng nhiều màu, chữ nghiêng ngả, không thẳng hàng. Tấm B ít màu, chữ to nhỏ rõ ràng.
+== Người xem cần biết gì? {ve-15-toroi}
+! Lớp em làm tờ rơi Hội chợ sách.
+% Cho học sinh kể, rồi mới sang slide sau.
+== Ba điều quan trọng nhất
+* [ve-15-ten] Tên sự kiện
+* [ve-15-gio] Thời gian
+* [ve-15-noi] Địa điểm
+% Hình minh hoạ và lời mời đứng sau.
+=== Hình thành kiến thức|15|
+== 1. Chia nhỏ tờ rơi
+* [ve-15-nen] Nền
+* [ve-15-co] Dây cờ
+* [ve-15-sach] Sách
+* [ve-15-chu] Khối chữ
+* [ve-15-bong] Bong bóng thoại
+* [ve-15-net] Đường nét đứt
+% Việc lớn trở nên dễ khi tách thành từng nhóm hình.
+% Nền: Mảng xanh ở trên, mảng vàng ở dưới, mép hình răng cưa.
+% Dây cờ tam giác: Nhiều tam giác nhỏ, mỗi lá một màu.
+% Sách và giá sách: Nhiều hình chữ nhật cao thấp khác nhau.
+% Các khối chữ: Tên sự kiện, thời gian, địa điểm, lời mời.
+% Bong bóng thoại: Hình elip ghép với tam giác.
+% Đường nét đứt: Ngăn giữa thời gian và địa điểm.
+== 2. Bốn mẹo bố cục
+* [ve-15-tuongphan] Tương phản
+* [ve-15-laplai] Lặp lại
+* [ve-15-thanghang] Thẳng hàng
+* [ve-15-gannhau] Gần nhau
+% Dùng được cho poster, slide và cả bài đăng mạng xã hội.
+% Tương phản: Thứ quan trọng phải khác hẳn: to hơn, đậm hơn, màu nổi hơn.
+% Lặp lại: Dùng ít màu, ít phông, lặp lại chúng cho đồng bộ.
+% Thẳng hàng: Mọi thứ dóng theo một đường, đừng đặt lung tung.
+% Gần nhau: Cái gì liên quan thì đặt cạnh nhau, khác nhóm thì để cách ra.
+== Xếp thứ tự thông tin {ve-15-thutu}
+- [=1] Tên sự kiện
+- [=2] Giờ, địa điểm
+- [=3] Lời mời
+- [=4] Liên hệ
+% 1: thông tin HỘI CHỢ SÁCH; cách làm nổi bật Chữ to nhất, đậm, màu nổi.
+% 2: thông tin Thời gian, địa điểm; cách làm nổi bật Chữ vừa, đặt cạnh nhau.
+% 3: thông tin Lời mời, điểm hấp dẫn; cách làm nổi bật Chữ nhỏ hơn, đặt trong bong bóng thoại.
+% 4: thông tin Ban tổ chức, liên hệ; cách làm nổi bật Chữ nhỏ nhất, đặt ở cuối trang.
+% Người đi đường chỉ nhìn tờ rơi khoảng 3 giây. Trong 3 giây đó họ phải đọc được mức 1 và mức 2.
+== 3. Xếp hình ngay ngắn
+* [ve-15-align] Align :: Thẳng hàng
+* [ve-15-dist] Distribute :: Cách đều
+* [ve-15-doilop] Page Up, Down :: Đổi lớp
+* [ve-15-nhom] Ctrl + G :: Nhóm lại
+% Align: Dóng các hình thẳng hàng. Mở bằng Ctrl + Shift + A.
+% Distribute: Chia khoảng cách đều nhau.
+% Đổi lớp: Page Up đưa hình lên, Page Down đưa xuống.
+% Nhóm lại: Ctrl + G gộp nhiều hình thành một.
+== Vẽ một cuốn sách
++ [ve-15-s1] 1. Gáy sách
++ [ve-15-s2] 2. Tạo độ cong
++ [ve-15-s3] 3. Trang trí
++ [ve-15-s4] 4. Nhân ra
+% Gáy sách: Một hình chữ nhật đứng
+% Tạo độ cong: Thêm dải hẹp ở mép, tô chuyển màu từ đậm sang nhạt
+% Trang trí: Thêm vạch ngang, ngôi sao, tên sách xoay dọc
+% Nhân ra: Sao chép, đổi màu, đổi chiều cao, nghiêng vài cuốn
+% Nghiêng một hai cuốn thì kệ sách trông tự nhiên hơn nhiều.
 == Cắt ảnh theo khuôn tròn
-+ [image] Đưa ảnh vào :: File, Import
-+ [oval] Vẽ khuôn :: Hình tròn đặt lên trên ảnh
-+ [hand] Chọn cả hai :: Giữ Shift
-+ [crop] Cắt :: Object, Clip, Set Clip
-N Ảnh gốc vẫn còn nguyên, gỡ khuôn ra là thấy lại.
-? Muốn năm biểu tượng cách đều nhau, em dùng gì?
++ [ve-15-k1] 1. Đưa ảnh vào
++ [ve-15-k2] 2. Vẽ hình tròn
++ [ve-15-k3] 3. Chọn cả hai
++ [ve-15-k4] 4. Object, Clip
+% Đưa ảnh vào: File, Import
+% Vẽ khuôn: Hình tròn đặt lên trên ảnh
+% Chọn cả hai: Giữ Shift
+% Cắt: Object, Clip, Set Clip
+% Ảnh gốc vẫn còn nguyên, gỡ khuôn ra là thấy lại.
+== 4. Xuất ảnh
+< [ve-15-96] 96 dpi :: Xem trên màn hình;;Tệp nhẹ
+< [ve-15-300] 300 dpi :: In ra giấy;;Nét, không rỗ
+% Vùng xuất: Page: chọn gì Cả trang giấy; vì sao Dùng khi đã vẽ xong tờ rơi.
+% Vùng xuất: Selection: chọn gì Chỉ hình đang chọn; vì sao Dùng khi cần lấy riêng một logo.
+% Độ phân giải 96 dpi: chọn gì Xem trên màn hình; vì sao Tệp nhẹ, đăng mạng nhanh.
+% Độ phân giải 300 dpi: chọn gì In ra giấy; vì sao Nét, không bị rỗ.
+% Mở bằng File, Export. Luôn giữ lại tệp SVG để còn sửa.
+=== Luyện tập|15|
+== Làm tờ rơi, phần 1
++ [ve-15-nen] 1. Vẽ nền
++ [ve-15-co] 2. Vẽ dây cờ
++ [ve-15-sach] 3. Vẽ kệ sách
+% Vẽ nền: Một hình chữ nhật xanh, một hình vàng ở dưới
+% Dây cờ: Vẽ một tam giác, Ctrl + D thành dãy, nhóm lại bằng Ctrl + G
+% Kệ sách: Mỗi cuốn là một hình chữ nhật, đổi màu, đổi cao thấp
+== Làm tờ rơi, phần 2
++ [ve-15-chu] 1. Gõ chữ
++ [ve-15-bong] 2. Bong bóng thoại
++ [ve-15-can] 3. Căn chỉnh
++ [ve-15-export] 4. Xuất PNG
+% Gõ chữ: Mỗi nội dung là một khối riêng
+% Bong bóng thoại: Elip ghép tam giác bằng Union
+% Căn chỉnh: Dùng Align và Distribute
+% Xuất PNG: Vào File, chọn Export
+? Câu 1. Muốn các hình cách đều? {ve-15-dist-to}
 a Distribute
 a Union
 a Object to Path
 a Fill
-E Distribute chia đều khoảng cách. Align thì dóng thẳng hàng.
-? Nhóm các hình bằng Ctrl + G để làm gì?
-a Di chuyển, phóng to cùng lúc mà không bị lệch
+E Distribute chia đều. Align dóng thẳng hàng.
+? Câu 2. Ctrl + G để làm gì? {ve-15-ctrlg}
+a Gộp nhiều hình thành nhóm
 a Làm ảnh nét hơn
 a Giảm số màu
-a Đổi SVG thành PNG
-E Muốn sửa riêng từng hình thì rã nhóm bằng Ctrl + Shift + G.
-?? Các câu sau đúng hay sai?
-d Đặt các thông tin liên quan gần nhau giúp người xem dễ hiểu.
-s Càng dùng nhiều màu, nhiều phông chữ thì tờ rơi càng đẹp.
-d Xuất ảnh để in nên chọn độ phân giải cao.
-s Xuất PNG xong thì có thể xoá tệp SVG.
-E Ít màu, ít phông thì gọn mắt hơn. Phải giữ tệp SVG vì ảnh PNG không sửa được từng hình.
-== [Vận dụng] Tự chấm sản phẩm của mình
-- [eye] Đứng xa 2 mét vẫn đọc được dòng chính.
-- [palette] Không quá 3 màu chính, không quá 2 phông chữ.
-- [align] Các mép thẳng hàng với nhau.
-- [copyright] Ảnh lấy của người khác đã ghi nguồn.
-== [Vận dụng] Thử thách thêm {gift}
-! Thiết kế một tấm thiệp sinh nhật hoặc thiệp mừng năm mới để tặng người thân.
-N Gợi ý: một hình chính, một câu chúc chạy theo đường cong, không quá ba màu.
-: 15
-R Align để thẳng hàng, Distribute để cách đều.
-R Tương phản, lặp lại, thẳng hàng, gần nhau.
-R Giữ tệp SVG để sửa, xuất PNG để in và chia sẻ.
+a Đổi sang PNG
+E Di chuyển, phóng to cùng lúc mà không lệch.
+% Muốn sửa riêng từng hình thì rã nhóm bằng Ctrl + Shift + G.
+?? Câu 3. Đúng hay sai?
+d [ve-15-gannhau] Thông tin liên quan nên đặt gần nhau.
+s [ve-15-xau] Càng nhiều màu, nhiều phông càng đẹp.
+d [ve-15-300] In ra giấy nên chọn 300 dpi.
+s [ve-15-export] Xuất PNG xong thì xoá tệp SVG.
+E Ít màu, ít phông thì gọn mắt. Giữ SVG để còn sửa.
+=== Vận dụng|5|
+== Tự chấm sản phẩm
+* [ve-15-xa] Đứng xa vẫn đọc được
+* [ve-15-3mau] Không quá 3 màu
+* [ve-15-thanghang] Các mép thẳng hàng
+* [ve-11-ghinguon] Đã ghi nguồn ảnh
+% Đứng xa 2 mét vẫn đọc được dòng chính.
+% Không quá 3 màu chính, không quá 2 phông chữ.
+% Các mép thẳng hàng với nhau.
+% Ảnh lấy của người khác đã ghi nguồn.
+== Thiệp tặng người thân {ve-15-thiep}
+! Một hình chính, một câu chúc chạy cong.
+% Thiết kế một tấm thiệp sinh nhật hoặc thiệp mừng năm mới để tặng người thân. Không quá ba màu.
+== Việc về nhà
+* [ve-15-v1] Làm xong tờ rơi
+* [ve-15-v2] Nhờ một bạn góp ý
+* [ve-doc-16] Đọc trước Bài 16
+% Bài 16 là Ngôn ngữ lập trình bậc cao và Python.
+R [ve-15-align] Align: thẳng hàng
+R [ve-15-dist] Distribute: cách đều
+R [ve-15-tuongphan] Nhớ bốn mẹo bố cục
+R [ve-15-export] Giữ SVG, xuất PNG

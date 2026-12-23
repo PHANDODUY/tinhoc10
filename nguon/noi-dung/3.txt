@@ -1,95 +1,174 @@
-# 11|Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền|copyright|nv-khoanh+copyright+law+chat+scale|Bịa chuyện về bạn cùng lớp rồi đăng lên mạng, có bị xử phạt không?
-G Biết ứng xử đúng khi đăng bài, bình luận
-G Biết một số luật liên quan
-G Hiểu bản quyền và cách tôn trọng nó
-== [Khởi động] Chỉ là đùa thôi mà! {chat}
-! Một bạn bịa chuyện về bạn cùng lớp rồi đăng lên mạng “cho vui”. Theo em, có bị xử phạt không?
-= Có thể bị phạt. Tuỳ mức độ, việc này vi phạm đạo đức hoặc pháp luật.
-== Sáu lỗi hay gặp trên mạng
-* [horn] Đăng tin sai :: Chia sẻ khi chưa kiểm tra.
-* [angry] Công kích người khác :: Bình luận xúc phạm, bêu riếu, bắt nạt.
-* [hide] Làm lộ chuyện riêng :: Đăng ảnh, tin nhắn khi chưa được phép.
-* [copyright] Lấy của người khác :: Dùng bài, ảnh, nhạc mà không xin phép.
-* [mail] Gửi tin rác :: Gửi hàng loạt thư, tin nhắn không ai cần.
-* [thumbdown] Nói năng thiếu văn hoá :: Chửi tục, dùng từ khó nghe nơi công cộng.
-== Trước khi đăng, tự hỏi bốn câu
-+ [search] Đúng không? :: Tin này từ đâu ra?
-+ [key] Được phép không? :: Ảnh này của ai?
-+ [heart] Có ai buồn không? :: Thử đặt mình vào chỗ họ
-+ [clock] Năm năm nữa thì sao? :: Đã lên mạng thì khó xoá hết
-== Pháp luật cấm đưa gì lên mạng?
-* [horn] Tin giả, tin sai sự thật :: Bịa chuyện dịch bệnh, thiên tai, cháy nổ.
-* [angry] Xúc phạm, vu khống :: Bôi nhọ danh dự người khác, tổ chức khác.
-* [eighteen] Nội dung độc hại :: Đồi truỵ, bạo lực, mê tín dị đoan.
-* [flag] Chống phá, chia rẽ :: Kích động bạo lực, xuyên tạc lịch sử, phân biệt chủng tộc.
-* [map] Bản đồ sai chủ quyền :: Bản đồ Việt Nam thiếu Hoàng Sa, Trường Sa.
-* [no] Quảng cáo hàng cấm :: Bán ma tuý, vũ khí, thuốc giả.
-== Ba luật em nên biết
-| Luật | Nói gì với em
-| Luật An ninh mạng 2025 | Cấm lừa đảo, giả mạo, xúc phạm người khác trên mạng. Có hiệu lực từ 01/7/2026
-| Luật Bảo vệ dữ liệu cá nhân 2025 | Thông tin của em là của em, người khác muốn dùng phải được đồng ý. Có hiệu lực từ 01/01/2026
-| Luật Sở hữu trí tuệ | Tranh, nhạc, bài viết, phần mềm đều được bảo vệ
-N [info] Sách giáo khoa nhắc tới Luật An ninh mạng 2018. Luật mới năm 2025 đã thay luật này.
+# 11|Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền|copyright|ve-11-bia|Bịa chuyện về bạn rồi đăng lên mạng, có bị phạt không?
+G [ve-11-h3] Ứng xử đúng khi lên mạng
+G [ve-11-luat] Biết ba luật liên quan
+G [ve-11-shtt] Tôn trọng bản quyền
+=== Kiểm tra bài cũ|5|
+? Câu 1. Tìm trong trang edu.vn, gõ gì?
+a [ve-10-site] site:
+a [ve-10-filetype] filetype:
+a [ve-10-ngoackep] “ ”
+a [ve-10-tru] Dấu trừ
+E site: chỉ tìm trong một trang.
+? Câu 2. Nguồn nào đáng tin nhất?
+a [ve-11-ng1] Có tên tác giả
+a [ve-10-khongten] Không ghi ai viết
+a [ve-11-ng3] Viết quá lâu rồi
+a [ve-10-quangcao-nho] Bài quảng cáo
+E Hỏi: ai viết, khi nào, dựa vào đâu, nơi khác nói sao?
+? Câu 3. “Raining cats and dogs” là gì? {ve-10-thanhngu-to}
+a Mưa rất to
+a Mưa ra chó mèo
+a Chó mèo đi mưa
+a Trời sắp nắng
+E Đây là thành ngữ, dịch từng chữ sẽ sai.
+=== Khởi động|5|
+== Chỉ là đùa thôi mà! {ve-11-dua}
+! Bịa chuyện về bạn rồi đăng. Có bị phạt không?
+= Có thể bị phạt!
+% Tuỳ mức độ, việc này vi phạm đạo đức hoặc pháp luật. Cho học sinh nói cảm nhận của bạn bị bịa chuyện.
+== Sai ở hai chỗ
+* [ve-11-daoduc] Làm bạn tổn thương
+* [ve-11-luat] Có thể phạm luật
+=== Hình thành kiến thức|20|
+== 1. Sáu lỗi hay gặp trên mạng
+* [ve-tin-gia] Đăng tin sai
+* [ve-11-congkich] Công kích
+* [ve-11-lorieng] Lộ chuyện riêng
+* [ve-11-laycap] Lấy của người khác
+* [ve-11-tinrac] Gửi tin rác
+* [ve-11-noitho] Nói tục
+% Đăng tin sai: Chia sẻ khi chưa kiểm tra.
+% Công kích người khác: Bình luận xúc phạm, bêu riếu, bắt nạt.
+% Làm lộ chuyện riêng: Đăng ảnh, tin nhắn khi chưa được phép.
+% Lấy của người khác: Dùng bài, ảnh, nhạc mà không xin phép.
+% Gửi tin rác: Gửi hàng loạt thư, tin nhắn không ai cần.
+% Nói năng thiếu văn hoá: Chửi tục, dùng từ khó nghe nơi công cộng.
+== Trước khi đăng, tự hỏi
++ [ve-11-h1] 1. Có đúng không?
++ [ve-11-h2] 2. Có được phép không?
++ [ve-11-h3] 3. Có ai buồn không?
++ [ve-11-h4] 4. Năm năm nữa thì sao?
+% Đúng không?: Tin này từ đâu ra?
+% Được phép không?: Ảnh này của ai?
+% Có ai buồn không?: Thử đặt mình vào chỗ họ
+% Năm năm nữa thì sao?: Đã lên mạng thì khó xoá hết
+== Luật cấm đưa gì lên mạng?
+* [ve-tin-gia] Tin giả
+* [ve-11-xucpham] Xúc phạm
+* [ve-11-dochai] Nội dung độc hại
+* [ve-11-chongpha] Chống phá, chia rẽ
+* [ve-11-bando] Bản đồ sai
+* [ve-11-hangcam] Hàng cấm
+% Tin giả, tin sai sự thật: Bịa chuyện dịch bệnh, thiên tai, cháy nổ.
+% Xúc phạm, vu khống: Bôi nhọ danh dự người khác, tổ chức khác.
+% Nội dung độc hại: Đồi truỵ, bạo lực, mê tín dị đoan.
+% Chống phá, chia rẽ: Kích động bạo lực, xuyên tạc lịch sử, phân biệt chủng tộc.
+% Bản đồ sai chủ quyền: Bản đồ Việt Nam thiếu Hoàng Sa, Trường Sa.
+% Quảng cáo hàng cấm: Bán ma tuý, vũ khí, thuốc giả.
+== 2. Ba luật em nên biết
+* [ve-11-anm] An ninh mạng
+* [ve-11-dlcn] Bảo vệ dữ liệu cá nhân
+* [ve-11-shtt] Sở hữu trí tuệ
+% Luật An ninh mạng 2025: nói gì với em Cấm lừa đảo, giả mạo, xúc phạm người khác trên mạng. Có hiệu lực từ 01/7/2026.
+% Luật Bảo vệ dữ liệu cá nhân 2025: nói gì với em Thông tin của em là của em, người khác muốn dùng phải được đồng ý. Có hiệu lực từ 01/01/2026.
+% Luật Sở hữu trí tuệ: nói gì với em Tranh, nhạc, bài viết, phần mềm đều được bảo vệ.
+% Sách giáo khoa nhắc tới Luật An ninh mạng 2018. Luật mới năm 2025 đã thay luật này.
 % Luật An ninh mạng số 116/2025/QH15. Mức phạt về quyền tác giả: Nghị định 341/2025/NĐ-CP, hiệu lực 15/2/2026. Luật có thể thay đổi, nên kiểm tra lại trước khi dạy.
-== Không phạm luật vẫn có thể sai {scale}
-| Hành vi | Phạm luật? | Đạo đức, văn hoá
-| Bịa tin bạn cùng lớp ăn trộm | Có thể có | Sai, làm hại danh dự của bạn
-| Đăng ảnh bạn lúc xấu cho vui | Có thể có, nếu chưa được đồng ý | Sai, làm bạn xấu hổ
-| Thả mặt cười vào tin buồn của người khác | Không | Thiếu tinh tế, làm người ta tổn thương
-| Khoe điểm cao để chê bạn điểm thấp | Không | Thiếu tôn trọng
-N Vì vậy trước khi đăng, hỏi cả hai câu: **có đúng luật không** và **có tử tế không**.
-== [Câu hỏi] Chia sẻ lại tin giả thì có sao không?
-! Có người bịa tin về dịch bệnh. Em không bịa, em chỉ bấm chia sẻ. Em có sai không?
-= Vẫn sai. Từ 01/7/2026, người đăng hoặc chia sẻ tin giả có thể bị phạt từ 10 đến 15 triệu đồng.
+% Luật An ninh mạng số 116/2025/QH15 thay Luật An ninh mạng 2018 mà sách giáo khoa nhắc tới. Mức phạt về quyền tác giả: Nghị định 341/2025/NĐ-CP, hiệu lực 15/2/2026. Luật có thể thay đổi, nên kiểm tra lại trước khi dạy.
+== Không phạm luật vẫn có thể sai
+* [ve-11-cuoi] Cười vào tin buồn
+* [ve-11-khoe] Khoe điểm để chê bạn
+% Bịa tin bạn cùng lớp ăn trộm: phạm luật? Có thể có; đạo đức, văn hoá Sai, làm hại danh dự của bạn.
+% Đăng ảnh bạn lúc xấu cho vui: phạm luật? Có thể có, nếu chưa được đồng ý; đạo đức, văn hoá Sai, làm bạn xấu hổ.
+% Thả mặt cười vào tin buồn của người khác: phạm luật? Không; đạo đức, văn hoá Thiếu tinh tế, làm người ta tổn thương.
+% Khoe điểm cao để chê bạn điểm thấp: phạm luật? Không; đạo đức, văn hoá Thiếu tôn trọng.
+% Vì vậy trước khi đăng, hỏi cả hai câu: có đúng luật không và có tử tế không.
+== Chỉ chia sẻ thôi, có sao không? {ve-11-chiase}
+! Em không bịa tin giả, chỉ bấm chia sẻ.
+= Vẫn có thể bị phạt!
+% Từ 01/7/2026, người đăng hoặc chia sẻ tin giả có thể bị phạt từ 10 đến 15 triệu đồng.
 % Theo Điều 95 Nghị định 174/2026/NĐ-CP, mức phạt cho tổ chức là 20 đến 30 triệu, cá nhân bằng một nửa. Người chưa thành niên có quy định xử lí riêng.
-== Quyền tác giả là gì?
-> Ai làm ra tác phẩm thì có quyền với nó, **ngay khi làm xong**, không cần đăng kí.
-< [user] Quyền nhân thân :: Đặt tên cho tác phẩm ;; Được ghi tên mình ;; Không ai được tự ý cắt sửa làm sai lệch
-< [coin] Quyền tài sản :: Cho sao chép, phát hành ;; Cho người khác làm phim, dịch, phối lại ;; Được trả tiền khi người khác sử dụng
-== Mua bản quyền khác mua quyền sử dụng
-< [crown] Mua bản quyền :: Trở thành chủ của sản phẩm ;; Được sửa, bán, cho thuê ;; Ví dụ: Google mua lại YouTube năm 2006
-< [ticket] Mua quyền sử dụng :: Chỉ được dùng theo thoả thuận ;; Thường tính theo số máy được cài ;; Ví dụ: mua Windows cho một máy
-N Mua phần mềm cho một máy rồi cài thêm cho máy của bạn thân là **vi phạm bản quyền**.
-== Vì sao phần mềm dễ bị lấy cắp?
-* [disk] Sao chép rất dễ :: Vài cú bấm là có bản giống hệt, gần như không tốn tiền.
-* [send] Phát tán rất nhanh :: Đưa lên mạng là hàng nghìn người tải được.
-* [sad] Thiệt hại rất lớn :: Người làm ra mất nguồn sống, không còn sức làm tiếp.
-N [bug] Phần mềm bẻ khoá còn hay kèm mã độc. Tiết kiệm được ít tiền nhưng có thể mất cả tài khoản.
-== [Hoạt động] Ai vi phạm bản quyền?
-| Tình huống | Vi phạm? | Vì sao
-| Phá khoá phần mềm, chỉ để thử tài | Có | Phá bỏ lớp bảo vệ của tác giả
-| Mua USB chép sẵn nhạc lậu | Có | Tác giả không đồng ý và không được trả tiền
-| Chép mã của bạn rồi ghi tên mình | Có | Mạo nhận công sức của người khác
-| Mượn tài khoản khoá học trả phí của bạn | Có | Tài khoản chỉ cấp cho một người
-| Cài phần mềm nguồn mở như Inkscape | Không | Giấy phép cho dùng miễn phí
-% Che cột thứ hai, cho học sinh thảo luận từng dòng trước khi công bố.
+== 3. Quyền tác giả {ve-11-tacgia}
+! Có **ngay khi làm xong**, không cần đăng kí.
+% Ai làm ra tác phẩm thì có quyền với nó: tranh, nhạc, bài viết, phần mềm.
+== Hai nhóm quyền
+< [ve-11-nhanthan] Quyền nhân thân :: Được ghi tên mình;;Không ai tự ý cắt sửa
+< [ve-11-taisan] Quyền tài sản :: Cho sao chép, phát hành;;Được trả tiền
+% Ai làm ra tác phẩm thì có quyền với nó, ngay khi làm xong, không cần đăng kí.
+% Quyền nhân thân: Đặt tên cho tác phẩm; Được ghi tên mình; Không ai được tự ý cắt sửa làm sai lệch.
+% Quyền tài sản: Cho sao chép, phát hành; Cho người khác làm phim, dịch, phối lại; Được trả tiền khi người khác sử dụng.
+== Hai kiểu mua phần mềm
+< [ve-11-muabq] Mua bản quyền :: Thành chủ sản phẩm;;Được sửa, bán
+< [ve-11-muasd] Mua quyền sử dụng :: Dùng theo thoả thuận;;Thường tính theo số máy
+% Mua bản quyền: Trở thành chủ của sản phẩm; Được sửa, bán, cho thuê; Ví dụ: Google mua lại YouTube năm 2006.
+% Mua quyền sử dụng: Chỉ được dùng theo thoả thuận; Thường tính theo số máy được cài; Ví dụ: mua Windows cho một máy.
+% Mua phần mềm cho một máy rồi cài thêm cho máy của bạn thân là vi phạm bản quyền.
+== Phần mềm dễ bị lấy cắp
+* [ve-11-saochep] Sao chép dễ
+* [ve-11-phattan] Phát tán nhanh
+* [ve-11-thiethai] Thiệt hại lớn
+% Sao chép rất dễ: Vài cú bấm là có bản giống hệt, gần như không tốn tiền.
+% Phát tán rất nhanh: Đưa lên mạng là hàng nghìn người tải được.
+% Thiệt hại rất lớn: Người làm ra mất nguồn sống, không còn sức làm tiếp.
+% Phần mềm bẻ khoá còn hay kèm mã độc. Tiết kiệm được ít tiền nhưng có thể mất cả tài khoản.
 == Dùng lại sao cho đúng?
-* [doc] Xem giấy phép :: Có cho dùng lại không? Dùng để làm gì?
-* [pen] Ghi nguồn :: Tên tác giả, tên tác phẩm, đường dẫn.
-* [chat] Xin phép :: Khi không thấy ghi rõ.
-* [gift] Chọn nguồn mở :: Nhiều kho ảnh, nhạc cho dùng miễn phí.
-? Lan chụp bạn đang ngủ gật rồi đăng lên nhóm lớp. Lan sai ở đâu?
-a Đăng ảnh người khác khi chưa được đồng ý
-a Ảnh có độ phân giải thấp
-a Vi phạm bản quyền phần mềm
-a Không sai gì cả
-E Mỗi người có quyền với hình ảnh của mình. Phải hỏi trước khi đăng.
-? Đăng nhận xét xúc phạm một người lên mạng xã hội là hành vi thế nào?
-a Tuỳ mức độ, vi phạm đạo đức hoặc pháp luật
-a Chỉ là vi phạm đạo đức
-a Chỉ là vi phạm nội quy trường
-a Không vi phạm gì
-E Nhẹ thì là thiếu văn hoá. Nặng thì bị xử phạt, thậm chí xử lí hình sự.
-?? Các câu sau đúng hay sai?
-s Tin không phải do mình bịa thì chia sẻ thoải mái.
-d Phần mềm máy tính cũng được bảo vệ quyền tác giả.
-s Tác phẩm phải đăng kí thì mới có quyền tác giả.
-d Mua phần mềm cho một máy thì không được tự ý cài sang máy khác.
-E Người chia sẻ tin giả cũng chịu trách nhiệm. Quyền tác giả có ngay khi tác phẩm được tạo ra, không cần đăng kí.
-== [Vận dụng] “Không biết thì không có lỗi”? {law}
-! Bình dùng phần mềm lậu. An nhắc, Bình nói: “Mình không biết nên không có lỗi.” Bình nói đúng không?
-= Không đúng. Trước khi dùng, mình phải tự tìm hiểu xem có được phép không.
-R Kiểm tra và xin phép trước khi đăng.
-R Phần mềm cũng có bản quyền như tranh và nhạc.
-R Dùng đúng giấy phép, nhớ ghi nguồn.
-R Không phạm luật chưa đủ, còn phải tử tế với người khác.
+* [ve-11-giayphep] Xem giấy phép
+* [ve-11-ghinguon] Ghi nguồn
+* [ve-11-xinphep] Xin phép
+* [ve-11-nguonmo] Chọn nguồn mở
+% Xem giấy phép: Có cho dùng lại không? Dùng để làm gì?
+% Ghi nguồn: Tên tác giả, tên tác phẩm, đường dẫn.
+% Xin phép: Khi không thấy ghi rõ.
+% Chọn nguồn mở: Nhiều kho ảnh, nhạc cho dùng miễn phí.
+=== Luyện tập|10|
+? Câu 1. Lan sai ở đâu? {ve-11-ngugat}
+a Đăng ảnh khi chưa hỏi
+a Ảnh bị mờ
+a Lấy cắp phần mềm
+a Không sai gì
+E Mỗi người có quyền với hình ảnh của mình.
+% Lan chụp bạn đang ngủ gật rồi đăng lên nhóm lớp. Phải hỏi trước khi đăng.
+? Câu 2. Bình luận này sai mức nào? {ve-11-binhluan}
+a Tuỳ mức độ, có thể phạm luật
+a Chỉ sai nội quy trường
+a Chỉ là thiếu lịch sự
+a Không sai
+E Nhẹ là thiếu văn hoá. Nặng thì bị xử phạt.
+? Câu 3. Việc nào không vi phạm?
+a [ve-11-inkscape] Cài phần mềm nguồn mở
+a [ve-11-be] Phá khoá phần mềm
+a [ve-11-usblau] Mua USB nhạc lậu
+a [ve-11-chepma] Chép mã, ghi tên mình
+E Giấy phép nguồn mở cho dùng miễn phí.
+% Phá khoá phần mềm, chỉ để thử tài: vi phạm? Có; vì sao Phá bỏ lớp bảo vệ của tác giả.
+% Mua USB chép sẵn nhạc lậu: vi phạm? Có; vì sao Tác giả không đồng ý và không được trả tiền.
+% Chép mã của bạn rồi ghi tên mình: vi phạm? Có; vì sao Mạo nhận công sức của người khác.
+% Mượn tài khoản khoá học trả phí của bạn: vi phạm? Có; vì sao Tài khoản chỉ cấp cho một người.
+% Cài phần mềm nguồn mở như Inkscape: vi phạm? Không; vì sao Giấy phép cho dùng miễn phí.
+% Che cột thứ hai, cho học sinh thảo luận từng dòng trước khi công bố.
+?? Câu 4. Đúng hay sai?
+s [ve-11-phattan] Tin người khác bịa thì cứ chia sẻ.
+d [ve-11-shtt] Phần mềm cũng được bảo vệ quyền tác giả.
+s [ve-11-nhanthan] Phải đăng kí mới có quyền tác giả.
+d [ve-11-muasd] Mua cho một máy, không tự cài máy khác.
+E Người chia sẻ tin giả cũng chịu trách nhiệm.
+=== Vận dụng|5|
+== Bình nói có đúng không? {ve-11-binh}
+! Bình đang dùng phần mềm lậu.
+= Không đúng!
+% Bình dùng phần mềm lậu. An nhắc, Bình nói: “Mình không biết nên không có lỗi.” Bình nói đúng không?
+% Không đúng. Trước khi dùng, mình phải tự tìm hiểu xem có được phép không.
+== Em khuyên Bình thế nào?
+* [ve-11-k1] Gỡ bản lậu
+* [ve-11-k2] Dùng bản miễn phí
+* [ve-11-k3] Xin bố mẹ mua
+% Ví dụ: dùng Inkscape, GIMP, LibreOffice miễn phí thay cho bản lậu của phần mềm đắt tiền. Phần mềm bẻ khoá còn hay kèm mã độc.
+== Việc về nhà
+* [ve-11-v1] Xem phần mềm ở nhà
+* [ve-11-v2] Tìm ảnh có giấy phép mở
+* [ve-doc-12] Đọc trước Bài 12
+% Hỏi bố mẹ: phần mềm nào miễn phí, phần mềm nào phải mua? Bài 12 là Phần mềm thiết kế đồ hoạ.
+R [ve-11-h1] Kiểm tra trước khi đăng
+R [ve-11-h2] Hỏi trước khi dùng của người khác
+R [ve-11-shtt] Phần mềm cũng có bản quyền
+R [ve-11-h3] Đúng luật và tử tế
