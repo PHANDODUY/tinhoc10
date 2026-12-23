@@ -111,7 +111,7 @@ const Pptx = (() => {
   function ma(T, src, name) {
     const b = T.rect(src), pre = $("pre", src), ls = [...pre.children]; if (!ls.length) return null; const g = getComputedStyle(ls[0]), fs = parseFloat(g.fontSize), rad = parseFloat(getComputedStyle(src).borderTopLeftRadius), il = rad * .2929, top = Math.max(0, parseFloat(getComputedStyle(pre).paddingTop) - gian(T, ls[0], true) / 2), x = 3.2 * fs;
     const box = T.sp({ name, box: b, geom: bo(rad, b.w, b.h), f: fill(T.M, hex(getComputedStyle(src).backgroundColor)), ln: vienBong(T, getComputedStyle(src)), tx: body([x - il, Math.max(0, top - il), 0, 0], "t", ls.map(l => para(T, l, { code: true })).join(""), { wrap: "none", fit: false }) });
-    const so = T.sp({ name: "Số dòng", box: { x: b.x, y: b.y, w: 2.2 * fs, h: b.h }, isTx: true, tx: body([0, top, 0, 0], "t", ls.map((l, i) => { const p = document.createElement("span"); p.textContent = i + 1; p.style.color = "#8d85ab"; l.append(p); const s = para(T, p, { code: true, algn: "r" }).replace(/<a:lnSpc>.*?<\/a:lnSpc>/, m => /<a:lnSpc>.*?<\/a:lnSpc>/.exec(para(T, l, { code: true }))[0]); p.remove(); return s; }).join(""), { wrap: "square", fit: false }) });
+    const so = T.sp({ name: "Số dòng", box: { x: b.x, y: b.y, w: 2.2 * fs, h: b.h }, isTx: true, tx: body([0, top, 0, 0], "t", ls.map((l, i) => { const p = document.createElement("span"); p.textContent = i + 1; p.style.color = getComputedStyle(l, "::before").color; l.append(p); const s = para(T, p, { code: true, algn: "r" }).replace(/<a:lnSpc>.*?<\/a:lnSpc>/, m => /<a:lnSpc>.*?<\/a:lnSpc>/.exec(para(T, l, { code: true }))[0]); p.remove(); return s; }).join(""), { wrap: "square", fit: false }) });
     return [box, so];
   }
   function bang(T, tb) {

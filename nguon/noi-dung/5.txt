@@ -1,57 +1,108 @@
-# 16|Ngôn ngữ lập trình bậc cao và Python|snake|nv-may+snake+laptop+code+sparkles|Máy tính chỉ hiểu 0 và 1. Vì sao em lại ra lệnh được bằng chữ?
-G Hiểu ngôn ngữ lập trình là gì
-G Biết hai cách gõ lệnh trong Python
-G Viết được chương trình đầu tiên
-== [Khởi động] Câu lệnh nào dễ hiểu nhất?
-> Cả ba đều bảo máy tính cộng 2 với 3.
-* [=01] Ngôn ngữ máy :: 10110000 00000010 00000100 00000011
-* [chip] Hợp ngữ :: MOV AL, 2 rồi ADD AL, 3
-* [snake] Python :: print(2 + 3)
-= Python dễ nhất, vì gần với cách ta viết hằng ngày.
-== Ba bậc của ngôn ngữ lập trình
-+ [=01] Ngôn ngữ máy :: Toàn 0 và 1, máy hiểu ngay
-+ [chip] Hợp ngữ :: Dùng từ viết tắt như ADD, MOV
-+ [chat] Bậc cao :: Gần với tiếng Anh, người đọc được
-N Lệnh bậc cao phải được **dịch** ra ngôn ngữ máy. Python có trình thông dịch lo việc này.
-== Vì sao học Python?
-> Python do **Guido van Rossum**, người Hà Lan, tạo ra và ra mắt năm 1991.
-* [book] Dễ đọc :: Lệnh ngắn, ít kí hiệu lạ, đọc gần như đọc câu tiếng Anh.
-* [gift] Miễn phí :: Tải ở python.org. Mã nguồn mở, ai cũng góp sức được.
-* [laptop] Chạy khắp nơi :: Windows, macOS, Linux, điện thoại, robot giáo dục.
-* [books] Nhiều thư viện :: Có sẵn công cụ cho AI, phân tích dữ liệu, vẽ biểu đồ.
-* [chart] Dùng thật :: Trường học, viện nghiên cứu, công ty công nghệ đều dùng.
-* [globe] Đông người dùng :: Gặp lỗi thì dễ tìm được lời giải trên mạng.
-N [snake] **Em có biết?** Tên Python lấy từ nhóm hài Monty Python, không phải từ con trăn.
-== Hai cách gõ lệnh
-< [terminal] Gõ trực tiếp :: Gõ sau dấu >>> ;; Bấm Enter là chạy ngay ;; Hợp để thử nhanh một lệnh
-< [doc] Soạn thảo :: Viết nhiều lệnh vào một tệp .py ;; Bấm F5 để chạy cả tệp ;; Hợp để lưu lại dùng tiếp
-== Từ cài đặt đến khi chạy được
-+ [in] Tải về :: Vào python.org, chọn Downloads
-+ [toolbox] Cài đặt :: Tích ô Add python.exe to PATH
-+ [snake] Mở IDLE :: Thấy dấu >>> là gõ lệnh được
-+ [doc] Tạo tệp :: File, New File rồi viết lệnh
-+ [save] Lưu tệp :: Ctrl + S, đặt tên như Bai1.py
-+ [play] Chạy :: Bấm F5, xem kết quả
-N Chưa có máy tính? Trang này cho em chạy Python ngay trên trình duyệt.
-== [Thực hành] Chương trình đầu tiên
-> Đoán xem máy in ra gì, rồi bấm Chạy để kiểm tra.
+# 16|Ngôn ngữ lập trình bậc cao và Python|snake|ve-16-bia|Máy chỉ hiểu 0 và 1. Sao em ra lệnh được bằng chữ?
+G [ve-16-dich] Hiểu ngôn ngữ lập trình
+G [ve-16-tructiep] Biết hai cách gõ lệnh
+G [ve-16-chao] Viết chương trình đầu tiên
+=== Kiểm tra bài cũ|5|
+? Câu 1. Muốn các hình cách đều, dùng gì? {ve-15-dist-to}
+a Distribute
+a Union
+a Fill
+a Export
+E Align dóng thẳng hàng, Distribute chia đều.
+? Câu 2. In ra giấy nên chọn bao nhiêu? {ve-15-300-to}
+a 300 dpi
+a 96 dpi
+a 10 dpi
+a 1 dpi
+E 96 dpi chỉ đủ để xem trên màn hình.
+? Câu 3. Mẹo nào giúp tên sự kiện nổi bật?
+a [ve-15-tuongphan] Tương phản
+a [ve-15-laplai] Lặp lại
+a [ve-15-thanghang] Thẳng hàng
+a [ve-15-gannhau] Gần nhau
+E Chữ to cạnh chữ nhỏ thì chữ to nổi bật.
+=== Khởi động|5|
+== Lệnh nào dễ hiểu nhất?
+* [ve-16-may] Ngôn ngữ máy
+* [ve-16-hop] Hợp ngữ
+* [ve-16-py] Python
+= Python, gần với chữ hằng ngày
+% Cả ba đều bảo máy tính cộng 2 với 3. Dòng lệnh máy đầy đủ là 10110000 00000010 00000100 00000011. Hợp ngữ là MOV AL, 2 rồi ADD AL, 3. Python là print(2 + 3).
+=== Hình thành kiến thức|20|
+== 1. Ngôn ngữ lập trình
++ [ve-16-may] 1. Máy: toàn 0 và 1
++ [ve-16-hop] 2. Hợp ngữ: từ viết tắt
++ [ve-16-py] 3. Bậc cao: gần tiếng Anh
+% Ngôn ngữ máy: Toàn 0 và 1, máy hiểu ngay
+% Hợp ngữ: Dùng từ viết tắt như ADD, MOV
+% Bậc cao: Gần với tiếng Anh, người đọc được
+% Lệnh bậc cao phải được dịch ra ngôn ngữ máy. Python có trình thông dịch lo việc này.
+== Máy phải dịch trước khi chạy {ve-16-dich-to}
+! Python có **trình thông dịch** lo việc này.
+% Lệnh bậc cao phải được dịch ra ngôn ngữ máy thì máy mới hiểu.
+== 2. Python {ve-16-guido}
+! **Guido van Rossum** ra mắt năm 1991.
+% Python do Guido van Rossum, người Hà Lan, tạo ra và ra mắt năm 1991.
+% Dễ đọc: Lệnh ngắn, ít kí hiệu lạ, đọc gần như đọc câu tiếng Anh.
+% Miễn phí: Tải ở python.org. Mã nguồn mở, ai cũng góp sức được.
+% Chạy khắp nơi: Windows, macOS, Linux, điện thoại, robot giáo dục.
+% Nhiều thư viện: Có sẵn công cụ cho AI, phân tích dữ liệu, vẽ biểu đồ.
+% Dùng thật: Trường học, viện nghiên cứu, công ty công nghệ đều dùng.
+% Đông người dùng: Gặp lỗi thì dễ tìm được lời giải trên mạng.
+% Em có biết? Tên Python lấy từ nhóm hài Monty Python, không phải từ con trăn.
+% Python do Guido van Rossum, người Hà Lan, tạo ra và ra mắt năm 1991.
+== Vì sao nhiều người chọn?
+* [ve-16-doc] Dễ đọc
+* [ve-16-free] Miễn phí
+* [ve-16-khapnoi] Chạy khắp nơi
+* [ve-16-aibieu] Nhiều thư viện
+% Chi tiết từng ý có trong ghi chú của slide trước.
+== 3. Hai cách gõ lệnh
+< [ve-16-tructiep] Gõ trực tiếp :: Gõ sau dấu >>>;;Bấm Enter là chạy
+< [ve-16-soanthao] Soạn thảo :: Viết cả chương trình;;Bấm F5 để chạy
+% Gõ trực tiếp: Gõ sau dấu >>>; Bấm Enter là chạy ngay; Hợp để thử nhanh một lệnh.
+% Soạn thảo: Viết nhiều lệnh vào một tệp .py; Bấm F5 để chạy cả tệp; Hợp để lưu lại dùng tiếp.
+== Cài Python
++ [ve-16-tai] 1. Tải ở python.org
++ [ve-16-caidat] 2. Tích ô PATH
++ [ve-16-idle] 3. Mở IDLE
+% Tải về: Vào python.org, chọn Downloads
+% Cài đặt: Tích ô Add python.exe to PATH
+% Mở IDLE: Thấy dấu >>> là gõ lệnh được
+% Tạo tệp: File, New File rồi viết lệnh
+% Lưu tệp: Ctrl + S, đặt tên như Bai1.py
+% Chạy: Bấm F5, xem kết quả
+% Chưa có máy tính? Trang này cho em chạy Python ngay trên trình duyệt.
+== Viết và chạy
++ [ve-16-soanthao] 1. Viết lệnh
++ [ve-16-luu] 2. Lưu tệp .py
++ [ve-16-f5] 3. Bấm F5
+% Trong IDLE: chọn File, New File rồi viết lệnh. Lưu bằng Ctrl + S, đặt tên như Bai1.py. Bấm F5 để chạy.
+== 4. Lệnh print()
+* [ve-16-nhay] Chữ có nháy
+* [ve-16-so] Số không nháy
+* [ve-16-phay] In nhiều thứ: dấu phẩy
+% Chữ thì có nháy: print("Tin học") in ra đúng dòng chữ đó.
+% Số thì không nháy: print(3 + 4) tính ra 7 rồi mới in.
+% In nhiều thứ: Ngăn cách nhau bằng dấu phẩy.
+== Ba loại dữ liệu đầu tiên
+* [ve-16-kieu1] Số thực
+* [ve-16-kieu2] Số nguyên
+* [ve-16-kieu3] Chữ (xâu kí tự)
+% 5 / 2: kết quả 2.5; loại Số thực.
+% 12 + 1.5: kết quả 13.5; loại Số thực.
+% 10 + 7 // 2: kết quả 13; loại Số nguyên.
+% "Lớp 10": kết quả 'Lớp 10'; loại Chữ (xâu kí tự).
+% Trong Python, số thập phân dùng dấu chấm: viết 2.5, không viết 2,5.
+=== Luyện tập|10|
+== Đoán xem máy in gì? {ve-16-chao}
 ```
 print("Xin chào lớp 10!")
 print(2 + 3 * 4)
 print("Tổng là", 5 + 7)
 ```
-== Nhớ khi dùng print()
-* [quote] Chữ thì có nháy :: print("Tin học") in ra đúng dòng chữ đó.
-* [calc] Số thì không nháy :: print(3 + 4) tính ra 7 rồi mới in.
-* [list] In nhiều thứ :: Ngăn cách nhau bằng dấu phẩy.
-== Python tự nhận ra loại dữ liệu
-| Em gõ | Kết quả | Loại
-| 5 / 2 | 2.5 | Số thực
-| 12 + 1.5 | 13.5 | Số thực
-| 10 + 7 // 2 | 13 | Số nguyên
-| "Lớp 10" | 'Lớp 10' | Chữ (xâu kí tự)
-N Trong Python, số thập phân dùng dấu **chấm**: viết 2.5, không viết 2,5.
-== Lỗi hay gặp khi mới viết
+% Cho học sinh đoán trước rồi mới bấm Chạy. Phép nhân làm trước: 3 * 4 = 12, cộng 2 bằng 14.
+== Lỗi hay gặp {ve-o-bocanh}
 ```fix
 print("Xin chào)
 Print("Lớp 10")
@@ -61,141 +112,189 @@ print("Xin chào")
 # print viết thường toàn bộ
 print("Lớp 10")
 ```
-= Dòng bắt đầu bằng dấu **#** là chú thích. Python bỏ qua, chỉ để người đọc hiểu.
-? Lệnh nào in ra đúng chữ Python?
+% Dòng bắt đầu bằng dấu # là chú thích. Python bỏ qua, chỉ để người đọc hiểu.
+% Chữ phải có đủ hai dấu nháy. print viết thường toàn bộ.
+? Câu 1. Lệnh nào in ra chữ Python?
 a print("Python")
 a print(Python)
 a Print("Python")
 a echo Python
-E Chữ phải đặt trong dấu nháy, và print viết thường toàn bộ.
-? print("3 + 4") in ra gì?
+E Chữ nằm trong nháy, print viết thường.
+? Câu 2. Máy in ra gì? {ve-16-34}
 a 3 + 4
 a 7
-a Báo lỗi
 a 34
-E Trong dấu nháy là chữ nên máy in y nguyên, không tính.
-?? Các câu sau đúng hay sai?
-d Lệnh viết bằng ngôn ngữ bậc cao phải được dịch thì máy mới hiểu.
-s Python là ngôn ngữ bậc cao duy nhất.
-d Gõ trực tiếp sau dấu >>> thì lệnh chạy ngay.
-s Lệnh print() chỉ in được một giá trị.
-E Ngoài Python còn có Java, C++, JavaScript. print() in được nhiều giá trị, cách nhau bằng dấu phẩy.
-== [Vận dụng] In dòng giới thiệu
-> Viết lệnh in ra: **Bạn Hoa năm nay 16 tuổi**, trong đó 16 là số.
+a Báo lỗi
+E Trong nháy là chữ, máy in y nguyên.
+?? Câu 3. Đúng hay sai?
+d [ve-16-dich] Lệnh bậc cao phải được dịch.
+s [ve-16-ngonngu] Python là ngôn ngữ bậc cao duy nhất.
+d [ve-16-tructiep] Gõ sau >>> thì lệnh chạy ngay.
+s [ve-16-phaydau] print() chỉ in được một giá trị.
+E Còn có Java, C++. print() in nhiều giá trị, cách nhau bằng dấu phẩy.
+=== Vận dụng|5|
+== In dòng giới thiệu {ve-16-v2}
 ```
 print("Bạn Hoa năm nay", 16, "tuổi")
 print("1 x 3 x 5 x 7 =", 1 * 3 * 5 * 7)
 ```
-== [Vận dụng] Máy tính bỏ túi bằng Python
-> Đường cao tốc Hà Nội - Lào Cai dài 264 km. Ô tô chạy trung bình 70 km/h thì mất mấy giờ?
+% Viết lệnh in ra: Bạn Hoa năm nay 16 tuổi, trong đó 16 là số.
+== Đi Lào Cai mất mấy giờ? {ve-16-duong}
 ```
 print("Thời gian:", 264 / 70, "giờ")
 print("Làm tròn:", round(264 / 70, 1), "giờ")
 ```
-N round(x, 1) làm tròn x đến một chữ số sau dấu chấm.
-R Ngôn ngữ bậc cao dễ hiểu với người, máy phải dịch rồi mới chạy.
-R Gõ trực tiếp để thử nhanh, soạn thảo để viết cả chương trình.
-R print() đưa kết quả ra màn hình.
-R Chữ đặt trong dấu nháy, số thì không. Dòng # là chú thích.
-# 17|Biến và lệnh gán|box|nv-nghi+box+label+plus+equal|Trong Toán, x = x + 1 là vô lí. Vì sao trong Python lại viết được?
-G Hiểu biến là gì
-G Đặt được tên biến đúng quy tắc
-G Dùng được các phép tính trong Python
-== [Khởi động] Chiếc hộp có dán tên {box}
-! Em bỏ số 8 vào chiếc hộp dán tên “diem”. Muốn lấy số đó ra, em chỉ cần nói gì?
-= Chỉ cần gọi tên hộp: diem. Trong Python, chiếc hộp có tên như vậy gọi là **biến**.
-== Biến giữ một giá trị
+% Đường cao tốc Hà Nội - Lào Cai dài 264 km. Ô tô chạy trung bình 70 km/h. round(x, 1) làm tròn x đến một chữ số sau dấu chấm.
+== Việc về nhà
+* [ve-16-v1] Cài Python
+* [ve-16-v2] In tên và tuổi em
+* [ve-doc-17] Đọc trước Bài 17
+% Bài 17 là Biến và lệnh gán.
+R [ve-16-dich] Máy dịch lệnh rồi mới chạy
+R [ve-16-tructiep] Gõ trực tiếp hoặc soạn thảo
+R [ve-16-chao] print() đưa ra màn hình
+R [ve-16-nhay] Chữ có nháy, số thì không
+# 17|Biến và lệnh gán|box|ve-17-bia|Trong Toán, x = x + 1 là vô lí. Sao Python lại viết được?
+G [ve-17-hop8] Hiểu biến là gì
+G [ve-17-tot] Đặt tên biến đúng
+G [ve-17-du] Dùng các phép tính
+=== Kiểm tra bài cũ|5|
+? Câu 1. Lệnh nào viết đúng?
+a [ve-16-nhay] print("Tin")
+a [ve-16-thieunhay] print("Tin)
+a [ve-16-hoa] Print("Tin")
+a [ve-16-echo] echo "Tin"
+E Đủ hai dấu nháy, print viết thường.
+? Câu 2. Máy in ra gì? {ve-16-34}
+a 3 + 4
+a 7
+a 34
+a Báo lỗi
+E Trong nháy là chữ nên in y nguyên.
+? Câu 3. Phím nào chạy cả tệp? {ve-16-phim-to}
+a F5
+a F1
+a Esc
+a Enter
+E Enter chỉ chạy một lệnh ở chế độ gõ trực tiếp.
+=== Khởi động|5|
+== Chiếc hộp có dán tên {ve-17-hop}
+! Muốn lấy số 8 ra, em nói gì?
+= Gọi tên hộp: diem
+% Em bỏ số 8 vào chiếc hộp dán tên “diem”. Muốn lấy số đó ra chỉ cần gọi tên hộp. Trong Python, chiếc hộp có tên như vậy gọi là biến.
+=== Hình thành kiến thức|20|
+== 1. Biến giữ một giá trị {ve-17-9}
 ```
 diem = 8
 print(diem)
 diem = diem + 1
 print(diem)
 ```
-N Dấu **=** nghĩa là gán: tính bên phải trước, rồi cất vào tên ở bên trái.
-== Bốn kiểu gán hay dùng
-| Cách viết | Ý nghĩa
-| ten = "Mai" | Cất chữ Mai vào biến ten
-| dt = dai * rong | Tính biểu thức trước, cất kết quả sau
-| x = y = 1 | Hai biến cùng nhận giá trị 1
-| a, b = 2, 5 | a nhận 2, b nhận 5
-N Biến chưa được gán mà đem dùng thì máy báo lỗi **NameError**.
-== [Hoạt động] Tên biến nào dùng được?
-| Tên | Được không? | Vì sao
-| diem_toan | Được | Dùng chữ và dấu gạch dưới
-| lop10 | Được | Chữ số không đứng đầu
-| 10lop | Không | Bắt đầu bằng chữ số
-| diem toan | Không | Có dấu cách
-| for | Không | Trùng với từ khoá của Python
-N Python phân biệt chữ hoa, chữ thường: Diem và diem là hai biến khác nhau.
-== Từ khoá: những tên đã có chủ
-> Python giữ riêng các từ này, em không được lấy làm tên biến.
-* [branch] Rẽ nhánh :: if, elif, else
-* [loop] Lặp :: for, while, break, continue
-* [toggle] Đúng sai :: True, False, and, or, not
-* [puzzle] Hàm, thư viện :: def, return, import, from
-N IDLE tô màu các từ khoá. Thấy tên biến bị đổi màu thì nên đặt tên khác.
-== Các phép tính trong Python
-| Phép tính | Cách viết | Ví dụ | Kết quả
-| Nhân | * | 7 * 2 | 14
-| Chia | / | 7 / 2 | 3.5
-| Chia lấy phần nguyên | // | 7 // 2 | 3
-| Chia lấy phần dư | % | 7 % 2 | 1
-| Luỹ thừa | ** | 7 ** 2 | 49
+% Dấu = nghĩa là gán: tính bên phải trước, rồi cất vào tên ở bên trái. Vì vậy diem = diem + 1 nghĩa là lấy giá trị cũ cộng 1 rồi cất lại.
+== Gán: tính phải, cất trái {ve-17-gan-to}
+! Dấu **=** nghĩa là **cất vào**, không phải “bằng nhau”.
+== Bốn kiểu gán
+* [ve-17-chu] ten = "Mai"
+* [ve-17-tinh] dt = dai * rong
+* [ve-17-cung] x = y = 1
+* [ve-17-haigt] a, b = 2, 5
+% ten = "Mai": Ý nghĩa Cất chữ Mai vào biến ten.
+% dt = dai * rong: Ý nghĩa Tính biểu thức trước, cất kết quả sau.
+% x = y = 1: Ý nghĩa Hai biến cùng nhận giá trị 1.
+% a, b = 2, 5: Ý nghĩa a nhận 2, b nhận 5.
+% Biến chưa được gán mà đem dùng thì máy báo lỗi NameError.
+== 2. Tên biến nào dùng được?
+* [ve-17-tot] Có gạch dưới
+* [ve-17-lop10] Số không đứng đầu
+* [ve-17-hoathuong] Hoa khác thường
+% diem_toan, lop10 đều dùng được. Python phân biệt chữ hoa, chữ thường: Diem và diem là hai biến khác nhau.
+== Tên biến nào bị lỗi?
+* [ve-17-so10] Bắt đầu bằng số
+* [ve-17-cach] Có dấu cách
+* [ve-17-for] Trùng từ khoá
+% diem_toan: được không? Được; vì sao Dùng chữ và dấu gạch dưới.
+% lop10: được không? Được; vì sao Chữ số không đứng đầu.
+% 10lop: được không? Không; vì sao Bắt đầu bằng chữ số.
+% diem toan: được không? Không; vì sao Có dấu cách.
+% for: được không? Không; vì sao Trùng với từ khoá của Python.
+% Python phân biệt chữ hoa, chữ thường: Diem và diem là hai biến khác nhau.
+% Python giữ riêng các từ này, em không được lấy làm tên biến.
+% Rẽ nhánh: if, elif, else
+% Lặp: for, while, break, continue
+% Đúng sai: True, False, and, or, not
+% Hàm, thư viện: def, return, import, from
+% IDLE tô màu các từ khoá. Thấy tên biến bị đổi màu thì nên đặt tên khác.
+== 3. Các phép tính
+* [ve-17-nhan] Nhân
+* [ve-17-chia] Chia
+* [ve-17-nguyen] Lấy phần nguyên
+* [ve-17-du] Lấy phần dư
+* [ve-17-mu] Luỹ thừa
+% Nhân: cách viết *; ví dụ 7 * 2; kết quả 14.
+% Chia: cách viết /; ví dụ 7 / 2; kết quả 3.5.
+% Chia lấy phần nguyên: cách viết //; ví dụ 7 // 2; kết quả 3.
+% Chia lấy phần dư: cách viết %; ví dụ 7 % 2; kết quả 1.
+% Luỹ thừa: cách viết **; ví dụ 7 ** 2; kết quả 49.
 == Phép nào làm trước?
-+ [=()] Trong ngoặc :: Luôn làm đầu tiên
-+ [=x²] Luỹ thừa :: Dấu **
-+ [cross] Nhân và chia :: Dấu *, /, //, %
-+ [plus] Cộng và trừ :: Làm sau cùng
-N Cùng một bậc thì làm từ trái sang phải. Không chắc thì cứ thêm ngoặc.
++ [ve-17-ngoac] 1. Trong ngoặc
++ [ve-17-luythua] 2. Luỹ thừa
++ [ve-17-nhanchia] 3. Nhân, chia
++ [ve-17-congtru] 4. Cộng, trừ
+% Trong ngoặc: Luôn làm đầu tiên
+% Luỹ thừa: Dấu **
+% Nhân và chia: Dấu *, /, //, %
+% Cộng và trừ: Làm sau cùng
+% Cùng một bậc thì làm từ trái sang phải. Không chắc thì cứ thêm ngoặc.
 == Dịch từ Toán sang Python
-| Trong Toán | Trong Python | Hay quên
-| 2a + 3b | 2*a + 3*b | Phải viết dấu nhân
-| b² − 4ac | b*b - 4*a*c | Bình phương là b*b
-| (a + b) : 2 | (a + b) / 2 | Giữ dấu ngoặc
-| xy : z | x*y / z | xy là tên biến khác
-== Đổi chỗ hai biến
-> Hai cốc nước muốn đổi cho nhau cần cốc thứ ba. Python thì không cần.
+* [ve-17-2a] Viết đủ dấu nhân
+* [ve-17-b2] Bình phương: b*b
+* [ve-17-tb] Giữ dấu ngoặc
+% 2a + 3b: trong python 2*a + 3*b; hay quên Phải viết dấu nhân.
+% b² − 4ac: trong python b*b - 4*a*c; hay quên Bình phương là b*b.
+% (a + b) : 2: trong python (a + b) / 2; hay quên Giữ dấu ngoặc.
+% xy : z: trong python x*y / z; hay quên xy là tên biến khác.
+== Cộng và nhân cả chữ
+< [ve-17-noi] Dấu + :: Nối hai đoạn chữ
+< [ve-17-lap] Dấu * :: Lặp lại đoạn chữ
+% Dấu + nối hai đoạn chữ, dấu * lặp lại đoạn chữ. Không nối trực tiếp chữ với số được.
+% Không nối trực tiếp chữ với số được.
+=== Luyện tập|10|
+== Đổi chỗ hai cốc nước {ve-17-coc}
 ```
 a, b = 5, 9
 print(a, b)
 a, b = b, a
 print(a, b)
 ```
-== Cộng và nhân cả chữ
-```
-ten = "Mai"
-print("Chào " + ten)
-print("Ha" * 3)
-```
-N Dấu **+** nối hai đoạn chữ, dấu ***** lặp lại đoạn chữ. Không nối trực tiếp chữ với số được.
-== [Thực hành] Chu vi, diện tích hình tròn
-> Đổi giá trị của R rồi bấm Chạy, em không cần sửa hai dòng dưới.
+% Hai cốc nước muốn đổi cho nhau cần cốc thứ ba. Python thì không cần.
+== Chu vi, diện tích hình tròn {ve-17-tron}
 ```
 R = 4.5
 pi = 3.14
 print("Chu vi:", 2 * R * pi)
 print("Diện tích:", pi * R * R)
 ```
-? x = 5, sau đó x = x * 2. Bây giờ x bằng bao nhiêu?
+% Đổi giá trị của R rồi bấm Chạy, em không cần sửa hai dòng dưới.
+? Câu 1. x bây giờ bằng bao nhiêu? {ve-17-nhandoi}
 a 10
 a 5
 a 7
 a Báo lỗi
-E Tính bên phải trước: 5 * 2 = 10, rồi cất vào x.
-? 17 % 5 bằng bao nhiêu?
+E Lệnh x = x * 2: tính 5 × 2 = 10 rồi cất vào x.
+? Câu 2. 17 % 5 bằng bao nhiêu? {ve-17-17chia5}
 a 2
 a 3
 a 3.4
 a 85
-E 17 = 5 × 3 + 2, vậy phần dư là 2.
-?? Các câu sau đúng hay sai?
-d Sau x = 3, lệnh x = x + 1 làm x bằng 4.
-s Tên biến có thể bắt đầu bằng chữ số.
-s Biến Diem và diem là một.
-d "10" + "5" cho kết quả "105".
-E Tên biến không bắt đầu bằng chữ số, và Python phân biệt chữ hoa với chữ thường.
-== [Vận dụng] Đổi giây ra giờ, phút, giây
-> 1 giờ = 3600 giây, 1 phút = 60 giây.
+E 17 = 5 × 3 + 2, dư 2.
+?? Câu 3. Đúng hay sai?
+d [ve-17-x1] Sau x = 3, lệnh x = x + 1 làm x bằng 4.
+s [ve-17-so10] Tên biến bắt đầu bằng chữ số được.
+s [ve-17-hoathuong] Diem và diem là một biến.
+d [ve-17-105] "10" + "5" cho kết quả "105".
+E Tên không bắt đầu bằng số. Python phân biệt hoa, thường.
+=== Vận dụng|5|
+== 8130 giây là mấy giờ? {ve-17-dhgiay}
 ```
 ss = 8130
 gio = ss // 3600
@@ -204,31 +303,60 @@ phut = con_lai // 60
 giay = con_lai % 60
 print(gio, "giờ", phut, "phút", giay, "giây")
 ```
-== [Vận dụng] Vườn cúc bán Tết {flower}
-> Vườn rộng 5 m, dài 18 m. Mỗi mét vuông một khóm, mỗi khóm bán 30 nghìn đồng.
+% 1 giờ = 3600 giây, 1 phút = 60 giây.
+== Vườn cúc bán Tết {ve-17-vuon}
 ```
 rong, dai, gia = 5, 18, 30
 so_khom = rong * dai
 print("Số khóm:", so_khom)
 print("Thu được:", so_khom * gia, "nghìn đồng")
 ```
-R Gán: tên biến ở bên trái, giá trị ở bên phải dấu =.
-R Tên biến không có dấu cách, không bắt đầu bằng chữ số.
-R // lấy phần nguyên, % lấy phần dư.
-R Thứ tự tính: ngoặc, luỹ thừa, nhân chia, cộng trừ.
-R Không đặt tên biến trùng với từ khoá.
-# 18|Các lệnh vào ra đơn giản|keys|nv-choi+keys+monitor+in+out|Chương trình hỏi tuổi, em gõ 15. Vì sao máy bảo đó không phải là số?
-G Nhập được dữ liệu bằng input()
-G Nhận ra bốn kiểu dữ liệu cơ bản
-G Đổi được chữ thành số để tính toán
-== [Khởi động] Máy hỏi, em trả lời {chat}
-! Em đăng nhập, gõ tin nhắn, nhập điểm. Vậy chương trình phải có lệnh nào ngoài print()?
-= Cần một lệnh để nhận những gì em gõ. Đó là input().
-== Hai chiều: vào và ra
-< [in] input() là vào :: Lấy những gì em gõ từ bàn phím ;; Chờ em bấm Enter mới chạy tiếp ;; Viết: ten = input("Tên em: ")
-< [out] print() là ra :: Đưa kết quả lên màn hình ;; In được nhiều giá trị một lúc ;; Viết: print("Chào", ten)
-N Dòng chữ trong ngoặc của input() là lời nhắc, để người dùng biết phải gõ gì.
-== input() nhận dữ liệu từ bàn phím
+% Vườn rộng 5 m, dài 18 m. Mỗi mét vuông một khóm, mỗi khóm bán 30 nghìn đồng.
+== Việc về nhà
+* [ve-17-tb] Tính điểm trung bình
+* [ve-17-bmi] Tính tuổi của bố mẹ
+* [ve-doc-18] Đọc trước Bài 18
+% Gợi ý: tạo biến nam_sinh rồi lấy 2026 trừ đi. Bài 18 là Các lệnh vào ra đơn giản.
+R [ve-17-gan] Tính bên phải, cất bên trái
+R [ve-17-tot] Tên biến không có dấu cách
+R [ve-17-nguyen] // lấy phần nguyên
+R [ve-17-du] % lấy phần dư
+# 18|Các lệnh vào ra đơn giản|keys|ve-18-bia|Máy hỏi tuổi, em gõ 15. Sao máy bảo đó không phải số?
+G [ve-18-vao] Nhập dữ liệu bằng input()
+G [ve-18-int] Biết bốn kiểu dữ liệu
+G [ve-18-doiint] Đổi chữ thành số
+=== Kiểm tra bài cũ|5|
+? Câu 1. Tên biến nào dùng được? {ve-17-hoiten}
+a diem_toan
+a 10lop
+a diem toan
+a for
+E Không bắt đầu bằng số, không dấu cách, không trùng từ khoá.
+? Câu 2. 17 % 5 bằng bao nhiêu? {ve-17-17chia5}
+a 2
+a 3
+a 3.4
+a 85
+E 17 = 5 × 3 + 2.
+? Câu 3. Sau x = x * 2, x bằng mấy? {ve-17-nhandoi}
+a 10
+a 5
+a 7
+a Báo lỗi
+E Tính bên phải trước rồi cất vào x.
+=== Khởi động|5|
+== Máy hỏi, em trả lời {ve-18-hoi}
+! Máy cần lệnh gì để nhận chữ em gõ?
+= Lệnh input()
+% Em đăng nhập, gõ tin nhắn, nhập điểm. Vậy chương trình phải có một lệnh để nhận những gì em gõ. Đó là input().
+=== Hình thành kiến thức|20|
+== 1. Vào và ra
+< [ve-18-vao] input(): vào :: Lấy chữ em gõ;;Chờ em bấm Enter
+< [ve-18-ra] print(): ra :: Đưa lên màn hình;;In nhiều thứ một lúc
+% input() là vào: Lấy những gì em gõ từ bàn phím; Chờ em bấm Enter mới chạy tiếp; Viết: ten = input("Tên em: ").
+% print() là ra: Đưa kết quả lên màn hình; In được nhiều giá trị một lúc; Viết: print("Chào", ten).
+% Dòng chữ trong ngoặc của input() là lời nhắc, để người dùng biết phải gõ gì.
+== Nhập tên và tuổi {ve-18-ten}
 ```
 ten = input("Tên em: ")
 tuoi = input("Tuổi: ")
@@ -237,55 +365,71 @@ print(type(tuoi))
 <<Nam
 <<15
 ```
-N input() luôn trả về **chữ** (str), kể cả khi em gõ số.
-== Bốn kiểu dữ liệu cơ bản
-| Kiểu | Là gì | Ví dụ
-| int | Số nguyên | 15
-| float | Số thực | 8.5
-| str | Chữ, gọi là xâu kí tự | "15"
-| bool | Đúng hoặc sai | True
-== Hỏi máy: đây là kiểu gì?
-> Lệnh type() cho biết kiểu của một giá trị. Đoán trước rồi bấm Chạy.
+% input() luôn trả về chữ (str), kể cả khi em gõ số.
+== input() luôn trả về chữ {ve-18-chu-to}
+! Em gõ 15, máy nhận **"15"**.
+% Đây là lỗi hay gặp nhất của bài. Muốn tính toán thì phải đổi sang số.
+== 2. Bốn kiểu dữ liệu
+* [ve-18-int] Số nguyên
+* [ve-18-float] Số thực
+* [ve-18-str] Chữ
+* [ve-18-bool] Đúng, sai
+% int: là gì Số nguyên; ví dụ 15.
+% float: là gì Số thực; ví dụ 8.5.
+% str: là gì Chữ, gọi là xâu kí tự; ví dụ "15".
+% bool: là gì Đúng hoặc sai; ví dụ True.
+== Hỏi máy: kiểu gì đây? {ve-18-type}
 ```
 print(type(10))
 print(type(1.8))
 print(type("Lớp 10"))
 print(type(3 > 2))
 ```
-== Đổi kiểu dữ liệu
-* [=int] int() :: Đổi sang số nguyên. int("15") cho 15.
-* [=float] float() :: Đổi sang số thực. float("8.5") cho 8.5.
-* [=str] str() :: Đổi sang chữ. str(15) cho "15".
-N int("8.5") báo lỗi, vì "8.5" không phải là số nguyên.
-== [Hoạt động] Đổi được hay báo lỗi?
-| Lệnh | Kết quả | Vì sao
-| int("123") | 123 | Chữ chỉ gồm số nguyên
-| int(12.6) | 12 | Bỏ phần thập phân, không làm tròn
-| int("10.35") | Báo lỗi | Trong nháy là số thực
-| float("10.35") | 10.35 | float đọc được số thực
-| int("12+45") | Báo lỗi | Trong nháy là một phép tính
-| str(12 + 34) | "46" | Tính xong rồi đổi sang chữ
-== Muốn tính toán thì bọc int() bên ngoài
+% Lệnh type() cho biết kiểu của một giá trị. Đoán trước rồi bấm Chạy.
+== 3. Đổi kiểu dữ liệu
+* [ve-18-doiint] int()
+* [ve-18-doifloat] float()
+* [ve-18-doistr] str()
+% int(): Đổi sang số nguyên. int("15") cho 15.
+% float(): Đổi sang số thực. float("8.5") cho 8.5.
+% str(): Đổi sang chữ. str(15) cho "15".
+% int("8.5") báo lỗi, vì "8.5" không phải là số nguyên.
+== Đổi được hay báo lỗi?
+* [ve-18-123] Được
+* [ve-18-126] Bỏ phần lẻ
+* [ve-18-loi85] Báo lỗi
+* [ve-18-1245] Báo lỗi
+% int("123"): kết quả 123; vì sao Chữ chỉ gồm số nguyên.
+% int(12.6): kết quả 12; vì sao Bỏ phần thập phân, không làm tròn.
+% int("10.35"): kết quả Báo lỗi; vì sao Trong nháy là số thực.
+% float("10.35"): kết quả 10.35; vì sao float đọc được số thực.
+% int("12+45"): kết quả Báo lỗi; vì sao Trong nháy là một phép tính.
+% str(12 + 34): kết quả "46"; vì sao Tính xong rồi đổi sang chữ.
+== Tính tuổi {ve-18-namsinh}
 ```
 n = int(input("Năm sinh: "))
 print("Năm 2026 em", 2026 - n, "tuổi")
 <<2011
 ```
-== Bốn bước nhập và tính
-+ [in] Nhập :: input() lấy chữ em gõ
-+ [swap] Đổi kiểu :: int() hoặc float()
-+ [calc] Tính :: Viết công thức
-+ [out] In ra :: print() kèm lời giải thích
-N Gần như bài tập nào cũng đi theo bốn bước này.
-== Mẹo nhỏ để in đẹp hơn
-```
-print(1, 2, 3, sep=" - ")
-print("Tin học", end=" ")
-print("lớp 10")
-print(round(7.6666, 2))
-```
-N **sep** là thứ nằm giữa các giá trị. **end** là thứ in ở cuối, thay cho xuống dòng.
-== [Thực hành] Tính điểm trung bình
+% Muốn tính toán thì bọc int() bên ngoài input().
+== Bốn bước quen thuộc
++ [ve-18-b1] 1. Nhập
++ [ve-18-b2] 2. Đổi kiểu
++ [ve-18-b3] 3. Tính
++ [ve-18-b4] 4. In ra
+% Nhập: input() lấy chữ em gõ
+% Đổi kiểu: int() hoặc float()
+% Tính: Viết công thức
+% In ra: print() kèm lời giải thích
+% Gần như bài tập nào cũng đi theo bốn bước này.
+== In đẹp hơn
+* [ve-18-sep] sep: ở giữa
+* [ve-18-end] end: ở cuối
+* [ve-18-round] round: làm tròn
+% sep là thứ nằm giữa các giá trị. end là thứ in ở cuối, thay cho xuống dòng.
+% Ví dụ: print(1, 2, 3, sep=" - ") in ra 1 - 2 - 3. print("Tin học", end=" ") không xuống dòng. round(7.6666, 2) là 7.67.
+=== Luyện tập|10|
+== Tính điểm trung bình {ve-18-tb}
 ```
 toan = float(input("Toán: "))
 van = float(input("Văn: "))
@@ -294,8 +438,7 @@ print("Trung bình:", tb)
 <<8.5
 <<7
 ```
-== [Thực hành] Chia mận cho cả lớp {apple}
-> Cô có 123 quả mận, lớp 31 bạn. Mỗi bạn được mấy quả, còn thừa mấy quả?
+== Chia mận cho cả lớp {ve-18-man}
 ```
 k = int(input("Số quả: "))
 n = int(input("Số bạn: "))
@@ -304,25 +447,27 @@ print("Còn thừa:", k % n, "quả")
 <<123
 <<31
 ```
-? Lệnh nào nhập đúng một số nguyên n?
+% Cô có 123 quả mận, lớp 31 bạn. Mỗi bạn được mấy quả, còn thừa mấy quả?
+? Câu 1. Lệnh nào nhập số nguyên n?
 a n = int(input("n = "))
 a n = input(int("n = "))
 a int n = input()
 a n = input("n = ")
-E input() lấy chữ trước, int() bọc ngoài đổi chữ thành số.
-? "5" + "3" cho kết quả nào?
+E input() lấy chữ trước, int() bọc ngoài đổi thành số.
+? Câu 2. Kết quả là gì? {ve-18-53}
 a "53"
 a 8
 a "8"
 a Báo lỗi
-E Có dấu nháy là chữ, nên hai chữ được nối lại với nhau.
-?? Các câu sau đúng hay sai?
-s x = input() rồi gõ 5 thì x là số 5.
-d float("7") cho kết quả 7.0.
-s int(9.9) cho kết quả 10.
-d Biểu thức 5 < 0 có kiểu bool.
-E input() cho chữ "5". int() chỉ bỏ phần thập phân nên int(9.9) là 9.
-== [Vận dụng] Chu vi, diện tích hình chữ nhật
+E Có nháy là chữ, hai chữ nối lại với nhau.
+?? Câu 3. Đúng hay sai?
+s [ve-18-x5] x = input(), gõ 5 thì x là số 5.
+d [ve-18-7] float("7") cho kết quả 7.0.
+s [ve-18-99] int(9.9) cho kết quả 10.
+d [ve-18-50] 5 < 0 có kiểu bool.
+E input() cho chữ "5". int() chỉ bỏ phần lẻ, không làm tròn.
+=== Vận dụng|5|
+== Hình chữ nhật {ve-18-cn}
 ```
 dai = float(input("Dài: "))
 rong = float(input("Rộng: "))
@@ -331,8 +476,7 @@ print("Diện tích:", dai * rong)
 <<6
 <<4.5
 ```
-== [Vận dụng] Mua thêm mấy cái bàn? {school}
-> Ba lớp mới có 35, 42 và 39 bạn. Mỗi bàn ngồi tối đa hai bạn, các lớp không dùng chung bàn.
+== Mua thêm mấy cái bàn? {ve-18-ban}
 ```
 a = int(input("Lớp A: "))
 b = int(input("Lớp B: "))
@@ -342,27 +486,59 @@ print("Số bàn:", (a+1)//2 + (b+1)//2 + (c+1)//2)
 <<42
 <<39
 ```
-= Lớp 35 bạn cần 18 bàn. Cộng thêm 1 trước khi chia để bạn lẻ vẫn có bàn ngồi.
-R input() luôn trả về chữ.
-R Dùng int() hoặc float() để đổi thành số rồi mới tính.
-R type() cho biết một giá trị thuộc kiểu nào.
-R int() bỏ phần thập phân, không làm tròn. Muốn làm tròn thì dùng round().
-# 19|Câu lệnh rẽ nhánh If|branch|nv-thac+branch+rain+sun+ask|Nếu mưa thì ở nhà, không mưa thì đi chơi. Làm sao dạy máy tính biết chọn?
-G Viết được điều kiện trong Python
-G Dùng được if, else, elif
-G Biết vì sao phải thụt lề
-== [Khởi động] Mai em làm gì? {rain}
-! Hoàn thành câu: “Nếu trời mưa thì em ... , không thì em ...”
-= Điều kiện là “trời mưa”. Mỗi trường hợp dẫn tới một việc khác nhau. Đó là **rẽ nhánh**.
-== Câu “nếu” có ở khắp nơi
-* [stop] Đèn giao thông :: Nếu đèn đỏ thì dừng, không thì đi.
-* [lock] Mở khoá điện thoại :: Nếu đúng mật khẩu thì mở, sai thì báo rung.
-* [cart] Mua hàng trên mạng :: Nếu đơn từ 200 nghìn thì miễn phí giao hàng.
-* [fan] Máy lạnh :: Nếu phòng nóng hơn 26 độ thì chạy tiếp.
-N Phần sau chữ “nếu” gọi là **điều kiện**. Điều kiện chỉ có đúng (True) hoặc sai (False).
-== Rẽ nhánh nhìn bằng hình
+% Ba lớp mới có 35, 42 và 39 bạn. Mỗi bàn ngồi tối đa hai bạn, các lớp không dùng chung bàn.
+% Lớp 35 bạn cần 18 bàn. Cộng thêm 1 trước khi chia để bạn lẻ vẫn có bàn ngồi.
+== Việc về nhà
+* [ve-18-tb] Nhập ba môn, tính trung bình
+* [ve-18-v1] Đổi mét sang ki-lô-mét
+* [ve-doc-19] Đọc trước Bài 19
+% Bài 19 là Câu lệnh rẽ nhánh If.
+R [ve-18-chu] input() luôn trả về chữ
+R [ve-18-doiint] int(), float() đổi thành số
+R [ve-18-type] type() cho biết kiểu
+R [ve-18-126] int() bỏ phần lẻ
+# 19|Câu lệnh rẽ nhánh If|branch|ve-19-bia|Nếu mưa thì ở nhà, không thì đi chơi. Dạy máy thế nào?
+G [ve-19-lonbang] Viết được điều kiện
+G [ve-19-nhieu] Dùng if, elif, else
+G [ve-20-khongthut] Biết vì sao phải thụt lề
+=== Kiểm tra bài cũ|5|
+? Câu 1. Em gõ 15, input() trả về gì? {ve-18-hoi15}
+a Chữ "15"
+a Số 15
+a True
+a Báo lỗi
+E input() luôn trả về chữ.
+? Câu 2. Đổi "15" thành số nguyên?
+a [ve-18-doiint] int()
+a [ve-18-doifloat] float()
+a [ve-18-doistr] str()
+a [ve-18-type] type()
+E float() cho số thực 15.0.
+? Câu 3. "5" + "3" cho kết quả nào? {ve-18-53}
+a "53"
+a 8
+a "8"
+a Báo lỗi
+E Hai chữ được nối lại với nhau.
+=== Khởi động|5|
+== Mai em làm gì? {ve-19-mai}
+! **Nếu** mưa thì em làm gì? **Không** mưa thì sao?
+% Điều kiện là “trời mưa”. Mỗi trường hợp dẫn tới một việc khác nhau. Đó là rẽ nhánh.
+== “Nếu” có ở khắp nơi
+* [ve-19-dendo] Đèn đỏ thì dừng
+* [ve-19-mokhoa] Đúng mã thì mở
+* [ve-19-ship] Mua nhiều, miễn phí giao
+* [ve-19-quat] Nóng thì bật quạt
+% Đèn giao thông: Nếu đèn đỏ thì dừng, không thì đi.
+% Mở khoá điện thoại: Nếu đúng mật khẩu thì mở, sai thì báo rung.
+% Mua hàng trên mạng: Nếu đơn từ 200 nghìn thì miễn phí giao hàng.
+% Máy lạnh: Nếu phòng nóng hơn 26 độ thì chạy tiếp.
+% Phần sau chữ “nếu” gọi là điều kiện. Điều kiện chỉ có đúng (True) hoặc sai (False).
+=== Hình thành kiến thức|20|
+== 1. Rẽ nhánh nhìn bằng hình
 ~ re | Bắt đầu | Nhập n | n chia hết cho 2? | In “Số chẵn” | In “Số lẻ” | Kết thúc
-== Viết bằng Python
+% Chỉ một trong hai nhánh được chạy, tuỳ điều kiện đúng hay sai.
+== Viết bằng Python {ve-19-chanle}
 ```
 n = int(input("n = "))
 if n % 2 == 0:
@@ -371,8 +547,13 @@ else:
     print("Số lẻ")
 <<7
 ```
-N Nhớ hai điều: có dấu **:** ở cuối dòng if, else, và lệnh bên trong phải **thụt vào** 4 dấu cách.
-== Quên thụt lề là lỗi ngay
+% Nhớ hai điều: có dấu : ở cuối dòng if, else, và lệnh bên trong phải thụt vào 4 dấu cách.
+== Ba điều phải nhớ {ve-19-dinhdang}
+- [=1] Điều kiện
+- [=2] Dấu hai chấm
+- [=3] Thụt vào 4 dấu cách
+% Dòng if, else kết thúc bằng dấu hai chấm. Lệnh bên trong phải thụt vào 4 dấu cách.
+== Quên thụt lề là lỗi {ve-o-bocanh}
 ```fix
 n = 8
 if n > 5
@@ -382,26 +563,37 @@ n = 8
 if n > 5:
     print("Lớn hơn 5")
 ```
-= Bản sai thiếu hai thứ: dấu hai chấm sau điều kiện, và 4 dấu cách trước print.
-== Viết điều kiện thế nào?
-| So sánh | Cách viết | Ví dụ | Kết quả
-| Bằng | == | 5 == 5 | True
-| Khác | != | 5 != 5 | False
-| Lớn hơn, nhỏ hơn | > < | 3 > 7 | False
-| Lớn hơn hoặc bằng | >= | 7 >= 7 | True
-N Một dấu **=** là gán. Hai dấu **==** mới là so sánh. Nối điều kiện bằng and, or, not.
-== Nối điều kiện bằng and, or, not
-| A | B | A and B | A or B
-| Đúng | Đúng | Đúng | Đúng
-| Đúng | Sai | Sai | Đúng
-| Sai | Đúng | Sai | Đúng
-| Sai | Sai | Sai | Sai
-N **and** cần cả hai cùng đúng. **or** chỉ cần một cái đúng. **not** đổi đúng thành sai.
-== Ba dạng câu lệnh if
-* [=if] Dạng thiếu :: Đúng thì làm, sai thì bỏ qua. Chỉ có if.
-* [branch] Dạng đủ :: Đúng thì làm việc này, sai thì làm việc kia. Có if và else.
-* [steps] Nhiều nhánh :: Xét lần lượt nhiều điều kiện. Có if, elif, else.
-== Nhiều hơn hai nhánh thì dùng elif
+% Bản sai thiếu hai thứ: dấu hai chấm sau điều kiện, và 4 dấu cách trước print.
+== 2. So sánh hai giá trị
+* [ve-19-bang] Bằng
+* [ve-19-khac] Khác
+* [ve-19-lon] Lớn hơn
+* [ve-19-lonbang] Lớn hơn hoặc bằng
+% Bằng: cách viết ==; ví dụ 5 == 5; kết quả True.
+% Khác: cách viết !=; ví dụ 5 != 5; kết quả False.
+% Lớn hơn, nhỏ hơn: cách viết > <; ví dụ 3 > 7; kết quả False.
+% Lớn hơn hoặc bằng: cách viết >=; ví dụ 7 >= 7; kết quả True.
+% Một dấu = là gán. Hai dấu == mới là so sánh. Nối điều kiện bằng and, or, not.
+== Đừng nhầm = với ==
+* [ve-19-gan] Một dấu: cất vào
+* [ve-19-ss] Hai dấu: so sánh
+== Nối nhiều điều kiện
+* [ve-5-and] and: cả hai đúng
+* [ve-5-or] or: một cái đúng
+* [ve-5-not] not: đảo ngược
+% Đúng: B Đúng; A and B Đúng; A or B Đúng.
+% Đúng: B Sai; A and B Sai; A or B Đúng.
+% Sai: B Đúng; A and B Sai; A or B Đúng.
+% Sai: B Sai; A and B Sai; A or B Sai.
+% and cần cả hai cùng đúng. or chỉ cần một cái đúng. not đổi đúng thành sai.
+== 3. Ba dạng câu lệnh if
+* [ve-19-thieu] Chỉ có if
+* [ve-19-du] if, else
+* [ve-19-nhieu] if, elif, else
+% Dạng thiếu: Đúng thì làm, sai thì bỏ qua. Chỉ có if.
+% Dạng đủ: Đúng thì làm việc này, sai thì làm việc kia. Có if và else.
+% Nhiều nhánh: Xét lần lượt nhiều điều kiện. Có if, elif, else.
+== Nhiều nhánh thì dùng elif {ve-19-diem}
 ```
 diem = float(input("Điểm: "))
 if diem >= 8:
@@ -415,15 +607,18 @@ else:
 <<6.8
 ```
 % Python xét từ trên xuống và dừng ở điều kiện đúng đầu tiên. Đây là ví dụ đơn giản, chưa phải quy chế xếp loại đầy đủ.
-== [Thực hành] Tiền điện tính theo bậc {plug}
-> Dùng càng nhiều thì phần vượt giá càng cao. Bảng giá rút gọn theo sách:
-| Mức dùng trong tháng | Giá mỗi kWh (nghìn đồng)
-| 50 kWh đầu tiên | 1.678
-| Từ kWh thứ 51 đến 100 | 1.734
-| Từ kWh thứ 101 trở lên | 2.014
-! Nhà em dùng 120 kWh. Phải trả bao nhiêu?
-= 50 × 1.678 + 50 × 1.734 + 20 × 2.014 = 210.88, tức khoảng 211 nghìn đồng.
-== [Thực hành] Viết chương trình tính tiền điện
+=== Luyện tập|10|
+== Tiền điện tính theo bậc
+* [ve-19-bac1] Bậc 1
+* [ve-19-bac2] Bậc 2
+* [ve-19-bac3] Bậc 3
+% Dùng càng nhiều thì phần vượt giá càng cao. Bảng giá rút gọn theo sách:
+% 50 kWh đầu tiên: giá mỗi kwh (nghìn đồng) 1.678.
+% Từ kWh thứ 51 đến 100: giá mỗi kwh (nghìn đồng) 1.734.
+% Từ kWh thứ 101 trở lên: giá mỗi kwh (nghìn đồng) 2.014.
+% Nhà em dùng 120 kWh. Phải trả bao nhiêu?
+% 50 × 1.678 + 50 × 1.734 + 20 × 2.014 = 210.88, tức khoảng 211 nghìn đồng.
+== Tính tiền điện {ve-19-hoadon}
 ```
 k = float(input("Số kWh: "))
 if k <= 50:
@@ -435,27 +630,27 @@ else:
 print("Phải trả", round(t), "nghìn đồng")
 <<120
 ```
-N Giá điện thật có nhiều bậc hơn và thay đổi theo từng thời kì.
-? Dòng if a = 5: sai ở đâu?
-a Phải dùng == để so sánh
-a Thiếu dấu ngoặc
-a Phải viết IF in hoa
+% Giá điện thật có nhiều bậc hơn và thay đổi theo từng thời kì.
+? Câu 1. Dòng này sai ở đâu? {ve-19-a5}
+a Phải dùng ==
+a Thiếu ngoặc
+a Phải viết IF
 a Không sai
-E Một dấu = là gán, không dùng làm điều kiện được.
-? x = 10. Biểu thức x > 5 and x < 8 cho kết quả gì?
+E Một dấu = là gán, không làm điều kiện được.
+? Câu 2. Kết quả là gì? {ve-19-x10}
 a False
 a True
 a 10
 a Báo lỗi
-E x > 5 đúng nhưng x < 8 sai. and cần cả hai cùng đúng.
-?? Các câu sau đúng hay sai?
-d 100 % 4 == 0 cho kết quả True.
-s Câu lệnh if nào cũng phải có else.
-d x > 5 or x < 0 đúng khi x = 7.
-s Trong chuỗi if, elif, else, nhiều nhánh có thể cùng chạy một lúc.
-E else không bắt buộc. Python chỉ chạy một nhánh, là nhánh đúng đầu tiên.
-== [Vận dụng] Tính tiền mua cam
-> Mua dưới 5 kg: 12 nghìn đồng một kg. Mua từ 5 kg: 10 nghìn đồng một kg.
+E x < 8 sai, mà and cần cả hai cùng đúng.
+?? Câu 3. Đúng hay sai?
+d [ve-19-100] 100 % 4 == 0 cho True.
+s [ve-19-thieu] if nào cũng phải có else.
+d [ve-19-or] Với x = 7, x > 5 or x < 0 là đúng.
+s [ve-19-nhieu] Nhiều nhánh cùng chạy một lúc.
+E else không bắt buộc. Python chỉ chạy nhánh đúng đầu tiên.
+=== Vận dụng|5|
+== Tính tiền mua cam {ve-19-cam}
 ```
 kg = float(input("Số kg: "))
 if kg < 5:
@@ -465,8 +660,8 @@ else:
 print("Phải trả", tien, "nghìn đồng")
 <<6
 ```
-== [Vận dụng] Thử thách: năm nhuận
-> Năm nhuận chia hết cho 400, **hoặc** chia hết cho 4 mà không chia hết cho 100.
+% Mua dưới 5 kg: 12 nghìn đồng một kg. Mua từ 5 kg: 10 nghìn đồng một kg.
+== Năm nào là năm nhuận? {ve-19-nhuan}
 ```
 nam = int(input("Năm: "))
 if nam % 400 == 0 or (nam % 4 == 0 and nam % 100 != 0):
@@ -475,55 +670,94 @@ else:
     print("Không nhuận")
 <<2028
 ```
-R if, elif, else đều kết thúc bằng dấu hai chấm.
-R Lệnh thụt vào thì thuộc nhánh đó.
-R = để gán, == để so sánh.
-R and cần cả hai cùng đúng, or chỉ cần một cái đúng.
-# 20|Câu lệnh lặp For|loop|nv-ao+loop+steps+tram+dice|Phải in 100 dòng “Em xin lỗi”. Em viết 100 lệnh hay chỉ hai dòng?
-G Hiểu vòng lặp dùng để làm gì
-G Dùng được for với range()
-G Tính được tổng và đếm bằng vòng lặp
-== [Khởi động] Việc gì lặp đi lặp lại? {loop}
-! Đọc tên 30 bạn trong lớp. Việc nào được lặp lại? Lặp mấy lần?
-= Lặp việc “đọc tên một bạn”, lặp 30 lần. Biết trước số lần thì dùng for.
-== Vòng lặp ở quanh em
-* [note] Danh sách phát :: Hết bài này tự chuyển sang bài kế tiếp.
-* [list] Điểm danh :: Gọi lần lượt từng tên cho đến hết lớp.
-* [game] Trò chơi :: Mỗi giây vẽ lại màn hình khoảng 60 lần.
-* [stopwatch] Đếm ngược :: 5, 4, 3, 2, 1 rồi bắt đầu.
-== Hai dòng thay cho năm dòng
+% Năm nhuận chia hết cho 400, hoặc chia hết cho 4 mà không chia hết cho 100.
+== Việc về nhà
+* [ve-19-v1] Tìm số lớn hơn
+* [ve-19-chanle] Kiểm tra chẵn, lẻ
+* [ve-doc-20] Đọc trước Bài 20
+% Viết chương trình nhập hai số, in ra số lớn hơn. Bài 20 là Câu lệnh lặp For.
+R [ve-19-dk] Nếu đúng thì làm, không thì làm việc khác
+R [ve-20-khongthut] Thụt vào thì thuộc nhánh
+R [ve-19-ss] == để so sánh
+R [ve-19-nhieu] Chỉ chạy một nhánh
+# 20|Câu lệnh lặp For|loop|ve-20-bia|In 100 dòng “Em xin lỗi”. Viết 100 lệnh hay chỉ hai dòng?
+G [ve-21-lap] Hiểu vòng lặp để làm gì
+G [ve-20-r1] Dùng for với range()
+G [ve-20-tong] Tính tổng và đếm
+=== Kiểm tra bài cũ|5|
+? Câu 1. Dòng này sai ở đâu? {ve-19-a5}
+a Phải dùng ==
+a Thiếu ngoặc
+a Phải viết IF
+a Không sai
+E Một dấu = là gán, hai dấu == mới là so sánh.
+? Câu 2. Có nhiều hơn hai nhánh, dùng gì?
+a [ve-19-nhieu] if, elif, else
+a [ve-19-thieu] Chỉ if
+a [ve-20-lan] print
+a [ve-18-type] type
+E elif xét thêm điều kiện khác.
+? Câu 3. Kết quả là gì? {ve-19-x10}
+a False
+a True
+a 10
+a Báo lỗi
+E and cần cả hai cùng đúng.
+=== Khởi động|5|
+== Việc gì lặp đi lặp lại? {ve-20-diemdanh}
+! Lớp có 30 bạn. Lặp mấy lần?
+= Đọc tên, 30 lần
+% Lặp việc “đọc tên một bạn”, lặp 30 lần. Biết trước số lần thì dùng for.
+== Lặp có ở khắp nơi
+* [ve-20-nhac] Danh sách phát
+* [ve-20-game] Trò chơi
+* [ve-20-dem] Đếm ngược
+% Danh sách phát: Hết bài này tự chuyển sang bài kế tiếp.
+% Điểm danh: Gọi lần lượt từng tên cho đến hết lớp.
+% Trò chơi: Mỗi giây vẽ lại màn hình khoảng 60 lần.
+% Đếm ngược: 5, 4, 3, 2, 1 rồi bắt đầu.
+=== Hình thành kiến thức|20|
+== 1. Hai dòng thay năm dòng {ve-20-lan}
 ```
 for i in range(5):
     print("Lần", i)
 ```
-N range(5) cho năm số **0, 1, 2, 3, 4**. Bắt đầu từ 0 và không có số 5.
-== Đọc lệnh for như đọc một câu
-| Phần | Nghĩa là
-| for i | Với mỗi giá trị của i
-| in range(5) | lấy lần lượt trong dãy 0, 1, 2, 3, 4
-| dấu : | thì làm các việc sau đây
-| dòng thụt vào | Việc được lặp lại
-| dòng không thụt | Lặp xong mới làm, chỉ một lần
-== [Hoạt động] range() tạo ra dãy nào?
-> range(đầu, cuối, bước). Đổi từng số và xem dãy thay đổi.
+% range(5) cho năm số 0, 1, 2, 3, 4. Bắt đầu từ 0 và không có số 5.
+== Đọc lệnh for như một câu {ve-20-doc}
+- [=1] Với mỗi i
+- [=2] lấy trong dãy
+- [=3] làm việc này
+- [=4] Lặp xong mới làm
+% for i: nghĩa là Với mỗi giá trị của i.
+% in range(5): nghĩa là lấy lần lượt trong dãy 0, 1, 2, 3, 4.
+% dấu :: nghĩa là thì làm các việc sau đây.
+% dòng thụt vào: nghĩa là Việc được lặp lại.
+% dòng không thụt: nghĩa là Lặp xong mới làm, chỉ một lần.
+== 2. range() tạo ra dãy nào?
 @ range
-== range() có mấy cách viết?
-| Cách viết | Dãy số | Khi nào dùng
-| range(5) | 0, 1, 2, 3, 4 | Lặp đúng 5 lần
-| range(1, 6) | 1, 2, 3, 4, 5 | Đếm từ 1 đến 5
-| range(2, 11, 2) | 2, 4, 6, 8, 10 | Chỉ lấy số chẵn
-| range(5, 0, -1) | 5, 4, 3, 2, 1 | Đếm ngược
-| range(5, 1) | Không có số nào | Vòng lặp không chạy
-N Số cuối **không bao giờ** được lấy. Muốn đến n thì viết n + 1.
-== Cộng dồn từ 1 đến 5
-> Bấm **Từng dòng** để xem biến tong lớn dần sau mỗi vòng.
+% range(đầu, cuối, bước). Đổi từng số và xem dãy thay đổi.
+== Bốn cách dùng range()
+* [ve-20-r1] Lặp 5 lần
+* [ve-20-r2] Đếm từ 1 đến 5
+* [ve-20-r3] Chỉ lấy số chẵn
+* [ve-20-r4] Đếm ngược
+% range(5): dãy số 0, 1, 2, 3, 4; khi nào dùng Lặp đúng 5 lần.
+% range(1, 6): dãy số 1, 2, 3, 4, 5; khi nào dùng Đếm từ 1 đến 5.
+% range(2, 11, 2): dãy số 2, 4, 6, 8, 10; khi nào dùng Chỉ lấy số chẵn.
+% range(5, 0, -1): dãy số 5, 4, 3, 2, 1; khi nào dùng Đếm ngược.
+% range(5, 1): dãy số Không có số nào; khi nào dùng Vòng lặp không chạy.
+% Số cuối không bao giờ được lấy. Muốn đến n thì viết n + 1.
+== Số cuối không được lấy {ve-20-range5-to}
+! Muốn đến n thì viết **n + 1**.
+== 3. Cộng dồn từ 1 đến 5 {ve-20-tong}
 ```
 tong = 0
 for i in range(1, 6):
     tong = tong + i
 print("Tổng:", tong)
 ```
-== Biến tổng đặt ở đâu?
+% Bấm Từng dòng để xem biến tong lớn dần sau mỗi vòng.
+== Đặt tong = 0 ở đâu? {ve-20-loi0}
 ```fix
 for i in range(1, 4):
     tong = 0
@@ -535,9 +769,13 @@ for i in range(1, 4):
     tong = tong + i
 print(tong)
 ```
-= Đặt tong = 0 trong vòng lặp thì mỗi vòng lại xoá về 0, nên chỉ còn số cuối cùng.
-== Kết hợp for với if để đếm
-> Từ 1 đến 10 có bao nhiêu số chia hết cho 3?
+% Đặt tong = 0 trong vòng lặp thì mỗi vòng lại xoá về 0, nên chỉ còn số cuối cùng.
+== Hai công thức hay dùng
+* [ve-20-cong] Tổng: tong = tong + i
+* [ve-20-demdau] Đếm: dem = dem + 1
+% Tính tổng: Trước vòng lặp: tong = 0. Trong vòng: tong = tong + i.
+% Đếm: Trước vòng lặp: dem = 0. Gặp số cần đếm: dem = dem + 1.
+== Kết hợp for với if {ve-20-3chia}
 ```
 dem = 0
 for i in range(1, 11):
@@ -547,11 +785,9 @@ for i in range(1, 11):
 print()
 print("Có", dem, "số")
 ```
-== Công thức để nhớ
-* [plus] Tính tổng :: Trước vòng lặp: tong = 0. Trong vòng: tong = tong + i.
-* [hash] Đếm :: Trước vòng lặp: dem = 0. Gặp số cần đếm: dem = dem + 1.
-== [Thực hành] Nhiệm vụ 1. In các ước của n
-> k là ước của n khi n chia hết cho k.
+% Từ 1 đến 10 có bao nhiêu số chia hết cho 3?
+=== Luyện tập|10|
+== In các ước của n {ve-20-uoc}
 ```
 n = int(input("n = "))
 for k in range(1, n + 1):
@@ -559,8 +795,9 @@ for k in range(1, n + 1):
         print(k, end=" ")
 <<12
 ```
-N Thêm **end=" "** để in trên cùng một hàng, cách nhau bằng dấu cách.
-== [Thực hành] Nhiệm vụ 2. Đếm ngược {rocket}
+% k là ước của n khi n chia hết cho k.
+% Thêm end=" " để in trên cùng một hàng, cách nhau bằng dấu cách.
+== Đếm ngược {ve-20-tenlua}
 ```
 n = int(input("Đếm từ: "))
 for i in range(n, 0, -1):
@@ -569,26 +806,27 @@ print("Bắt đầu!")
 <<5
 ```
 : 5
-? range(2, 8, 2) gồm những số nào?
+% Đổi số bắt đầu thành 10 rồi chạy lại. Muốn đếm xuống thì bước là −1.
+? Câu 1. Dãy này gồm số nào? {ve-20-28}
 a 2, 4, 6
 a 2, 4, 6, 8
 a 2, 3, 4, 5, 6, 7
 a 0, 2, 4, 6
-E Bắt đầu từ 2, mỗi lần thêm 2, dừng trước số 8.
-? for i in range(1, 10) lặp mấy lần?
+E Từ 2, mỗi lần thêm 2, dừng trước 8.
+? Câu 2. Vòng này lặp mấy lần? {ve-20-110}
 a 9
 a 10
 a 11
 a 1
-E i chạy từ 1 đến 9, vậy là 9 lần.
-?? Các câu sau đúng hay sai?
-d range(10) có số 0.
-s range(1, 10) có số 10.
-d Lệnh không thụt vào thì chỉ chạy một lần, sau khi lặp xong.
-s for chỉ in được số, không tính tổng được.
-E range(1, 10) dừng ở số 9. for lặp lại được mọi việc, kể cả cộng dồn và đếm.
-== [Vận dụng] Tính 1 × 2 × 3 × ... × n
-> Tính tích thì biến bắt đầu bằng 1, không phải 0.
+E i chạy từ 1 đến 9.
+?? Câu 3. Đúng hay sai?
+d [ve-20-r10] range(10) có số 0.
+s [ve-20-r1_10] range(1, 10) có số 10.
+d [ve-20-khongthut] Lệnh không thụt chỉ chạy một lần.
+s [ve-20-tong] for không tính tổng được.
+E range(1, 10) dừng ở số 9. for cộng dồn và đếm đều được.
+=== Vận dụng|5|
+== Tính 1 × 2 × 3 × … × n {ve-20-gt5}
 ```
 n = int(input("n = "))
 T = 1
@@ -597,38 +835,58 @@ for k in range(1, n + 1):
 print("Tích:", T)
 <<5
 ```
-== [Vận dụng] Gửi tiết kiệm {bank}
-> Mẹ gửi 100 triệu, lãi 5% một năm, không rút ra. Sau 5 năm có bao nhiêu?
+% Tính tích thì biến bắt đầu bằng 1, không phải 0.
+== Gửi tiết kiệm {ve-20-tietkiem}
 ```
 T = 100
 for nam in range(1, 6):
     T = T * 1.05
     print("Năm", nam, "có", round(T, 2), "triệu")
 ```
-= Đây là **lãi kép**: tiền lãi năm trước được cộng vào để sinh lãi tiếp.
-R for dùng khi biết trước số lần lặp.
-R range(a, b) chạy từ a đến b − 1.
-R Biến tổng, biến đếm phải đặt bằng 0 trước vòng lặp.
-R Lệnh thụt vào thì được lặp, lệnh không thụt thì chạy một lần.
-# 21|Câu lệnh lặp While|refresh|nv-met+refresh+key+lock+hourglass|Đoán mật mã đến khi đúng thì thôi. Em có biết trước phải đoán mấy lần không?
-G Dùng được câu lệnh while
-G Biết khi nào dùng for, khi nào dùng while
-G Tránh được vòng lặp chạy mãi
-== [Khởi động] Hai vận động viên {clock}
-! Bạn A chạy đủ 20 vòng sân. Bạn B chạy đến khi hết 2 tiếng. Ai biết trước mình chạy mấy vòng?
-= Bạn A biết trước, giống **for**. Bạn B chạy đến khi hết giờ, giống **while**.
-== while: còn đúng thì còn làm
+% Mẹ gửi 100 triệu, lãi 5% một năm, không rút ra. Sau 5 năm có bao nhiêu?
+% Đây là lãi kép: tiền lãi năm trước được cộng vào để sinh lãi tiếp.
+== Việc về nhà
+* [ve-20-v1] In bảng cửu chương
+* [ve-20-v2] Tính tổng số chẵn
+* [ve-doc-21] Đọc trước Bài 21
+% In bảng cửu chương của số n. Tính tổng các số chẵn từ 2 đến 100, đáp số là 2550. Bài 21 là Câu lệnh lặp While.
+R [ve-21-biet] for: biết trước số lần
+R [ve-20-range5] Không lấy số cuối
+R [ve-20-loi0] Đặt bằng 0 trước vòng lặp
+R [ve-20-khongthut] Thụt vào thì được lặp
+# 21|Câu lệnh lặp While|refresh|ve-21-bia|Đoán mật mã đến khi đúng. Biết trước phải đoán mấy lần không?
+G [ve-21-kiemtra] Dùng được while
+G [ve-21-khongbiet] Chọn đúng for hay while
+G [ve-21-mai] Tránh lặp chạy mãi
+=== Kiểm tra bài cũ|5|
+? Câu 1. Dãy này gồm số nào? {ve-20-28}
+a 2, 4, 6
+a 2, 4, 6, 8
+a 2, 3, 4, 5, 6, 7
+a 0, 2, 4, 6
+E Số cuối là 8 không được lấy.
+? Câu 2. Vòng này lặp mấy lần? {ve-20-110}
+a 9
+a 10
+a 11
+a 1
+E i chạy từ 1 đến 9.
+? Câu 3. tong bắt đầu bằng mấy? {ve-20-hoitong}
+a 0
+a 1
+a 10
+a Không cần đặt
+E Đặt tong = 0 ngay trước vòng lặp.
+=== Khởi động|5|
+== Ai biết trước số vòng? {ve-21-vandongvien}
+! Một bạn chạy đủ 20 vòng. Một bạn chạy hết 2 giờ.
+= Bạn chạy 20 vòng
+% Bạn chạy 20 vòng biết trước, giống for. Bạn chạy đến khi hết giờ thì không biết trước, giống while.
+=== Hình thành kiến thức|20|
+== 1. Còn đúng thì còn làm
 ~ lap | Bắt đầu | n = 1 | n < 50? | In n, rồi n = n * 3 | In “Dừng” | Kết thúc
-== Đi theo máy từng vòng {steps}
-> Với n = 1 lúc đầu, mỗi vòng máy làm gì?
-| Vòng | n | n < 50? | Máy làm gì
-| 1 | 1 | Đúng | In 1, n thành 3
-| 2 | 3 | Đúng | In 3, n thành 9
-| 3 | 9 | Đúng | In 9, n thành 27
-| 4 | 27 | Đúng | In 27, n thành 81
-| 5 | 81 | Sai | Thoát vòng lặp
-N while kiểm tra điều kiện **trước** mỗi vòng. Sai ngay từ đầu thì không chạy vòng nào.
-== Viết bằng Python
+% while kiểm tra điều kiện trước mỗi vòng. Sai ngay từ đầu thì không chạy vòng nào.
+== Viết bằng Python {ve-21-x3}
 ```
 n = 1
 while n < 50:
@@ -637,7 +895,14 @@ while n < 50:
 print()
 print("Dừng ở", n)
 ```
-== Coi chừng vòng lặp chạy mãi!
+% Với n = 1 lúc đầu, mỗi vòng máy làm gì?
+% 1: n 1; n < 50? Đúng; máy làm gì In 1, n thành 3.
+% 2: n 3; n < 50? Đúng; máy làm gì In 3, n thành 9.
+% 3: n 9; n < 50? Đúng; máy làm gì In 9, n thành 27.
+% 4: n 27; n < 50? Đúng; máy làm gì In 27, n thành 81.
+% 5: n 81; n < 50? Sai; máy làm gì Thoát vòng lặp.
+% while kiểm tra điều kiện trước mỗi vòng. Sai ngay từ đầu thì không chạy vòng nào.
+== Coi chừng lặp mãi {ve-21-mai}
 ```fix
 k = 0
 while k < 3:
@@ -648,17 +913,23 @@ while k < 3:
     print(k)
     k = k + 1
 ```
-= Quên tăng k nên k mãi bằng 0. Lỡ chạy rồi thì bấm **Ctrl + C** để dừng.
-== Ba thứ vòng while nào cũng cần
-* [flag] Giá trị ban đầu :: Trước vòng lặp, ví dụ k = 1.
-* [ask] Điều kiện để lặp tiếp :: Ví dụ while k <= 100.
-* [refresh] Lệnh làm biến thay đổi :: Trong vòng lặp, ví dụ k = k + 2.
-N Thiếu thứ ba là vòng lặp chạy mãi.
-== for hay while?
-< [list] Dùng for :: Biết trước số lần ;; In 10 dòng ;; Duyệt 40 bạn trong lớp
-< [refresh] Dùng while :: Không biết trước số lần ;; Lặp đến khi đạt điều kiện ;; Hỏi lại đến khi nhập đúng
-== break: thoát ngay khỏi vòng lặp
-> Tìm số đầu tiên từ 50 trở lên mà chia hết cho 7.
+% Quên tăng k nên k mãi bằng 0. Lỡ chạy rồi thì bấm Ctrl + C để dừng.
+== Lỡ chạy mãi thì sao? {ve-21-ctrlc-to}
+! Bấm **Ctrl + C** để dừng.
+== 2. Ba thứ phải có
+* [ve-21-b1] Giá trị ban đầu
+* [ve-21-b2] Điều kiện lặp
+* [ve-21-b3] Lệnh làm biến đổi
+% Giá trị ban đầu: Trước vòng lặp, ví dụ k = 1.
+% Điều kiện để lặp tiếp: Ví dụ while k <= 100.
+% Lệnh làm biến thay đổi: Trong vòng lặp, ví dụ k = k + 2.
+% Thiếu thứ ba là vòng lặp chạy mãi.
+== 3. for hay while?
+< [ve-21-biet] for :: Biết trước số lần;;Gọi tên 40 bạn
+< [ve-21-khongbiet] while :: Không biết trước số lần;;Hỏi đến khi nhập đúng
+% Dùng for: Biết trước số lần; In 10 dòng; Duyệt 40 bạn trong lớp.
+% Dùng while: Không biết trước số lần; Lặp đến khi đạt điều kiện; Hỏi lại đến khi nhập đúng.
+== Thoát ngay bằng break {ve-21-7}
 ```
 k = 50
 while True:
@@ -667,8 +938,18 @@ while True:
     k = k + 1
 print("Tìm thấy:", k)
 ```
-N while True lặp mãi, nên bắt buộc phải có **break** bên trong. break dùng được cho cả for.
-== [Thực hành] Hỏi lại đến khi nhập đúng
+% Tìm số đầu tiên từ 50 trở lên mà chia hết cho 7.
+% while True lặp mãi, nên bắt buộc phải có break bên trong. break dùng được cho cả for.
+== Ba cách sắp xếp lệnh
+* [ve-21-tuantu] Tuần tự
+* [ve-21-re] Rẽ nhánh
+* [ve-21-lap] Lặp
+% Tuần tự: Làm lần lượt từ trên xuống.
+% Rẽ nhánh: Chọn một hướng bằng if.
+% Lặp: Làm lại nhiều lần bằng for, while.
+% Mọi chương trình đều ghép từ ba cách này.
+=== Luyện tập|10|
+== Hỏi lại đến khi nhập đúng {ve-21-nhaplai}
 ```
 diem = float(input("Điểm: "))
 while diem < 0 or diem > 10:
@@ -679,8 +960,7 @@ print("Đã nhận", diem)
 <<-2
 <<9
 ```
-== [Thực hành] Trò chơi đoán số {dice}
-> Chơi theo cặp: bạn A sửa số bí mật, bạn B đoán. Ai đoán ít lần hơn thì thắng.
+== Trò chơi đoán số {ve-21-doanso}
 ```
 bi_mat = 37
 doan = int(input("Em đoán: "))
@@ -697,48 +977,44 @@ print("Đúng rồi! Em đoán", lan, "lần")
 <<25
 <<37
 ```
+% Chơi theo cặp: bạn A sửa số bí mật, bạn B đoán. Ai đoán ít lần hơn thì thắng.
 % Mẹo cho học sinh: luôn đoán số ở giữa khoảng còn lại. Từ 1 đến 100 thì tối đa 7 lần là trúng.
-== [Thực hành] In bảng chữ cái A đến Z
-> Chữ A có mã 65, chữ Z có mã 90. chr() đổi mã thành chữ.
+== In bảng chữ cái {ve-21-az}
 ```
 k = 65
 while k <= 90:
     print(chr(k), end=" ")
     k = k + 1
 ```
-== Ba cách sắp xếp câu lệnh
-* [arrow] Tuần tự :: Làm lần lượt từ trên xuống.
-* [branch] Rẽ nhánh :: Chọn một hướng bằng if.
-* [loop] Lặp :: Làm lại nhiều lần bằng for, while.
-N Mọi chương trình đều ghép từ ba cách này.
-? Việc nào hợp với while hơn for?
-a Hỏi mật khẩu đến khi nhập đúng
-a In 10 dòng chào
-a Duyệt 40 bạn trong danh sách
-a Tính tổng từ 1 đến 100
-E Không biết trước người dùng phải thử mấy lần.
-? k = 1, while k < 10: k = k * 2. Khi dừng, k bằng bao nhiêu?
+% Chữ A có mã 65, chữ Z có mã 90. chr() đổi mã thành chữ.
+? Câu 1. Việc nào nên dùng while?
+a [ve-21-matkhau] Hỏi đến khi đúng mã
+a [ve-21-10dong] In 10 dòng chào
+a [ve-21-40ban] Gọi tên 40 bạn
+a [ve-21-100] Tính tổng
+E Không biết trước phải thử mấy lần.
+? Câu 2. Khi dừng, k bằng mấy? {ve-21-k16}
 a 16
 a 8
 a 10
 a 9
-E k lần lượt là 1, 2, 4, 8, 16. Đến 16 thì không còn nhỏ hơn 10 nữa.
-?? Các câu sau đúng hay sai?
-d while có thể không chạy vòng nào.
-s while luôn phải biết trước số lần lặp.
-d break dừng vòng lặp ngay lập tức.
-s Vòng lặp for nào cũng nên đổi thành while.
-E Điều kiện sai ngay từ đầu thì while bỏ qua luôn. Biết trước số lần thì for gọn hơn.
-== [Vận dụng] Số lớn nhất nhỏ hơn 100
-> Cho dãy 1, 4, 7, 10, ... Tìm số lớn nhất của dãy mà vẫn nhỏ hơn 100.
+E k là 1, 2, 4, 8, 16. Đến 16 thì dừng.
+?? Câu 3. Đúng hay sai?
+d [ve-21-0vong] while có thể không chạy vòng nào.
+s [ve-21-khongbiet] while phải biết trước số lần.
+d [ve-21-break] break dừng vòng lặp ngay.
+s [ve-21-biet] for nào cũng nên đổi thành while.
+E Điều kiện sai từ đầu thì bỏ qua luôn. Biết trước số lần thì for gọn hơn.
+=== Vận dụng|5|
+== Số lớn nhất nhỏ hơn 100 {ve-21-47}
 ```
 k = 1
 while k + 3 < 100:
     k = k + 3
 print("Kết quả:", k)
 ```
-== [Vận dụng] Heo đất mua tai nghe {coin}
-> Tai nghe giá 480 nghìn. Mỗi tuần em bỏ heo 50 nghìn. Sau mấy tuần thì đủ?
+% Cho dãy 1, 4, 7, 10, ... Tìm số lớn nhất của dãy mà vẫn nhỏ hơn 100.
+== Heo đất mua tai nghe {ve-21-heo}
 ```
 heo = 0
 tuan = 0
@@ -747,37 +1023,74 @@ while heo < 480:
     tuan = tuan + 1
 print("Sau", tuan, "tuần có", heo, "nghìn")
 ```
-R while lặp khi điều kiện còn đúng.
-R Trong vòng lặp phải có lệnh làm điều kiện thay đổi.
-R Biết số lần thì for, chưa biết thì while.
-R break thoát khỏi vòng lặp ngay lập tức.
-# 22|Kiểu dữ liệu danh sách|list|nv-doc+list+notebook+apple+grid|Lưu điểm của 40 bạn thì phải tạo 40 biến sao?
-G Tạo được danh sách
-G Lấy được từng phần tử theo số thứ tự
-G Thêm và xoá được phần tử
-== [Khởi động] Dãy tủ đồ trong trường {grid}
-! 40 bạn có 40 ngăn tủ đánh số. Muốn tìm ngăn của mình, em cần biết gì?
-= Chỉ cần biết số của ngăn. **Danh sách** trong Python cũng như vậy.
-== Một tên, nhiều giá trị
+% Tai nghe giá 480 nghìn. Mỗi tuần em bỏ heo 50 nghìn. Sau mấy tuần thì đủ?
+== Việc về nhà
+* [ve-21-v1] Cộng đến khi nhập 0
+* [ve-21-doanso] Chơi đoán số
+* [ve-doc-22] Đọc trước Bài 22
+% Viết chương trình nhập liên tục các số và cộng dồn, gặp số 0 thì dừng. Bài 22 là Kiểu dữ liệu danh sách.
+R [ve-21-kiemtra] Còn đúng thì còn lặp
+R [ve-21-b3] Phải có lệnh làm biến đổi
+R [ve-21-biet] Biết số lần thì dùng for
+R [ve-21-break] break: thoát ngay
+# 22|Kiểu dữ liệu danh sách|list|ve-22-bia|Lưu điểm của 40 bạn thì phải tạo 40 biến sao?
+G [ve-22-mot] Tạo danh sách
+G [ve-22-so] Lấy phần tử theo số thứ tự
+G [ve-22-them] Thêm, xoá phần tử
+=== Kiểm tra bài cũ|5|
+? Câu 1. Việc nào nên dùng while?
+a [ve-21-matkhau] Hỏi đến khi đúng mã
+a [ve-21-10dong] In 10 dòng chào
+a [ve-21-40ban] Gọi tên 40 bạn
+a [ve-21-100] Tính tổng
+E Không biết trước phải thử mấy lần.
+? Câu 2. Khi dừng, k bằng mấy? {ve-21-k16}
+a 16
+a 8
+a 10
+a 9
+E Đến 16 thì k không còn nhỏ hơn 10.
+? Câu 3. Lỡ lặp mãi, bấm gì để dừng? {ve-21-mai-to}
+a Ctrl + C
+a Enter
+a F5
+a Shift
+E Rồi kiểm tra lại lệnh làm biến thay đổi.
+=== Khởi động|5|
+== Tìm ngăn tủ của em {ve-22-tu}
+! Có 42 ngăn tủ. Em cần biết gì?
+= Chỉ cần số của ngăn
+% Danh sách trong Python cũng như vậy: chỉ cần biết số thứ tự.
+=== Hình thành kiến thức|20|
+== 1. Một tên, nhiều giá trị {ve-22-mot}
 ```
 diem = [8, 9, 7, 10]
 print(diem[0])
 print(diem[-1])
 print(len(diem))
 ```
-N Số thứ tự gọi là **chỉ số**, bắt đầu từ **0**. Chỉ số −1 là phần tử cuối.
+% Số thứ tự gọi là chỉ số, bắt đầu từ 0. Chỉ số −1 là phần tử cuối.
+== Chỉ số bắt đầu từ 0 {ve-22-day}
+! **Chỉ số** là số thứ tự của phần tử.
+% Phần tử: 0 8; 1 9; 2 7; 3 10.
+% Đếm từ cuối: 0 −4; 1 −3; 2 −2; 3 −1.
+% diem[1] là 9, không phải 8.
 == Danh sách chứa được gì?
-* [hash] Toàn số :: diem = [8, 9, 7.5]
-* [text] Toàn chữ :: ten = ["An", "Bình", "Chi"]
-* [box] Trộn nhiều kiểu :: hs = ["An", 16, True]
-* [bag] Rỗng :: ds = [] để sẵn, thêm dần sau
-N Các phần tử nằm trong ngoặc vuông, cách nhau bằng dấu phẩy.
-== Nhìn danh sách như dãy ngăn tủ
-| Chỉ số | 0 | 1 | 2 | 3
-| Phần tử | 8 | 9 | 7 | 10
-| Đếm từ cuối | −4 | −3 | −2 | −1
-! diem[1] là 9, không phải 8.
-== Sửa, thêm, xoá
+* [ve-22-toanso] Toàn số
+* [ve-22-toanchu] Toàn chữ
+* [ve-22-tron] Nhiều kiểu
+* [ve-22-rong] Rỗng
+% Toàn số: diem = [8, 9, 7.5]
+% Toàn chữ: ten = ["An", "Bình", "Chi"]
+% Trộn nhiều kiểu: hs = ["An", 16, True]
+% Rỗng: ds = [] để sẵn, thêm dần sau
+% Các phần tử nằm trong ngoặc vuông, cách nhau bằng dấu phẩy.
+== 2. Sửa, thêm, xoá
+* [ve-22-sua] ds[1] = "Bảo"
+* [ve-22-them] append("Chi")
+* [ve-22-xoa] del ds[0]
+% append() thêm vào cuối. del xoá theo chỉ số.
+== Chạy thử {ve-22-them}
 ```
 ds = ["An", "Bình"]
 ds[1] = "Bảo"
@@ -786,22 +1099,24 @@ print(ds)
 del ds[0]
 print(ds)
 ```
-N **append()** thêm vào cuối. **del** xoá theo chỉ số.
-== Làm nhanh với cả danh sách
-> Cho A = [4, 9, 2, 7] và B = [1, 5].
-| Lệnh | Kết quả | Dùng để
-| len(A) | 4 | Đếm số phần tử
-| sum(A) | 22 | Tính tổng
-| max(A), min(A) | 9 và 2 | Tìm lớn nhất, nhỏ nhất
-| A + B | [4, 9, 2, 7, 1, 5] | Ghép hai danh sách
-N Tính trung bình chỉ cần một dòng: sum(A) / len(A).
-== Đi qua từng phần tử bằng for
+== Bốn hàm hay dùng
+* [ve-22-len] Đếm
+* [ve-22-sum] Cộng
+* [ve-22-max] Lớn nhất
+* [ve-22-min] Nhỏ nhất
+% Cho A = [4, 9, 2, 7] và B = [1, 5].
+% len(A): kết quả 4; dùng để Đếm số phần tử.
+% sum(A): kết quả 22; dùng để Tính tổng.
+% max(A), min(A): kết quả 9 và 2; dùng để Tìm lớn nhất, nhỏ nhất.
+% A + B: kết quả [4, 9, 2, 7, 1, 5]; dùng để Ghép hai danh sách.
+% Tính trung bình chỉ cần một dòng: sum(A) / len(A).
+== 3. Đi qua từng phần tử {ve-22-duyet}
 ```
 mon = ["Toán", "Văn", "Tin"]
 for i in range(len(mon)):
     print(i, mon[i])
 ```
-== Vượt quá số ngăn tủ
+== Vượt quá số ngăn {ve-22-vuot}
 ```fix
 A = [5, 6, 7]
 for i in range(len(A) + 1):
@@ -811,9 +1126,9 @@ A = [5, 6, 7]
 for i in range(len(A)):
     print(A[i])
 ```
-= Có 3 phần tử thì chỉ số cuối là 2. Gọi A[3] sẽ báo **IndexError**.
-== Lọc và đếm trong danh sách
-> In ra các số chẵn, rồi đếm xem có bao nhiêu số.
+% Có 3 phần tử thì chỉ số cuối là 2. Gọi A[3] sẽ báo IndexError.
+=== Luyện tập|10|
+== Đếm số chẵn {ve-22-chan}
 ```
 A = [3, 8, 5, 10, 6]
 dem = 0
@@ -824,7 +1139,8 @@ for i in range(len(A)):
 print()
 print("Có", dem, "số chẵn")
 ```
-== [Thực hành] Nhập điểm rồi tìm điểm cao nhất
+% In ra các số chẵn, rồi đếm xem có bao nhiêu số.
+== Tìm điểm cao nhất {ve-22-caonhat}
 ```
 n = int(input("Số bạn: "))
 A = []
@@ -837,7 +1153,7 @@ print("Cao nhất:", max(A))
 <<9.5
 <<8
 ```
-== [Thực hành] Nhập danh sách tên các bạn
+== Nhập tên các bạn {ve-22-lop}
 ```
 n = int(input("Số bạn: "))
 lop = []
@@ -850,27 +1166,27 @@ print("Lớp có:", lop)
 <<Bình
 <<Chi
 ```
-N i bắt đầu từ 0, nên lời nhắc viết i + 1 để đếm từ 1 cho tự nhiên.
-? A = [3, 6, 9]. A[1] là gì?
+% i bắt đầu từ 0, nên lời nhắc viết i + 1 để đếm từ 1 cho tự nhiên.
+? Câu 1. A[1] là gì? {ve-22-a1}
 a 6
 a 3
 a 9
 a Báo lỗi
-E Chỉ số bắt đầu từ 0, nên A[1] là phần tử thứ hai.
-? A = [1, 2, 3]. print(A[3]) cho kết quả gì?
+E Chỉ số bắt đầu từ 0, A[1] là phần tử thứ hai.
+? Câu 2. Máy in ra gì? {ve-22-a3}
 a Báo lỗi IndexError
 a 3
 a 0
 a None
-E Chỉ có các chỉ số 0, 1, 2. Không có ngăn số 3.
-?? Các câu sau đúng hay sai?
-s Các phần tử của danh sách phải cùng một kiểu.
-d Sau append(), danh sách dài thêm 1.
-d A[-1] là phần tử cuối cùng.
-s del A[1] xoá phần tử đầu tiên.
-E Danh sách trộn được nhiều kiểu. Phần tử đầu tiên là A[0], nên muốn xoá nó thì viết del A[0].
-== [Vận dụng] Tự tìm số lớn nhất
-> Không dùng max(). Coi số đầu tiên là lớn nhất, rồi so với từng số còn lại.
+E Chỉ có chỉ số 0, 1, 2.
+?? Câu 3. Đúng hay sai?
+s [ve-22-tron] Các phần tử phải cùng một kiểu.
+d [ve-22-them] append() làm danh sách dài thêm 1.
+d [ve-22-cuoi] A[-1] là phần tử cuối.
+s [ve-22-del1] del A[1] xoá phần tử đầu tiên.
+E Danh sách trộn được nhiều kiểu. Xoá phần tử đầu là del A[0].
+=== Vận dụng|5|
+== Tự tìm số lớn nhất {ve-22-max}
 ```
 A = [4, 9, 2, 7]
 lon = A[0]
@@ -879,7 +1195,8 @@ for i in range(1, len(A)):
         lon = A[i]
 print("Lớn nhất:", lon)
 ```
-== [Vận dụng] Nhiệt độ trung bình trong tuần {temp}
+% Không dùng max(). Coi số đầu tiên là lớn nhất, rồi so với từng số còn lại.
+== Nhiệt độ trong tuần {ve-22-nhiet}
 ```
 nhiet = [31, 32.5, 33, 30, 29.5, 31, 32]
 tb = sum(nhiet) / len(nhiet)
@@ -888,18 +1205,44 @@ for i in range(len(nhiet)):
     if nhiet[i] > tb:
         print("Ngày", i + 1, "nóng hơn trung bình")
 ```
-R Danh sách viết trong ngoặc vuông: A = [8, 9, 7].
-R Chỉ số đi từ 0 đến len(A) − 1.
-R append() thêm vào cuối, del xoá theo chỉ số.
-R len() đếm, sum() cộng, max() và min() tìm lớn nhất, nhỏ nhất.
-# 23|Một số lệnh làm việc với dữ liệu danh sách|sort|nv-chi+sort+search+plus+list|Trong danh sách 1000 tên, làm sao biết ngay có tên em hay không?
-G Kiểm tra được phần tử bằng in
-G Dùng được insert, remove, clear
-G Lọc được danh sách theo điều kiện
-== [Khởi động] Có tên em không? {search}
-! Danh sách trúng thưởng có 1000 tên. Em dò từng dòng hay nhờ máy tìm?
-= Nhờ máy, chỉ cần một từ: **in**.
-== in: có trong danh sách không?
+== Việc về nhà
+* [ve-22-v1] Nhập điểm, tính trung bình
+* [ve-22-v2] In danh sách ngược lại
+* [ve-doc-23] Đọc trước Bài 23
+% Bài 23 là Một số lệnh làm việc với dữ liệu danh sách.
+R [ve-22-mot] Viết trong ngoặc vuông
+R [ve-22-so] Chỉ số bắt đầu từ 0
+R [ve-22-them] append thêm, del xoá
+R [ve-22-len] len, sum, max, min
+# 23|Một số lệnh làm việc với dữ liệu danh sách|sort|ve-23-bia|Trong 1000 tên, làm sao biết ngay có tên em hay không?
+G [ve-23-in] Kiểm tra bằng in
+G [ve-23-insert] Dùng insert, remove, clear
+G [ve-23-loc] Lọc theo điều kiện
+=== Kiểm tra bài cũ|5|
+? Câu 1. A[1] là gì? {ve-22-a1}
+a 6
+a 3
+a 9
+a Báo lỗi
+E Chỉ số bắt đầu từ 0.
+? Câu 2. Lệnh nào thêm vào cuối?
+a [ve-22-them] append
+a [ve-22-xoa] del
+a [ve-22-len] len
+a [ve-22-max] max
+E del xoá, len đếm, max tìm lớn nhất.
+? Câu 3. Máy in ra gì? {ve-22-a3}
+a Báo lỗi IndexError
+a 3
+a 0
+a None
+E Không có ngăn số 3.
+=== Khởi động|5|
+== Có tên em không? {ve-23-tim}
+! Danh sách có 1000 tên. Dò từng dòng hay nhờ máy?
+= Nhờ máy, một từ: in
+=== Hình thành kiến thức|20|
+== 1. in: có hay không? {ve-23-in}
 ```
 lop = ["An", "Bình", "Chi"]
 print("Chi" in lop)
@@ -907,26 +1250,34 @@ print("Dũng" in lop)
 for ten in lop:
     print("Chào", ten)
 ```
-N in còn giúp for đi qua từng phần tử, không cần chỉ số.
-== Hai cách duyệt danh sách
-< [hash] Theo chỉ số :: Viết: for i in range(len(A)) ;; Lấy phần tử bằng A[i] ;; Dùng khi cần biết vị trí, hoặc cần sửa phần tử
-< [apple] Theo phần tử :: Viết: for x in A ;; x chính là phần tử ;; Ngắn gọn, dùng khi chỉ cần xem giá trị
-== Năm lệnh hay dùng
-| Lệnh | Làm gì
-| A.append(x) | Thêm x vào cuối
-| A.insert(k, x) | Chèn x vào vị trí k
-| A.remove(x) | Xoá phần tử đầu tiên bằng x
-| A.clear() | Xoá sạch danh sách
-| A.sort() | Xếp từ nhỏ đến lớn
+% in còn giúp for đi qua từng phần tử, không cần chỉ số.
+== Hai cách duyệt
+< [ve-23-chiso] Theo chỉ số :: for i in range(len(A));;Cần biết vị trí
+< [ve-23-phantu] Theo phần tử :: for x in A;;Chỉ cần giá trị
+% Theo chỉ số: Viết: for i in range(len(A)); Lấy phần tử bằng A[i]; Dùng khi cần biết vị trí, hoặc cần sửa phần tử.
+% Theo phần tử: Viết: for x in A; x chính là phần tử; Ngắn gọn, dùng khi chỉ cần xem giá trị.
+== 2. Năm lệnh hay dùng
+* [ve-23-append] append: thêm cuối
+* [ve-23-insert] insert: chèn vào
+* [ve-23-remove] remove: xoá giá trị
+* [ve-23-clear] clear: xoá sạch
+* [ve-23-sort] sort: sắp xếp
+% A.append(x): làm gì Thêm x vào cuối.
+% A.insert(k, x): làm gì Chèn x vào vị trí k.
+% A.remove(x): làm gì Xoá phần tử đầu tiên bằng x.
+% A.clear(): làm gì Xoá sạch danh sách.
+% A.sort(): làm gì Xếp từ nhỏ đến lớn.
 == insert() chèn vào đâu?
-> Mỗi dòng đều bắt đầu từ A = [1, 2, 6, 10].
-| Lệnh | A trở thành | Vị trí
-| A.insert(0, 9) | [9, 1, 2, 6, 10] | Đầu danh sách
-| A.insert(2, 5) | [1, 2, 5, 6, 10] | Trước số 6
-| A.insert(-1, 8) | [1, 2, 6, 8, 10] | Trước phần tử cuối
-| A.insert(100, 7) | [1, 2, 6, 10, 7] | Vượt quá thì vào cuối
-== [Hoạt động] Danh sách đổi thế nào sau từng lệnh?
-> Đoán trước, rồi bấm **Từng dòng** để kiểm tra.
+* [ve-23-i0] insert(0, 9)
+* [ve-23-i2] insert(2, 5)
+* [ve-23-i1] insert(-1, 8)
+* [ve-23-i100] insert(100, 7)
+% Mỗi dòng đều bắt đầu từ A = [1, 2, 6, 10].
+% A.insert(0, 9): A trở thành [9, 1, 2, 6, 10]; vị trí Đầu danh sách.
+% A.insert(2, 5): A trở thành [1, 2, 5, 6, 10]; vị trí Trước số 6.
+% A.insert(-1, 8): A trở thành [1, 2, 6, 8, 10]; vị trí Trước phần tử cuối.
+% A.insert(100, 7): A trở thành [1, 2, 6, 10, 7]; vị trí Vượt quá thì vào cuối.
+== Đoán xem A thành gì? {ve-23-sort}
 ```
 A = [4, 1, 3]
 A.append(9)
@@ -935,11 +1286,13 @@ A.remove(3)
 A.sort()
 print(A)
 ```
+% Cho học sinh đoán trước, rồi bấm Từng dòng để kiểm tra.
 == del hay remove?
-< [hash] del A[k] :: Xoá theo **vị trí** ;; Ví dụ: del A[0] xoá phần tử đầu
-< [search] A.remove(x) :: Xoá theo **giá trị** ;; Ví dụ: A.remove(5) xoá số 5 đầu tiên ;; Không có thì báo lỗi, nên kiểm tra bằng in trước
-== Xoá trong lúc duyệt dễ bị sót
-> Muốn xoá hết số âm trong A.
+< [ve-23-del] del A[0] :: Xoá theo vị trí
+< [ve-23-rm] A.remove(5) :: Xoá theo giá trị
+% del A[k]: Xoá theo vị trí; Ví dụ: del A[0] xoá phần tử đầu.
+% A.remove(x): Xoá theo giá trị; Ví dụ: A.remove(5) xoá số 5 đầu tiên; Không có thì báo lỗi, nên kiểm tra bằng in trước.
+== Vừa duyệt vừa xoá dễ bị sót {ve-23-sot}
 ```fix
 A = [-1, -2, 3]
 for x in A:
@@ -956,8 +1309,10 @@ while i < len(A):
         i = i + 1
 print(A)
 ```
-= Xoá −1 thì −2 dồn lên chỗ trống, for bước tiếp nên bỏ sót nó.
-== [Thực hành] Lọc các điểm từ 8 trở lên
+% Muốn xoá hết số âm trong A.
+% Xoá −1 thì −2 dồn lên chỗ trống, for bước tiếp nên bỏ sót nó.
+=== Luyện tập|10|
+== Lọc các điểm từ 8 trở lên {ve-23-loc}
 ```
 A = [5, 9, 8, 7.5, 10]
 gioi = []
@@ -966,8 +1321,8 @@ for x in A:
         gioi.append(x)
 print(gioi)
 ```
-== [Thực hành] In danh sách theo thứ tự ngược
-> Mỗi tên mới được chèn vào đầu, nên người nhập sau sẽ đứng trước.
+% Lọc: tạo danh sách rỗng, gặp cái cần thì append.
+== In theo thứ tự ngược {ve-23-nguoc}
 ```
 n = int(input("Số bạn: "))
 lop = []
@@ -981,7 +1336,8 @@ for ten in lop:
 <<Bình
 <<Chi
 ```
-== [Thực hành] Tìm bộ ba 1, 2, 3 liền nhau
+% Mỗi tên mới được chèn vào đầu, nên người nhập sau sẽ đứng trước.
+== Tìm bộ ba 1, 2, 3 {ve-23-123}
 ```
 A = [0, 4, 1, 2, 3, 8, 1, 2]
 vt = -1
@@ -994,27 +1350,27 @@ if vt >= 0:
 else:
     print("Không tìm thấy")
 ```
-N vt = -1 nghĩa là “chưa thấy”, vì không có vị trí nào là số âm khi đếm từ đầu.
-? A = [2, 5, 2]. Sau A.remove(2), A là gì?
+% vt = -1 nghĩa là “chưa thấy”, vì không có vị trí nào là số âm khi đếm từ đầu.
+? Câu 1. A bây giờ là gì? {ve-23-rm2}
 a [5, 2]
 a [2, 5]
 a [5]
 a []
 E remove() chỉ xoá số 2 đầu tiên.
-? Muốn chèn "X" vào đầu danh sách A, em viết gì?
+? Câu 2. Chèn "X" vào đầu, viết gì? {ve-23-dau}
 a A.insert(0, "X")
 a A.append("X")
 a A.insert("X")
 a A[0].add("X")
 E Vị trí đầu tiên là 0.
-?? Cho A = ["0", "1", "10"]. Đúng hay sai?
-s 1 in A cho kết quả True.
-d "10" in A cho kết quả True.
-d Sau A.clear() thì len(A) bằng 0.
-s A.remove("5") bỏ qua, không báo lỗi.
-E 1 là số, còn trong A là chữ "1". Xoá thứ không có thì Python báo ValueError.
-== [Vận dụng] Dãy Fibonacci
-> Mỗi số bằng tổng hai số đứng trước: 0, 1, 1, 2, 3, 5, ...
+?? Câu 3. Đúng hay sai?
+s [ve-23-1in] A = ["1"] thì 1 in A là đúng.
+d [ve-23-10in] A = ["10"] thì "10" in A là đúng.
+d [ve-23-len0] Sau A.clear(), len(A) bằng 0.
+s [ve-23-valueerror] Xoá thứ không có, máy bỏ qua.
+E 1 là số, "1" là chữ. Xoá thứ không có thì báo ValueError.
+=== Vận dụng|5|
+== Dãy Fibonacci {ve-23-fibo}
 ```
 n = int(input("Cần mấy số: "))
 F = [0, 1]
@@ -1023,8 +1379,8 @@ while len(F) < n:
 print(F)
 <<8
 ```
-== [Vận dụng] Có mấy loại xe đi qua? {car}
-> Camera ghi mã loại xe. Hãy đếm số loại khác nhau.
+% Mỗi số bằng tổng hai số đứng trước: 0, 1, 1, 2, 3, 5, ..
+== Có mấy loại xe đi qua? {ve-23-xe}
 ```
 xe = [2, 4, 2, 5, 4, 4, 5, 2]
 loai = []
@@ -1033,49 +1389,83 @@ for x in xe:
         loai.append(x)
 print("Có", len(loai), "loại:", loai)
 ```
-R in dùng để kiểm tra và để duyệt danh sách.
-R insert chèn theo vị trí, remove xoá theo giá trị.
-R Lọc: tạo danh sách rỗng, gặp cái cần thì append.
-R Tìm vị trí cần chỉ số thì dùng range(len(A)), chỉ xem giá trị thì dùng for x in A.
-# 24|Xâu kí tự|text|nv-hijab+text+link+id+quote|Tên em có bao nhiêu kí tự, tính cả dấu cách?
-G Hiểu xâu là một dãy kí tự
-G Lấy được một kí tự hoặc một đoạn của xâu
-G Đếm được kí tự trong xâu
-== [Khởi động] Đếm tên của em {id}
-! Viết họ tên em ra giấy rồi đếm: có bao nhiêu kí tự, kể cả dấu cách?
-= Python đếm giúp em bằng len(). Dấu cách cũng là một kí tự.
-== Ba cách viết một xâu
-* [quote] Nháy kép :: "Tin học 10" là cách hay dùng nhất.
-* [text] Nháy đơn :: 'Hoa học trò' cũng cho kết quả y như vậy.
-* [doc] Ba nháy kép :: Viết được nhiều dòng, xuống dòng ngay trong xâu.
-N Trong xâu có sẵn dấu nháy kép thì bọc bên ngoài bằng nháy đơn. Xâu rỗng viết là "".
-== Xâu cũng có số thứ tự
+% Camera ghi mã loại xe. Hãy đếm số loại khác nhau.
+== Việc về nhà
+* [ve-23-v1] Xếp điểm từ thấp đến cao
+* [ve-23-v2] Bỏ tên bị trùng
+* [ve-doc-24] Đọc trước Bài 24
+% Bài 24 là Xâu kí tự.
+R [ve-23-in] in: kiểm tra có hay không
+R [ve-23-insert] insert: chèn theo vị trí
+R [ve-23-rm] remove: xoá theo giá trị
+R [ve-23-loc] Lọc: gặp thì append
+# 24|Xâu kí tự|text|ve-24-bia|Tên em có bao nhiêu kí tự, tính cả dấu cách?
+G [ve-24-so0] Hiểu xâu là dãy kí tự
+G [ve-24-c03] Cắt một đoạn của xâu
+G [ve-24-induyet] Đi qua từng kí tự
+=== Kiểm tra bài cũ|5|
+? Câu 1. A bây giờ là gì? {ve-23-rm2}
+a [5, 2]
+a [2, 5]
+a [5]
+a []
+E remove() chỉ xoá số 2 đầu tiên.
+? Câu 2. Chèn "X" vào đầu, viết gì? {ve-23-dau}
+a A.insert(0, "X")
+a A.append("X")
+a A.insert("X")
+a A[0].add("X")
+E append() thêm vào cuối, không phải đầu.
+? Câu 3. Lệnh nào sắp xếp danh sách?
+a [ve-23-sort] sort
+a [ve-23-clear] clear
+a [ve-23-append] append
+a [ve-23-remove] remove
+E sort() xếp từ nhỏ đến lớn.
+=== Khởi động|5|
+== Đếm kí tự trong tên {ve-24-ten}
+! “Trần An” có mấy kí tự?
+= 7, tính cả dấu cách
+% Cho học sinh viết họ tên mình ra giấy rồi đếm, kể cả dấu cách. Python đếm giúp em bằng len().
+=== Hình thành kiến thức|20|
+== 1. Ba cách viết một xâu
+* [ve-24-kep] Nháy kép
+* [ve-24-don] Nháy đơn
+* [ve-24-ba] Ba nháy kép
+% Nháy kép: "Tin học 10" là cách hay dùng nhất.
+% Nháy đơn: 'Hoa học trò' cũng cho kết quả y như vậy.
+% Ba nháy kép: Viết được nhiều dòng, xuống dòng ngay trong xâu.
+% Trong xâu có sẵn dấu nháy kép thì bọc bên ngoài bằng nháy đơn. Xâu rỗng viết là "".
+== Xâu cũng có chỉ số {ve-24-day}
+! Đếm từ **0**. Dấu cách cũng là kí tự.
+% s = "Tin học" có 7 kí tự.
+% Kí tự: 0 T; 1 i; 2 n; 3 cách; 4 h; 5 ọ; 6 c.
+% Đếm từ cuối: 0 −7; 1 −6; 2 −5; 3 −4; 4 −3; 5 −2; 6 −1.
+% Chữ có dấu như ọ, ễ, ư đều tính là một kí tự.
+== Lấy từng kí tự {ve-24-cuoi}
 ```
 s = "Tin học 10"
 print(len(s))
 print(s[0])
 print(s[-1])
 ```
-N Giống danh sách: chỉ số bắt đầu từ 0, chỉ số −1 là kí tự cuối.
-== Nhìn xâu như một dãy ô
-> s = "Tin học" có 7 kí tự.
-| Chỉ số | 0 | 1 | 2 | 3 | 4 | 5 | 6
-| Kí tự | T | i | n | cách | h | ọ | c
-| Đếm từ cuối | −7 | −6 | −5 | −4 | −3 | −2 | −1
-N Chữ có dấu như ọ, ễ, ư đều tính là **một** kí tự.
-== [Hoạt động] Cắt một đoạn của xâu
-> s[a:b] lấy từ vị trí a đến trước vị trí b. Kéo để thử.
+% Giống danh sách: chỉ số bắt đầu từ 0, chỉ số −1 là kí tự cuối.
+== 2. Cắt một đoạn
 @ slice
-== Các kiểu cắt hay dùng
-> Với s = "Tin học 10".
-| Cách viết | Kết quả | Nghĩa là
-| s[0:3] | "Tin" | Từ 0 đến 2
-| s[:3] | "Tin" | Ba kí tự đầu
-| s[4:7] | "học" | Từ 4 đến 6
-| s[8:] | "10" | Từ 8 đến hết
-| s[-2:] | "10" | Hai kí tự cuối
-N Lấy a, không lấy b. Vì vậy số kí tự lấy ra bằng b trừ a.
-== Đi qua từng kí tự
+% s[a:b] lấy từ vị trí a đến trước vị trí b. Kéo để thử.
+== Bốn kiểu cắt hay dùng
+* [ve-24-c03] Từ 0 đến 2
+* [ve-24-c3] Ba kí tự đầu
+* [ve-24-c4] Từ 4 đến hết
+* [ve-24-c2] Hai kí tự cuối
+% Với s = "Tin học 10".
+% s[0:3]: kết quả "Tin"; nghĩa là Từ 0 đến 2.
+% s[:3]: kết quả "Tin"; nghĩa là Ba kí tự đầu.
+% s[4:7]: kết quả "học"; nghĩa là Từ 4 đến 6.
+% s[8:]: kết quả "10"; nghĩa là Từ 8 đến hết.
+% s[-2:]: kết quả "10"; nghĩa là Hai kí tự cuối.
+% Lấy a, không lấy b. Vì vậy số kí tự lấy ra bằng b trừ a.
+== 3. Đi qua từng kí tự {ve-24-abc}
 ```
 s = "ABC"
 for kt in s:
@@ -1084,25 +1474,28 @@ print()
 for i in range(len(s)):
     print(i, s[i])
 ```
-== Xâu không sửa được từng chữ
+== Xâu không sửa được từng chữ {ve-24-cat}
 ```
 s = "cat"
 s = "b" + s[1:]
 print(s)
 s[0] = "r"
 ```
-N Dòng cuối báo lỗi. Muốn đổi chữ thì phải tạo xâu mới như dòng thứ hai.
-== Xâu và danh sách
-| | Danh sách | Xâu
-| Chứa gì? | Giá trị bất kì | Chỉ có kí tự
-| Đếm bằng len() | Được | Được
-| Kiểm tra bằng in | Được | Được
-| Sửa từng phần tử | Được | Không được
-== Từ khoá in có hai công dụng
-< [search] Để kiểm tra :: "học" in "Tin học" cho True ;; Phân biệt chữ hoa, chữ thường ;; Hay dùng sau if
-< [loop] Để duyệt :: for kt in "Tin": lấy T, i, n ;; Mỗi vòng được một kí tự ;; Luôn đi cùng for
-== [Thực hành] Nhiệm vụ 1. Viết lại ngày tháng {calendar}
-> Nhập dạng dd/mm/yyyy, in ra bằng lời.
+% Dòng cuối báo lỗi. Muốn đổi chữ thì phải tạo xâu mới như dòng thứ hai.
+== Danh sách và xâu
+< [ve-24-dssua] Danh sách :: Chứa giá trị bất kì;;Sửa từng phần tử được
+< [ve-24-khongsua] Xâu :: Chỉ có kí tự;;Không sửa từng chữ được
+% Chứa gì?: danh sách Giá trị bất kì; xâu Chỉ có kí tự.
+% Đếm bằng len(): danh sách Được; xâu Được.
+% Kiểm tra bằng in: danh sách Được; xâu Được.
+% Sửa từng phần tử: danh sách Được; xâu Không được.
+== Từ khoá in có hai việc
+< [ve-24-inkt] Kiểm tra :: "học" in s;;Phân biệt chữ hoa
+< [ve-24-induyet] Duyệt :: for kt in s;;Mỗi vòng một kí tự
+% Để kiểm tra: "học" in "Tin học" cho True; Phân biệt chữ hoa, chữ thường; Hay dùng sau if.
+% Để duyệt: for kt in "Tin": lấy T, i, n; Mỗi vòng được một kí tự; Luôn đi cùng for.
+=== Luyện tập|10|
+== Viết lại ngày tháng {ve-24-ngay}
 ```
 s = input("Ngày: ")
 ngay = s[0:2]
@@ -1111,7 +1504,8 @@ nam = s[6:]
 print("Ngày", ngay, "tháng", thang, "năm", nam)
 <<20/11/2026
 ```
-== [Thực hành] Nhiệm vụ 2. Chèn chữ vào giữa
+% Nhập dạng dd/mm/yyyy, in ra bằng lời.
+== Chèn chữ vào giữa {ve-24-chen}
 ```
 s1 = "RẤT "
 s2 = "Python vui"
@@ -1120,26 +1514,27 @@ print(s2[:k] + s1 + s2[k:])
 giua = len(s2) // 2
 print(s2[:giua] + "|" + s2[giua:])
 ```
-N Chèn tức là cắt đôi xâu cũ rồi nối ba đoạn lại với nhau.
-? s = "Python". s[1] là gì?
+% Chèn tức là cắt đôi xâu cũ rồi nối ba đoạn lại với nhau.
+? Câu 1. s[1] là gì? {ve-24-s1}
 a y
 a P
 a t
 a n
 E Đếm từ 0: P là 0, y là 1.
-? "th" in "Python" cho kết quả gì?
+? Câu 2. Kết quả là gì? {ve-24-th}
 a True
 a False
 a 2
 a Báo lỗi
-E Trong “Python” có đoạn “th”, nên kết quả là True.
-?? Cho s = "abc". Đúng hay sai?
-d s[0] + s[2] cho kết quả "ac".
-s s[3] cho kết quả "c".
-d "" là xâu có độ dài 0.
-s s[0] = "x" đổi s thành "xbc".
-E Chỉ số lớn nhất của s là 2. Không sửa được từng kí tự, phải viết s = "x" + s[1:].
-== [Vận dụng] Đếm chữ a
+E Trong “Python” có đoạn “th”.
+?? Câu 3. s = "abc". Đúng hay sai?
+d [ve-24-ac] s[0] + s[2] là "ac".
+s [ve-24-s3] s[3] là "c".
+d [ve-24-rong] "" là xâu có độ dài 0.
+s [ve-24-xbc] s[0] = "x" đổi s thành "xbc".
+E Chỉ số lớn nhất là 2. Muốn đổi phải tạo xâu mới.
+=== Vận dụng|5|
+== Đếm chữ a {ve-24-chuoi}
 ```
 s = input("Nhập một từ: ")
 dem = 0
@@ -1149,7 +1544,7 @@ for kt in s:
 print("Có", dem, "chữ a")
 <<banana
 ```
-== [Vận dụng] Trong xâu có chữ số không?
+== Mật khẩu có chữ số không? {ve-24-mk}
 ```
 s = input("Mật khẩu: ")
 co_so = False
@@ -1162,35 +1557,69 @@ else:
     print("Chưa có chữ số")
 <<hoa2k
 ```
-R Xâu là dãy kí tự, chỉ số bắt đầu từ 0.
-R s[a:b] lấy từ a đến b − 1.
-R Không sửa được từng kí tự, phải tạo xâu mới.
-R in vừa để kiểm tra có mặt, vừa để duyệt từng kí tự.
-# 25|Một số lệnh làm việc với xâu kí tự|scissors|nv-wow+scissors+text+link+search|Từ “Nguyễn Thị Mai”, làm sao máy lấy ra đúng tên Mai?
-G Tìm được một đoạn chữ trong xâu
-G Tách và nối được xâu
-G Nhập được nhiều số trên một dòng
-== [Khởi động] Tìm “Trường Sơn” {search}
-! Trong câu “Bước chân trên dải Trường Sơn” có cụm “Trường Sơn” không? Nó bắt đầu từ vị trí nào?
-= Có, bắt đầu từ vị trí 19. Python tìm được ngay bằng find().
-== find(): nằm ở đâu?
+== Việc về nhà
+* [ve-24-v1] In xâu theo thứ tự ngược
+* [ve-24-v2] Đếm nguyên âm a, e, i, o, u
+* [ve-doc-25] Đọc trước Bài 25
+% Bài 25 là Một số lệnh làm việc với xâu kí tự.
+R [ve-24-so0] Chỉ số bắt đầu từ 0
+R [ve-24-c03] s[a:b] không lấy b
+R [ve-24-khongsua] Muốn sửa thì tạo xâu mới
+R [ve-24-induyet] in: kiểm tra và duyệt
+# 25|Một số lệnh làm việc với xâu kí tự|scissors|ve-25-bia|Từ “Nguyễn Thị Mai”, làm sao lấy ra đúng tên Mai?
+G [ve-25-find] Tìm chữ trong xâu
+G [ve-25-split] Tách và nối xâu
+G [ve-25-4815] Nhập nhiều số một dòng
+=== Kiểm tra bài cũ|5|
+? Câu 1. s[1] là gì? {ve-24-s1}
+a y
+a P
+a t
+a n
+E Đếm từ 0: P là 0, y là 1.
+? Câu 2. Cách nào lấy ba kí tự đầu?
+a [ve-24-c3] s[:3]
+a [ve-24-c4] s[4:]
+a [ve-24-c2] s[-2:]
+a [ve-24-len] len(s)
+E s[:3] lấy vị trí 0, 1, 2.
+? Câu 3. Kết quả là gì? {ve-24-th}
+a True
+a False
+a 2
+a Báo lỗi
+E Trong “Python” có đoạn “th”.
+=== Khởi động|5|
+== Tìm “Trường Sơn” {ve-25-truongson}
+! Cụm từ này bắt đầu từ vị trí nào?
+= Vị trí 19
+% Câu đầy đủ là “Bước chân trên dải Trường Sơn”. Đếm từ 0 thì chữ T của “Trường” ở vị trí 19. Python tìm được ngay bằng find().
+=== Hình thành kiến thức|20|
+== 1. find(): nằm ở đâu? {ve-25-find}
 ```
 s = "Em học Python"
 print("học" in s)
 print(s.find("Python"))
 print(s.find("Java"))
 ```
-N Tìm thấy thì trả về vị trí. Không thấy thì trả về **−1**.
-== Tìm tiếp từ một vị trí
-> find("ab", k) bắt đầu tìm từ vị trí k trở đi.
+% Tìm thấy thì trả về vị trí. Không thấy thì trả về −1.
+== Không thấy thì trả về −1 {ve-25-am1-to}
+! Gặp **−1** là không có trong xâu.
+== Tìm tiếp từ một vị trí {ve-25-ab}
 ```
 s = "ababab"
 print(s.find("ab"))
 print(s.find("ab", 1))
 print(s.find("ab", 5))
 ```
-N find() chỉ báo **vị trí đầu tiên** gặp được. Muốn đếm có mấy lần thì dùng count().
-== split() tách, join() nối
+% find("ab", k) bắt đầu tìm từ vị trí k trở đi.
+% find() chỉ báo vị trí đầu tiên gặp được. Muốn đếm có mấy lần thì dùng count().
+== 2. Tách và nối
+< [ve-25-split] split() :: Từ xâu thành danh sách
+< [ve-25-join] join() :: Từ danh sách thành xâu
+% split(): Từ xâu thành danh sách; Không ghi gì thì tách theo dấu cách; "20/11".split("/") tách theo dấu gạch chéo.
+% join(): Từ danh sách thành xâu; Đứng trước là kí tự dùng để nối; " ".join(A) nối bằng dấu cách.
+== Lấy ra đúng tên Mai {ve-25-split}
 ```
 ho_ten = "Nguyễn Thị Mai"
 A = ho_ten.split()
@@ -1198,18 +1627,28 @@ print(A)
 print("Tên:", A[-1])
 print("-".join(A))
 ```
-== Hai lệnh ngược nhau
-< [scissors] split() :: Từ xâu thành danh sách ;; Không ghi gì thì tách theo dấu cách ;; "20/11".split("/") tách theo dấu gạch chéo
-< [link] join() :: Từ danh sách thành xâu ;; Đứng trước là kí tự dùng để nối ;; " ".join(A) nối bằng dấu cách
-== Hộp đồ nghề xử lí chữ {toolbox}
-| Lệnh | Làm gì | Ví dụ | Kết quả
-| s.upper() | Viết hoa hết | "Tin".upper() | "TIN"
-| s.lower() | Viết thường hết | "TIN".lower() | "tin"
-| s.title() | Hoa chữ đầu mỗi từ | "hà nội".title() | "Hà Nội"
-| s.count(x) | Đếm số lần có x | "banana".count("a") | 3
-| s.replace(a, b) | Thay a bằng b | "a,b".replace(",", " ") | "a b"
-N Các lệnh này trả về xâu **mới**, xâu cũ không đổi. Muốn giữ thì gán lại: s = s.upper().
-== [Thực hành] Nhập nhiều số trên một dòng
+== 3. Hộp đồ nghề xử lí chữ
+* [ve-25-upper] upper: hoa hết
+* [ve-25-lower] lower: thường hết
+* [ve-25-title] title: hoa chữ đầu
+* [ve-25-count] count: đếm
+* [ve-25-replace] replace: thay
+% s.upper(): làm gì Viết hoa hết; ví dụ "Tin".upper(); kết quả "TIN".
+% s.lower(): làm gì Viết thường hết; ví dụ "TIN".lower(); kết quả "tin".
+% s.title(): làm gì Hoa chữ đầu mỗi từ; ví dụ "hà nội".title(); kết quả "Hà Nội".
+% s.count(x): làm gì Đếm số lần có x; ví dụ "banana".count("a"); kết quả 3.
+% s.replace(a, b): làm gì Thay a bằng b; ví dụ "a,b".replace(",", " "); kết quả "a b".
+% Các lệnh này trả về xâu mới, xâu cũ không đổi. Muốn giữ thì gán lại: s = s.upper().
+== Đổi chữ hoa, chữ thường {ve-25-title}
+```
+s = "tin học"
+print(s.upper())
+print(s.title())
+print("ABC".lower())
+```
+% Các lệnh này trả về xâu mới, xâu cũ không đổi. Muốn giữ thì gán lại: s = s.upper().
+=== Luyện tập|10|
+== Nhập nhiều số một dòng {ve-25-4815}
 ```
 dong = input("Các số: ")
 tong = 0
@@ -1218,7 +1657,7 @@ for x in dong.split():
 print("Tổng:", tong)
 <<4 8 15
 ```
-== split() cho ra chữ, chưa phải số
+== split() cho ra chữ {ve-25-chuaso}
 ```fix
 A = "4 8 15".split()
 print(sum(A))
@@ -1229,8 +1668,8 @@ for x in A:
     B.append(int(x))
 print(sum(B))
 ```
-= split() cho ['4', '8', '15'], toàn là chữ. Phải đổi từng phần tử bằng int() rồi mới cộng.
-== [Thực hành] Tách tên và họ đệm
+% split() cho ['4', '8', '15'], toàn là chữ. Phải đổi từng phần tử bằng int() rồi mới cộng.
+== Tách tên và họ đệm {ve-25-hodem}
 ```
 s = input("Họ tên: ")
 A = s.split()
@@ -1238,41 +1677,35 @@ print("Tên:", A[-1])
 print("Họ đệm:", " ".join(A[:-1]))
 <<Lê Hoàng Minh Anh
 ```
-N A[:-1] là tất cả các phần tử trừ phần tử cuối.
-== Đổi chữ hoa, chữ thường
-```
-s = "tin học"
-print(s.upper())
-print(s.title())
-print("ABC".lower())
-```
-? "a,b,c".split(",") cho kết quả nào?
+% A[:-1] là tất cả các phần tử trừ phần tử cuối.
+? Câu 1. Kết quả là gì? {ve-25-abc}
 a ['a', 'b', 'c']
 a 'abc'
 a ['a,b,c']
 a 3
-E Cứ gặp dấu phẩy thì cắt, kết quả là một danh sách.
-? "xin chào".find("z") trả về gì?
+E Gặp dấu phẩy thì cắt, được một danh sách.
+? Câu 2. Kết quả là gì? {ve-25-z}
 a -1
 a 0
 a False
 a Báo lỗi
 E Không tìm thấy thì find() trả về −1.
-?? Các câu sau đúng hay sai?
-d "2026".find("2") cho kết quả 0.
-s split() biến danh sách thành xâu.
-d "-".join(["a", "b"]) cho kết quả "a-b".
-s Sau s.upper() thì s tự động thành chữ hoa.
-E split() tách xâu thành danh sách, join() làm ngược lại. upper() trả về xâu mới nên phải gán lại.
-== [Vận dụng] Sửa họ tên viết lộn xộn
-> Có người gõ thừa dấu cách và quên viết hoa. Máy sửa giúp.
+?? Câu 3. Đúng hay sai?
+d [ve-25-2026] "2026".find("2") cho kết quả 0.
+s [ve-25-split] split() biến danh sách thành xâu.
+d [ve-25-ab2] "-".join(["a", "b"]) cho "a-b".
+s [ve-25-upper] Sau s.upper() thì s tự thành chữ hoa.
+E split() tách, join() nối. Muốn giữ chữ hoa thì gán lại.
+=== Vận dụng|5|
+== Sửa họ tên viết lộn xộn {ve-25-lonxon}
 ```
 s = input("Họ tên: ")
 A = s.split()
 print(" ".join(A).title())
 <<  trần   văn  an
 ```
-== [Vận dụng] Lớp có mấy bạn cùng tên?
+% Có người gõ thừa dấu cách và quên viết hoa. Máy sửa giúp.
+== Lớp có mấy bạn tên Hương? {ve-25-huong}
 ```
 lop = ["Trần Thu Hương", "Lê Văn An", "Vũ Mai Hương"]
 tim = input("Tìm tên: ")
@@ -1283,28 +1716,62 @@ for ho_ten in lop:
 print("Có", dem, "bạn tên", tim)
 <<Hương
 ```
-R find() trả về vị trí, không thấy thì trả về −1.
-R split() tách xâu thành danh sách.
-R join() nối danh sách thành xâu.
-R replace() thay chữ, count() đếm số lần xuất hiện.
-# 26|Hàm trong Python|puzzle|nv-may+puzzle+gear+toolbox+bulb|Em đã dùng print(), len(), int(). Em có tự tạo được lệnh của riêng mình không?
-G Hiểu hàm là gì và vì sao nên dùng
-G Viết và gọi được hàm
-G Phân biệt hàm có return và không có return
-== [Khởi động] Máy ép nước cam {boba}
-! Cho cam vào, máy ép, nước chảy ra. Trong máy có gì, em có cần biết không?
-= Không cần. Chỉ cần biết cho gì vào và nhận được gì. **Hàm** cũng như vậy.
-== Hàm có ba phần
-+ [in] Cho vào :: Dữ liệu trong ngoặc
-+ [gear] Xử lí :: Các lệnh trong thân hàm
-+ [out] Trả ra :: Kết quả sau return
-N Viết một lần, dùng nhiều lần. Cần sửa thì chỉ sửa một chỗ.
-== Vì sao nên chia thành hàm?
-* [recycle] Đỡ viết lại :: Đoạn lệnh dùng nhiều lần chỉ cần viết một lần.
-* [wrench] Dễ sửa :: Sai ở đâu thì sửa đúng hàm đó.
-* [book] Dễ đọc :: Tên hàm nói luôn nó làm việc gì.
-* [users] Dễ chia việc :: Mỗi bạn trong nhóm viết một hàm.
-== Tự viết một hàm
+== Việc về nhà
+* [ve-25-v1] Đếm số từ trong câu
+* [ve-25-v2] Đổi dấu / thành dấu -
+* [ve-doc-26] Đọc trước Bài 26
+% Gợi ý: len(s.split()) đếm số từ, s.replace("/", "-") đổi dấu. Bài 26 là Hàm trong Python.
+R [ve-25-find] find: vị trí, −1 là không có
+R [ve-25-split] split: tách ra
+R [ve-25-join] join: nối lại
+R [ve-25-replace] replace thay, count đếm
+# 26|Hàm trong Python|puzzle|ve-26-bia|Em đã dùng print(), len(). Có tự tạo được lệnh của mình không?
+G [ve-26-xuli] Hiểu hàm là gì
+G [ve-26-bp] Viết và gọi hàm
+G [ve-26-core] Biết khi nào cần return
+=== Kiểm tra bài cũ|5|
+? Câu 1. Kết quả là gì? {ve-25-abc}
+a ['a', 'b', 'c']
+a 'abc'
+a 'a,b,c'
+a 3
+E split(",") cắt ở mỗi dấu phẩy.
+? Câu 2. Kết quả là gì? {ve-25-z}
+a -1
+a 0
+a False
+a Báo lỗi
+E Không thấy thì find() trả về −1.
+? Câu 3. Lệnh nào nối danh sách thành xâu?
+a [ve-25-join] join
+a [ve-25-split] split
+a [ve-25-find] find
+a [ve-25-count] count
+E split() làm ngược lại.
+=== Khởi động|5|
+== Máy ép nước cam {ve-26-ep}
+! Trong máy có gì, em có cần biết không?
+= Không, chỉ cần biết cách dùng
+% Chỉ cần biết cho gì vào và nhận được gì. Hàm cũng như vậy.
+=== Hình thành kiến thức|20|
+== 1. Hàm có ba phần
++ [ve-26-vao] 1. Cho vào
++ [ve-26-xuli] 2. Xử lí
++ [ve-26-ra] 3. Trả ra
+% Cho vào: Dữ liệu trong ngoặc
+% Xử lí: Các lệnh trong thân hàm
+% Trả ra: Kết quả sau return
+% Viết một lần, dùng nhiều lần. Cần sửa thì chỉ sửa một chỗ.
+== Vì sao nên viết hàm?
+* [ve-26-dolai] Đỡ viết lại
+* [ve-26-desua] Dễ sửa
+* [ve-26-dedoc] Dễ đọc
+* [ve-26-chiaviec] Dễ chia việc
+% Đỡ viết lại: Đoạn lệnh dùng nhiều lần chỉ cần viết một lần.
+% Dễ sửa: Sai ở đâu thì sửa đúng hàm đó.
+% Dễ đọc: Tên hàm nói luôn nó làm việc gì.
+% Dễ chia việc: Mỗi bạn trong nhóm viết một hàm.
+== 2. Tự viết một hàm {ve-26-bp}
 ```
 def binh_phuong(x):
     return x * x
@@ -1312,15 +1779,18 @@ def binh_phuong(x):
 print(binh_phuong(4))
 print(binh_phuong(3) + 1)
 ```
-N **def** để tạo hàm. Hàm chỉ chạy khi được **gọi tên**.
-== Đọc từng phần của hàm
-| Phần | Ý nghĩa
-| def | Báo cho Python: sắp tạo một hàm mới
-| binh_phuong | Tên hàm, đặt theo quy tắc tên biến
-| (x) | Dữ liệu đưa vào, gọi là tham số
-| : và các dòng thụt vào | Thân hàm, việc cần làm
-| return x * x | Kết quả gửi ra ngoài
-== Hàm không cần trả về gì
+% def để tạo hàm. Hàm chỉ chạy khi được gọi tên.
+== Đọc từng phần của hàm {ve-26-phan}
+- [=1] **def:** tạo hàm
+- [=2] Tên hàm
+- [=3] Dữ liệu đưa vào
+- [=4] Thân hàm, thụt vào
+% def: Ý nghĩa Báo cho Python: sắp tạo một hàm mới.
+% binh_phuong: Ý nghĩa Tên hàm, đặt theo quy tắc tên biến.
+% (x): Ý nghĩa Dữ liệu đưa vào, gọi là tham số.
+% : và các dòng thụt vào: Ý nghĩa Thân hàm, việc cần làm.
+% return x * x: Ý nghĩa Kết quả gửi ra ngoài.
+== Hàm không trả về gì {ve-26-chao}
 ```
 def chao(ten):
     print("Xin chào", ten)
@@ -1328,10 +1798,12 @@ def chao(ten):
 chao("Lan")
 chao("Huy")
 ```
-== Hai kiểu hàm
-< [out] Có return :: Tính rồi **trả kết quả** ;; Cất được vào biến: a = binh_phuong(4) ;; Giống len(), int(), max()
-< [horn] Không có return :: Chỉ **làm một việc**, như in ra màn hình ;; Gọi một mình một dòng: chao("Lan") ;; Giống print()
-== Quên return thì nhận về None
+== 3. Hai kiểu hàm
+< [ve-26-core] Có return :: Trả kết quả;;Cất được vào biến
+< [ve-26-khong] Không có return :: Chỉ làm một việc;;Gọi một mình một dòng
+% Có return: Tính rồi trả kết quả; Cất được vào biến: a = binh_phuong(4); Giống len(), int(), max().
+% Không có return: Chỉ làm một việc, như in ra màn hình; Gọi một mình một dòng: chao("Lan"); Giống print().
+== Quên return thì nhận None {ve-26-none}
 ```fix
 def cong(a, b):
     a + b
@@ -1343,8 +1815,8 @@ def cong(a, b):
 
 print(cong(2, 3))
 ```
-= Hàm có tính nhưng không trả ra. Python cho **None**, nghĩa là “không có gì”.
-== Gặp return là dừng ngay
+% Hàm có tính nhưng không trả ra. Python cho None, nghĩa là “không có gì”
+== Gặp return là dừng ngay {ve-26-return}
 ```
 def xep_loai(d):
     if d >= 5:
@@ -1354,13 +1826,13 @@ def xep_loai(d):
 print(xep_loai(7))
 print(xep_loai(3))
 ```
-== Các hàm có sẵn em đã gặp
-* [keys] Vào ra :: print(), input()
-* [swap] Đổi kiểu :: int(), float(), str()
-* [calc] Tính toán :: max(), min(), sum(), round()
-* [list] Đếm, tạo dãy :: len(), range()
-== [Thực hành] Hàm kiểm tra số nguyên tố
-> Số nguyên tố lớn hơn 1, chỉ chia hết cho 1 và chính nó.
+== Các hàm có sẵn
+* [ve-26-vr] Vào, ra
+* [ve-26-kieu] Đổi kiểu
+* [ve-26-tinh] Tính toán
+* [ve-26-dem] Đếm, tạo dãy
+=== Luyện tập|10|
+== Hàm kiểm tra số nguyên tố {ve-26-nguyento}
 ```
 def prime(n):
     if n < 2:
@@ -1375,9 +1847,9 @@ def prime(n):
 print(prime(7))
 print(prime(9))
 ```
-N Gặp ước đầu tiên là return ngay, không phải thử tiếp nên chạy nhanh hơn.
-== [Thực hành] Diện tích tam giác biết ba cạnh {ruler}
-> Công thức Heron: p là nửa chu vi.
+% Số nguyên tố lớn hơn 1, chỉ chia hết cho 1 và chính nó.
+% Gặp ước đầu tiên là return ngay, không phải thử tiếp nên chạy nhanh hơn.
+== Diện tích tam giác {ve-26-tamgiac}
 ```
 def dien_tich(a, b, c):
     p = (a + b + c) / 2
@@ -1386,26 +1858,27 @@ def dien_tich(a, b, c):
 print(dien_tich(3, 4, 5))
 print(dien_tich(6, 8, 10))
 ```
-? Từ khoá nào dùng để tạo hàm?
+% Công thức Heron: p là nửa chu vi.
+? Câu 1. Từ nào dùng để tạo hàm? {ve-26-def}
 a def
 a function
 a return
 a func
 E def viết tắt của define, nghĩa là định nghĩa.
-? Viết xong def chao(): nhưng không gọi chao() thì sao?
-a Không có gì xảy ra
-a Hàm tự chạy một lần
-a Hàm chạy mãi
-a Python báo lỗi
-E Định nghĩa hàm giống như viết công thức nấu ăn. Phải nấu thì mới có món.
-?? Các câu sau đúng hay sai?
-d Một hàm có thể được gọi nhiều lần.
-s Hàm nào cũng phải có tham số.
-s Hàm nào cũng phải có return.
-d Các dòng sau lệnh return vừa chạy sẽ bị bỏ qua.
-E Hàm có thể không có tham số, như def chao():. Hàm chỉ in ra thì không cần return.
-== [Vận dụng] Hàm đếm chữ số
-> Ví dụ: “0101abc” có 4 chữ số.
+? Câu 2. Chạy đoạn này thì sao? {ve-26-khonggoi}
+a Không in gì
+a In một lần
+a In mãi
+a Báo lỗi
+E Hàm chỉ chạy khi được gọi tên.
+?? Câu 3. Đúng hay sai?
+d [ve-26-nhieulan] Một hàm gọi được nhiều lần.
+s [ve-26-khongts] Hàm nào cũng phải có tham số.
+s [ve-26-khong] Hàm nào cũng phải có return.
+d [ve-26-return] Lệnh sau return bị bỏ qua.
+E def chao(): không có tham số. Hàm chỉ in ra thì không cần return.
+=== Vận dụng|5|
+== Hàm đếm chữ số {ve-26-chuso}
 ```
 def dem_so(s):
     dem = 0
@@ -1417,21 +1890,52 @@ def dem_so(s):
 print(dem_so("0101abc"))
 print(dem_so("Tin 10"))
 ```
-R def tên_hàm(...): rồi thụt lề phần thân.
-R return trả kết quả và kết thúc hàm.
-R Hàm chỉ chạy khi được gọi.
-R Quên return thì kết quả nhận được là None.
-# 27|Tham số của hàm|swap|nv-nghi+swap+rect+ruler+in|Cùng một hàm tính diện tích, sao dùng được cho mọi hình chữ nhật?
-G Phân biệt tham số và đối số
-G Truyền được dữ liệu vào hàm
-G Chia được bài toán thành nhiều hàm nhỏ
-== [Khởi động] Mẫu đơn có chỗ trống {doc}
-! “Em tên là ...... , học lớp ......” Chỗ trống và chữ em điền vào khác nhau thế nào?
-= Chỗ trống giống **tham số**. Chữ điền vào giống **đối số**.
-== Tham số và đối số
-< [rect] Tham số :: Là chỗ trống khi **viết** hàm ;; def dien_tich(dai, rong):
-< [pen] Đối số :: Là giá trị thật khi **gọi** hàm ;; dien_tich(5, 3)
-== Điền theo đúng thứ tự
+% Ví dụ: “0101abc” có 4 chữ số.
+== Việc về nhà
+* [ve-26-v1] Hàm diện tích hình tròn
+* [ve-26-v2] Hàm kiểm tra số chẵn
+* [ve-doc-27] Đọc trước Bài 27
+% Bài 27 là Tham số của hàm.
+R [ve-26-dolai] Viết một lần, dùng nhiều lần
+R [ve-26-bp] def để tạo hàm
+R [ve-26-nhieulan] Gọi tên thì hàm mới chạy
+R [ve-26-core] return trả kết quả
+# 27|Tham số của hàm|swap|ve-27-bia|Một hàm tính diện tích, sao dùng được cho mọi hình chữ nhật?
+G [ve-27-thamso] Phân biệt tham số, đối số
+G [ve-27-thutu] Truyền dữ liệu vào hàm
+G [ve-27-chia] Chia bài toán thành hàm nhỏ
+=== Kiểm tra bài cũ|5|
+? Câu 1. Từ nào dùng để tạo hàm? {ve-26-def}
+a def
+a function
+a return
+a func
+E def là viết tắt của define.
+? Câu 2. Chạy đoạn này thì sao? {ve-26-khonggoi}
+a Không in gì
+a In một lần
+a In mãi
+a Báo lỗi
+E Định nghĩa rồi nhưng chưa gọi chao().
+? Câu 3. Quên return thì nhận gì? {ve-26-hoinone}
+a None
+a 5
+a 0
+a Báo lỗi
+E None nghĩa là “không có gì”.
+=== Khởi động|5|
+== Mẫu đơn có chỗ trống {ve-27-don}
+! Chỗ trống và chữ em điền vào khác gì nhau?
+% Chỗ trống giống tham số. Chữ điền vào giống đối số. Cho học sinh trả lời rồi mới sang slide sau.
+== Điền vào chỗ trống {ve-27-dondien}
+! Chỗ trống là **tham số**, chữ điền vào là **đối số**.
+=== Hình thành kiến thức|20|
+== 1. Tham số và đối số
+< [ve-27-thamso] Tham số :: Chỗ trống khi viết hàm
+< [ve-27-doiso] Đối số :: Giá trị thật khi gọi hàm
+% Tham số: Là chỗ trống khi viết hàm; def dien_tich(dai, rong):.
+% Đối số: Là giá trị thật khi gọi hàm; dien_tich(5, 3).
+== 2. Điền theo đúng thứ tự {ve-27-hcn}
 ```
 def dien_tich(dai, rong):
     return dai * rong
@@ -1440,16 +1944,21 @@ print(dien_tich(5, 3))
 a = 4
 print(dien_tich(a, a))
 ```
-N 5 vào dai, 3 vào rong. Thiếu hoặc thừa đối số thì Python báo lỗi.
-== Ba lỗi hay gặp khi gọi hàm
-> Cho hàm def dien_tich(dai, rong).
-| Lời gọi | Chuyện gì xảy ra | Mã lỗi
-| dien_tich(5) | Thiếu một đối số | TypeError
-| dien_tich(5, 3, 2) | Thừa một đối số | TypeError
-| dien_tich(m, 3) | m chưa có giá trị | NameError
-| dien_tich(3, 5) | Vẫn chạy, 3 vào dai, 5 vào rong | Không lỗi
-N Số đối số phải bằng số tham số, và đặt đúng thứ tự.
-== Truyền chữ cũng được
+% 5 vào dai, 3 vào rong. Thiếu hoặc thừa đối số thì Python báo lỗi.
+== 5 vào dai, 3 vào rong {ve-27-thutu-to}
+! Đổi chỗ hai số là đổi luôn ý nghĩa.
+== Lỗi hay gặp khi gọi hàm
+* [ve-27-thieu] TypeError
+* [ve-27-thua] TypeError
+* [ve-27-chuaco] NameError
+* [ve-27-nguoc] Không báo lỗi
+% Cho hàm def dien_tich(dai, rong).
+% dien_tich(5): chuyện gì xảy ra Thiếu một đối số; mã lỗi TypeError.
+% dien_tich(5, 3, 2): chuyện gì xảy ra Thừa một đối số; mã lỗi TypeError.
+% dien_tich(m, 3): chuyện gì xảy ra m chưa có giá trị; mã lỗi NameError.
+% dien_tich(3, 5): chuyện gì xảy ra Vẫn chạy, 3 vào dai, 5 vào rong; mã lỗi Không lỗi.
+% Số đối số phải bằng số tham số, và đặt đúng thứ tự.
+== Truyền chữ cũng được {ve-27-hoa}
 ```
 def viet_ten(ho_ten, c):
     if c == 0:
@@ -1459,8 +1968,8 @@ def viet_ten(ho_ten, c):
 print(viet_ten("Lê Hoa", 0))
 print(viet_ten("Lê Hoa", 1))
 ```
-== Truyền cả danh sách vào hàm
-> Tính tổng các số dương. Một hàm dùng cho hai dãy khác nhau.
+% c bằng 0 thì trả về chữ hoa, khác 0 thì trả về chữ thường.
+== Truyền cả danh sách {ve-27-duong}
 ```
 def tong_duong(A):
     S = 0
@@ -1472,8 +1981,19 @@ def tong_duong(A):
 print(tong_duong([0, 2, -1, 5, 10, -3]))
 print(tong_duong([1, -10, 8, 2, -5]))
 ```
-== [Thực hành] Chia bài toán thành hàm nhỏ
-> In các số nguyên tố nhỏ hơn 8. Phần khó nằm gọn trong hàm.
+% Tính tổng các số dương. Một hàm dùng cho hai dãy khác nhau.
+== 3. Làm nhóm, mỗi bạn một hàm
++ [ve-27-chia] 1. Chia việc
++ [ve-27-thongnhat] 2. Thống nhất tên
++ [ve-27-viet] 3. Viết riêng
++ [ve-27-ghep] 4. Ghép lại
+% Chia việc: Bài toán lớn gồm những việc nhỏ nào?
+% Thống nhất: Tên hàm, tham số, giá trị trả về
+% Viết riêng: Mỗi bạn viết và thử một hàm
+% Ghép lại: Chương trình chính chỉ còn gọi hàm
+% Thống nhất trước tên hàm và tham số thì khi ghép lại không bị lệch.
+=== Luyện tập|10|
+== In các số nguyên tố {ve-26-nguyento}
 ```
 def nguyen_to(n):
     if n < 2:
@@ -1487,8 +2007,8 @@ for i in range(2, 8):
     if nguyen_to(i):
         print(i, end=" ")
 ```
-== [Thực hành] Hàm đếm số từ
-> Tham số sep cho biết các từ cách nhau bằng gì.
+% In các số nguyên tố nhỏ hơn 8. Phần khó nằm gọn trong hàm.
+== Hàm đếm số từ {ve-27-tu}
 ```
 def dem_tu(cau, sep):
     return len(cau.split(sep))
@@ -1497,32 +2017,27 @@ print(dem_tu("Mùa thu lịch sử", " "))
 print(dem_tu("20/11/2026", "/"))
 print(dem_tu("táo,cam,xoài", ","))
 ```
-== Làm nhóm: mỗi bạn một hàm {users}
-+ [ask] Chia việc :: Bài toán lớn gồm những việc nhỏ nào?
-+ [label] Thống nhất :: Tên hàm, tham số, giá trị trả về
-+ [code] Viết riêng :: Mỗi bạn viết và thử một hàm
-+ [puzzle] Ghép lại :: Chương trình chính chỉ còn gọi hàm
-N Thống nhất trước tên hàm và tham số thì khi ghép lại không bị lệch.
-? Hàm f(a, b) được gọi bằng f(2). Chuyện gì xảy ra?
-a Báo lỗi vì thiếu đối số
-a b nhận giá trị 0
-a b nhận giá trị 2
-a Hàm bỏ qua b
-E Hàm có hai chỗ trống thì phải điền đủ hai.
-? def f(x, y): return x - y. f(3, 10) bằng bao nhiêu?
+% Tham số sep cho biết các từ cách nhau bằng gì.
+? Câu 1. Gọi f(2) thì sao? {ve-27-f2}
+a Báo lỗi, thiếu đối số
+a b nhận 0
+a b nhận 2
+a Bỏ qua b
+E Có hai chỗ trống thì phải điền đủ hai.
+? Câu 2. Kết quả là gì? {ve-27-f310}
 a -7
 a 7
 a 13
 a 30
-E x nhận 3, y nhận 10. Vậy 3 − 10 = −7.
-?? Cho def f(a, b, c). Đúng hay sai?
-d a, b, c là các tham số.
-s f(1, 2) chạy bình thường, c tự nhận 0.
-d f(1, 2, 3) truyền vào ba đối số.
-s Đối số chỉ được là số, không được là biến.
-E Hàm cần đủ ba đối số. Đối số có thể là số, chữ, danh sách, biến đã có giá trị hoặc cả biểu thức.
-== [Vận dụng] Hàm trộn hai xâu
-> Lấy lần lượt từng chữ của hai xâu. Xâu nào dài hơn thì nối phần thừa vào cuối.
+E x nhận 3, y nhận 10. 3 − 10 = −7.
+?? Câu 3. Đúng hay sai?
+d [ve-27-abc] a, b, c là các tham số.
+s [ve-27-f12] f(1, 2) chạy được, c tự nhận 0.
+d [ve-27-f123] f(1, 2, 3) truyền ba đối số.
+s [ve-27-fbien] Đối số không được là biến.
+E Hàm cần đủ ba đối số. Đối số có thể là số, chữ, danh sách, biến.
+=== Vận dụng|5|
+== Hàm trộn hai xâu {ve-27-tron}
 ```
 def merge_str(s1, s2):
     kq = ""
@@ -1533,8 +2048,8 @@ def merge_str(s1, s2):
 
 print(merge_str("ABCDE", "123"))
 ```
-== [Vận dụng] Hàm tính tiền trà sữa {boba}
-> Một ly 30 nghìn, mỗi phần trân châu thêm 5 nghìn. Mua từ 4 ly thì giảm 10%.
+% Lấy lần lượt từng chữ của hai xâu. Xâu nào dài hơn thì nối phần thừa vào cuối.
+== Hàm tính tiền trà sữa {ve-27-trasua}
 ```
 def tien(so_ly, tran_chau):
     t = so_ly * 30 + tran_chau * 5
@@ -1545,16 +2060,45 @@ def tien(so_ly, tran_chau):
 print(tien(1, 1), "nghìn")
 print(tien(4, 2), "nghìn")
 ```
-R Tham số là chỗ trống, đối số là giá trị điền vào.
-R Đối số vào tham số theo đúng thứ tự.
-R Chia nhỏ thành nhiều hàm thì dễ đọc, dễ sửa.
-R Thiếu hoặc thừa đối số thì Python báo TypeError.
-# 28|Phạm vi của biến|house|nv-khoanh+house+building+school+box|Lớp em có bạn An, lớp bên cũng có bạn An. Máy tính phân biệt hai “An” thế nào?
-G Phân biệt biến trong hàm và ngoài hàm
-G Đoán được giá trị của biến sau khi gọi hàm
-G Biết khi nào mới cần global
-== [Khởi động] Đoán xem máy in ra gì
-> Biến x ở ngoài là 5. Trong hàm lại gán x = 100. Sau khi gọi hàm, x ở ngoài là bao nhiêu?
+% Một ly 30 nghìn, mỗi phần trân châu thêm 5 nghìn. Mua từ 4 ly thì giảm 10%.
+== Việc về nhà
+* [ve-27-v1] Hàm tính cạnh huyền
+* [ve-27-v2] Hàm tìm số lớn nhất
+* [ve-doc-28] Đọc trước Bài 28
+% Cạnh huyền: (a*a + b*b) ** 0.5. Bài 28 là Phạm vi của biến.
+R [ve-27-thamso] Tham số: chỗ trống
+R [ve-27-doiso] Đối số: giá trị điền vào
+R [ve-27-thutu] Điền đúng thứ tự
+R [ve-27-thieu] Thiếu, thừa thì báo lỗi
+# 28|Phạm vi của biến|house|ve-28-bia|Lớp em có bạn An, lớp bên cũng có An. Máy phân biệt thế nào?
+G [ve-28-cucbo] Phân biệt biến trong, ngoài hàm
+G [ve-28-ngoai] Đoán đúng giá trị của biến
+G [ve-28-global] Biết khi nào cần global
+=== Kiểm tra bài cũ|5|
+? Câu 1. Gọi f(2) thì sao? {ve-27-f2}
+a Báo lỗi, thiếu đối số
+a b nhận 0
+a b nhận 2
+a Bỏ qua b
+E Số đối số phải bằng số tham số.
+? Câu 2. Kết quả là gì? {ve-27-f310}
+a -7
+a 7
+a 13
+a 30
+E 3 − 10 = −7.
+? Câu 3. Chỗ trống khi viết hàm gọi là gì? {ve-27-don}
+a Tham số
+a Đối số
+a Chỉ số
+a Hằng số
+E Đối số là giá trị điền vào khi gọi hàm.
+=== Khởi động|5|
+== Hai bạn cùng tên An {ve-28-haian}
+! Máy có nhầm hai bạn không?
+= Không, vì khác lớp
+% Biến trong hàm và biến ngoài hàm cũng vậy: cùng tên nhưng ở hai nơi khác nhau.
+== Đoán xem máy in ra gì {ve-28-trong}
 ```
 def thu():
     x = 100
@@ -1564,11 +2108,14 @@ x = 5
 thu()
 print("Ngoài hàm:", x)
 ```
-== Hai biến cùng tên, hai nơi khác nhau
-< [house] Biến cục bộ :: Tạo ra **trong hàm** ;; Chỉ dùng được trong hàm đó ;; Hàm chạy xong là mất
-< [globe] Biến toàn cục :: Tạo ra **ngoài hàm** ;; Hàm nào cũng đọc được ;; Còn đến khi chương trình kết thúc
-== [Hoạt động] Đoán giá trị của a và b
-> Trong hàm, a và b bị thay đổi. Ra khỏi hàm thì sao?
+% Biến x ở ngoài là 5. Trong hàm lại gán x = 100. Sau khi gọi hàm, x ở ngoài là bao nhiêu?
+=== Hình thành kiến thức|20|
+== 1. Biến trong và biến ngoài
+< [ve-28-cucbo] Biến cục bộ :: Tạo trong hàm;;Hàm chạy xong là mất
+< [ve-28-toancuc] Biến toàn cục :: Tạo ngoài hàm;;Hàm nào cũng đọc được
+% Biến cục bộ: Tạo ra trong hàm; Chỉ dùng được trong hàm đó; Hàm chạy xong là mất.
+% Biến toàn cục: Tạo ra ngoài hàm; Hàm nào cũng đọc được; Còn đến khi chương trình kết thúc.
+== a và b có đổi không? {ve-28-ab}
 ```
 def f(a, b):
     a = a * 2
@@ -1581,8 +2128,9 @@ b = 2
 print("Kết quả:", f(a, b))
 print("Ngoài hàm:", a, b)
 ```
-= Bên ngoài a vẫn là 1, b vẫn là 2. Hàm chỉ làm việc trên bản riêng của nó.
-== Hàm đọc được biến bên ngoài
+% Trong hàm, a và b bị thay đổi. Ra khỏi hàm thì sao?
+% Bên ngoài a vẫn là 1, b vẫn là 2. Hàm chỉ làm việc trên bản riêng của nó.
+== 2. Hàm đọc được biến bên ngoài {ve-28-xem}
 ```
 ve = 20
 
@@ -1591,8 +2139,8 @@ def tien_ve(so_nguoi):
 
 print(tien_ve(3), "nghìn đồng")
 ```
-N Chỉ **đọc** thì được. Gán lại trong hàm thì Python tạo ra biến mới của riêng hàm đó.
-== Dùng biến của hàm ở bên ngoài
+% Chỉ đọc thì được. Gán lại trong hàm thì Python tạo ra biến mới của riêng hàm đó.
+== Biến của hàm không ra ngoài {ve-28-mat}
 ```fix
 def tinh():
     kq = 5 * 5
@@ -1607,8 +2155,10 @@ def tinh():
 a = tinh()
 print(a)
 ```
-= kq mất khi hàm chạy xong nên báo **NameError**. Muốn lấy ra thì dùng return.
-== Muốn đổi biến bên ngoài thì dùng global
+% kq mất khi hàm chạy xong nên báo NameError. Muốn lấy ra thì dùng return.
+== Muốn lấy ra thì return {ve-28-returnra-to}
+! Hàm chạy xong, biến bên trong **mất hết**.
+== 3. Muốn đổi biến ngoài: global {ve-28-global}
 ```
 dem = 0
 def them():
@@ -1619,15 +2169,17 @@ them()
 them()
 print(dem)
 ```
-N Ít dùng global thôi. Cách tốt hơn là truyền vào bằng tham số và trả ra bằng return.
-== Tóm tắt trong một bảng
-> Ngoài hàm có x = 5. Trong hàm em viết:
-| Trong hàm | x bên ngoài sau khi gọi hàm
-| print(x) | Vẫn là 5, hàm chỉ đọc
-| x = 100 | Vẫn là 5, hàm tạo biến x riêng
-| global x rồi x = 100 | Thành 100
-== [Thực hành] Hàm lọc danh sách
-> Giữ lại những số lớn hơn hoặc bằng x. Danh sách B chỉ sống trong hàm, phải return mới lấy ra được.
+% Ít dùng global thôi. Cách tốt hơn là truyền vào bằng tham số và trả ra bằng return.
+== Ba trường hợp, x = 5
+* [ve-28-doc] Chỉ đọc
+* [ve-28-gan] Gán lại
+* [ve-28-gl] Có global
+% Ngoài hàm có x = 5. Trong hàm em viết:
+% print(x): x bên ngoài sau khi gọi hàm Vẫn là 5, hàm chỉ đọc.
+% x = 100: x bên ngoài sau khi gọi hàm Vẫn là 5, hàm tạo biến x riêng.
+% global x rồi x = 100: x bên ngoài sau khi gọi hàm Thành 100.
+=== Luyện tập|10|
+== Hàm lọc danh sách {ve-28-loc}
 ```
 def loc(A, x):
     B = []
@@ -1640,8 +2192,8 @@ diem = [5, 9, 7.5, 8, 3]
 print(loc(diem, 8))
 print(loc(diem, 5))
 ```
-== [Thực hành] Mỗi việc một hàm
-> Tách riêng số dương và số âm của một dãy.
+% Giữ lại những số lớn hơn hoặc bằng x. Danh sách B chỉ sống trong hàm, phải return mới lấy ra được.
+== Mỗi việc một hàm {ve-28-amduong}
 ```
 def duong(A):
     return [x for x in A if x > 0]
@@ -1653,27 +2205,28 @@ A = [2, 5, -9, 6, -7]
 print("Dương:", duong(A))
 print("Âm:", am(A))
 ```
-N Viết gọn: [x for x in A if x > 0] giống như tạo danh sách rỗng, duyệt A, gặp số dương thì append.
-? y chỉ được gán bên trong hàm. Gọi print(y) ở ngoài thì sao?
+% Tách riêng số dương và số âm của một dãy.
+% Viết gọn: [x for x in A if x > 0] giống như tạo danh sách rỗng, duyệt A, gặp số dương thì append.
+? Câu 1. Máy in ra gì? {ve-28-y}
 a Báo lỗi NameError
-a In ra 0
-a In ra None
-a In giá trị trong hàm
+a 0
+a None
+a 7
 E Bên ngoài không nhìn thấy biến của hàm.
-? Muốn hàm đổi được giá trị biến toàn cục n, cần làm gì?
-a Ghi global n trong hàm
-a Viết hoa tên biến
-a Gọi hàm hai lần
-a Không có cách nào
-E Không ghi global thì lệnh gán chỉ tạo ra biến riêng của hàm.
-?? Các câu sau đúng hay sai?
-d Hai hàm khác nhau có thể có biến cùng tên.
-s Biến tạo trong hàm dùng được ở mọi nơi.
-d Hàm đọc được giá trị biến toàn cục mà không cần global.
-s Càng dùng nhiều global thì chương trình càng dễ sửa.
-E Biến cục bộ chỉ sống trong hàm của nó. Nhiều global làm khó biết biến bị đổi ở đâu.
-== [Vận dụng] Trả về hai kết quả cùng lúc
-> Không cần global, hàm vẫn đưa ra được nhiều kết quả.
+? Câu 2. Muốn đổi n ở ngoài, điền gì? {ve-28-n}
+a global n
+a return n
+a n = 0
+a print(n)
+E Không có global thì n là biến riêng của hàm.
+?? Câu 3. Đúng hay sai?
+d [ve-28-haiham] Hai hàm có thể có biến cùng tên.
+s [ve-28-mat] Biến trong hàm dùng được mọi nơi.
+d [ve-28-xem] Đọc biến ngoài không cần global.
+s [ve-28-nhieugl] Càng nhiều global càng dễ sửa.
+E Nhiều global thì khó biết biến bị đổi ở đâu.
+=== Vận dụng|5|
+== Trả về hai kết quả {ve-28-hai}
 ```
 def lon_nho(A):
     return max(A), min(A)
@@ -1682,8 +2235,8 @@ cao, thap = lon_nho([7, 9, 4])
 print("Cao nhất:", cao)
 print("Thấp nhất:", thap)
 ```
-== [Vận dụng] Hàm viết tắt tên {id}
-> “Nguyễn Thị Mai” thành “NTM”.
+% Không cần global, hàm vẫn đưa ra được nhiều kết quả.
+== Hàm viết tắt tên {ve-28-ntm}
 ```
 def viet_tat(ho_ten):
     kq = ""
@@ -1694,29 +2247,63 @@ def viet_tat(ho_ten):
 print(viet_tat("Nguyễn Thị Mai"))
 print(viet_tat("trần bình an"))
 ```
-R Biến tạo trong hàm chỉ dùng được trong hàm.
-R Hàm đọc được biến bên ngoài, muốn đổi phải ghi global.
-R Nên dùng tham số và return hơn là global.
-R return trả về được nhiều giá trị, cách nhau bằng dấu phẩy.
-# 29|Nhận biết lỗi chương trình|bug|nv-gian+bug+warn+laptop+cross|Chương trình chạy trơn tru nhưng kết quả sai. Đó có phải là lỗi không?
-G Phân biệt được ba loại lỗi
-G Đọc được thông báo lỗi của Python
-G Nhận ra các mã lỗi hay gặp
-== [Khởi động] Tìm lỗi trong câu này {eye}
-! “Em ăn cơm bằng chiếc xe đạp.” Câu này đúng ngữ pháp. Vậy nó sai ở đâu?
-= Sai về **ý nghĩa**. Chương trình cũng vậy: viết đúng luật vẫn có thể cho kết quả sai.
-== Ba loại lỗi
-* [cross] Lỗi cú pháp :: Viết sai luật. Chương trình không chạy. Dễ tìm nhất.
-* [warn] Lỗi ngoại lệ :: Đang chạy thì gặp sự cố rồi dừng. Có mã lỗi để đọc.
-* [search] Lỗi lôgic :: Chạy hết nhưng kết quả sai. Khó tìm nhất.
-N Lỗi ngoại lệ còn gọi là lỗi Runtime. Lỗi lôgic còn gọi là lỗi ngữ nghĩa.
+% “Nguyễn Thị Mai” thành “NTM”
+== Việc về nhà
+* [ve-28-v1] Trả về số chẵn, số lẻ
+* [ve-28-v2] Thử bỏ global xem sao
+* [ve-doc-29] Đọc trước Bài 29
+% Viết hàm nhận một danh sách, trả về số lượng số chẵn và số lẻ. Bài 29 là Nhận biết lỗi chương trình.
+R [ve-28-cucbo] Biến trong hàm ở lại trong hàm
+R [ve-28-xem] Đọc biến ngoài thì được
+R [ve-28-global] Muốn đổi phải ghi global
+R [ve-28-returnra] Nên dùng return
+# 29|Nhận biết lỗi chương trình|bug|ve-29-bia|Chương trình chạy trơn tru nhưng kết quả sai. Có phải lỗi không?
+G [ve-29-cuphap] Phân biệt ba loại lỗi
+G [ve-29-ngoaile] Đọc thông báo lỗi
+G [ve-29-name] Nhận ra mã lỗi hay gặp
+=== Kiểm tra bài cũ|5|
+? Câu 1. Máy in ra gì? {ve-28-y}
+a Báo lỗi NameError
+a 0
+a None
+a 7
+E Biến trong hàm không dùng được bên ngoài.
+? Câu 2. Muốn đổi n ở ngoài, điền gì? {ve-28-n}
+a global n
+a return n
+a n = 0
+a print(n)
+E global cho phép hàm đổi biến toàn cục.
+? Câu 3. Đâu là biến toàn cục?
+a [ve-28-toancuc] Tạo ngoài hàm
+a [ve-28-cucbo] Tạo trong hàm
+a [ve-27-thamso] Tham số
+a [ve-28-returnra] Giá trị trả về
+E Tạo ngoài hàm thì hàm nào cũng đọc được.
+=== Khởi động|5|
+== Câu này sai ở đâu? {ve-29-xedap}
+! Đúng ngữ pháp, nhưng …
+= Sai về ý nghĩa
+% Chương trình cũng vậy: viết đúng luật vẫn có thể cho kết quả sai.
+=== Hình thành kiến thức|20|
+== 1. Ba loại lỗi
+* [ve-29-cuphap] Cú pháp: không chạy
+* [ve-29-ngoaile] Ngoại lệ: đang chạy thì dừng
+* [ve-29-logic] Lôgic: kết quả sai
+% Lỗi cú pháp: Viết sai luật. Chương trình không chạy. Dễ tìm nhất.
+% Lỗi ngoại lệ: Đang chạy thì gặp sự cố rồi dừng. Có mã lỗi để đọc.
+% Lỗi lôgic: Chạy hết nhưng kết quả sai. Khó tìm nhất.
+% Lỗi ngoại lệ còn gọi là lỗi Runtime. Lỗi lôgic còn gọi là lỗi ngữ nghĩa.
 == Bốn tình huống thường gặp
-| Em làm gì? | Máy phản ứng | Loại lỗi
-| Viết while True print("Hello") | Báo SyntaxError, chưa chạy | Cú pháp
-| Nhập 1.5 vào int(input()) | Dừng, báo ValueError | Ngoại lệ
-| Gọi A[4] khi A có 4 phần tử | Dừng, báo IndexError | Ngoại lệ
-| Dùng range(3) để cộng 1 + 2 + 3 | In ra 3, không báo gì | Lôgic
-== Lỗi cú pháp: viết sai luật
+* [ve-29-t1] Cú pháp
+* [ve-29-t2] Ngoại lệ
+* [ve-29-t3] Ngoại lệ
+* [ve-29-t4] Lôgic
+% Viết while True print("Hello"): máy phản ứng Báo SyntaxError, chưa chạy; loại lỗi Cú pháp.
+% Nhập 1.5 vào int(input()): máy phản ứng Dừng, báo ValueError; loại lỗi Ngoại lệ.
+% Gọi A[4] khi A có 4 phần tử: máy phản ứng Dừng, báo IndexError; loại lỗi Ngoại lệ.
+% Dùng range(3) để cộng 1 + 2 + 3: máy phản ứng In ra 3, không báo gì; loại lỗi Lôgic.
+== Lỗi cú pháp: viết sai luật {ve-o-bocanh}
 ```fix
 if x > 3
     print("Lớn")
@@ -1724,8 +2311,8 @@ if x > 3
 if x > 3:
     print("Lớn")
 ```
-= Thiếu dấu hai chấm. Python báo **SyntaxError** ngay, chưa chạy dòng nào.
-== Lỗi ngoại lệ: đang chạy thì dừng
+% Thiếu dấu hai chấm. Python báo SyntaxError ngay, chưa chạy dòng nào.
+== Lỗi ngoại lệ: đang chạy thì dừng {ve-29-chia0}
 ```
 a = 10
 b = 0
@@ -1733,38 +2320,51 @@ print("Bắt đầu")
 print(a / b)
 print("Kết thúc")
 ```
-N Đọc thông báo từ **dòng cuối**: ZeroDivisionError là chia cho 0.
-== Đọc thông báo lỗi như thám tử {spy}
-| Dòng máy in ra | Cho em biết
-| Traceback (most recent call last): | Bắt đầu bản tường trình
-| File "bai.py", line 3 | Lỗi nằm ở dòng số 3
-| print(A[i]) | Câu lệnh gây ra lỗi
-| IndexError: list index out of range | Loại lỗi và lí do
-N Đọc từ **dưới lên**: xem loại lỗi trước, rồi tìm số dòng.
-== Lỗi lôgic: máy không báo gì
+% Đọc thông báo từ dòng cuối: ZeroDivisionError là chia cho 0.
+== 2. Đọc lỗi như thám tử {ve-29-thamtu}
+- [=1] Loại lỗi
+- [=2] Câu lệnh gây lỗi
+- [=3] Số dòng
+% Traceback (most recent call last):: cho em biết Bắt đầu bản tường trình.
+% File "bai.py", line 3: cho em biết Lỗi nằm ở dòng số 3.
+% print(A[i]): cho em biết Câu lệnh gây ra lỗi.
+% IndexError: list index out of range: cho em biết Loại lỗi và lí do.
+% Đọc từ dưới lên: xem loại lỗi trước, rồi tìm số dòng.
+== Lỗi lôgic: máy không báo gì {ve-29-tb}
 ```
 a = 6
 b = 8
 tb = a + b / 2
 print("Trung bình:", tb)
 ```
-N Trung bình phải là 7. Máy chia trước, cộng sau. Sửa thành **(a + b) / 2**.
-== Các mã lỗi hay gặp
-| Mã lỗi | Nghĩa là gì | Ví dụ
-| NameError | Dùng tên chưa có | print(dieem)
-| TypeError | Sai kiểu dữ liệu | "5" + 3
-| ValueError | Giá trị không đổi được | int("abc")
-| IndexError | Chỉ số vượt quá | A[10]
-| ZeroDivisionError | Chia cho 0 | 5 / 0
-| IndentationError | Thụt lề không đúng | Quên thụt sau if
-== [Hoạt động] Ghép lệnh với mã lỗi
-> Mỗi lệnh gây ra lỗi gì? Bàn với bạn bên cạnh trong 2 phút.
-* [=1] A[1.5] :: A là một danh sách
-* [=2] int("abc") :: Đổi chữ thành số
-* [=3] "10" * 3.5 :: Lặp chữ 3 lần rưỡi
-* [=4] 12 + x(10) :: Chưa có hàm x
-= 1 là TypeError. 2 là ValueError. 3 là TypeError. 4 là NameError.
-== [Thực hành] Chương trình này lỗi khi nào?
+% Trung bình phải là 7. Máy chia trước, cộng sau. Sửa thành (a + b) / 2.
+== 3. Sáu mã lỗi hay gặp
+* [ve-29-name] print(dieem)
+* [ve-29-type] "5" + 3
+* [ve-29-value] int("abc")
+* [ve-29-index] A[10]
+* [ve-29-zero] 5 / 0
+* [ve-29-indent] Quên thụt sau if
+% NameError: nghĩa là gì Dùng tên chưa có; ví dụ print(dieem).
+% TypeError: nghĩa là gì Sai kiểu dữ liệu; ví dụ "5" + 3.
+% ValueError: nghĩa là gì Giá trị không đổi được; ví dụ int("abc").
+% IndexError: nghĩa là gì Chỉ số vượt quá; ví dụ A[10].
+% ZeroDivisionError: nghĩa là gì Chia cho 0; ví dụ 5 / 0.
+% IndentationError: nghĩa là gì Thụt lề không đúng; ví dụ Quên thụt sau if.
+=== Luyện tập|10|
+== Mỗi lệnh gây ra lỗi gì?
+* [ve-29-g1] Lệnh 1
+* [ve-29-g2] Lệnh 2
+* [ve-29-g3] Lệnh 3
+* [ve-29-g4] Lệnh 4
+= 1, 3: TypeError. 2: ValueError. 4: NameError
+% Mỗi lệnh gây ra lỗi gì? Bàn với bạn bên cạnh trong 2 phút.
+% A[1.5]: A là một danh sách
+% int("abc"): Đổi chữ thành số
+% "10" * 3.5: Lặp chữ 3 lần rưỡi
+% 12 + x(10): Chưa có hàm x
+% 1 là TypeError. 2 là ValueError. 3 là TypeError. 4 là NameError.
+== Nhập gì thì bị dừng? {ve-29-mn}
 ```
 s = input("Nhập m n: ").split()
 m = int(s[0])
@@ -1773,62 +2373,104 @@ print("Tổng:", m + n)
 print("Thương:", m / n)
 <<8 2
 ```
-! Nhập gì thì chương trình bị dừng?
-= Nhập n bằng 0 thì ZeroDivisionError. Nhập chữ thì ValueError. Chỉ nhập một số thì IndexError.
-? int("mười") gây ra lỗi nào?
+% Nhập gì thì chương trình bị dừng?
+% Nhập n bằng 0 thì ZeroDivisionError. Nhập chữ thì ValueError. Chỉ nhập một số thì IndexError.
+? Câu 1. Lệnh này gây ra lỗi nào? {ve-29-muoi}
 a ValueError
 a SyntaxError
 a IndexError
 a ZeroDivisionError
 E “mười” là chữ, không đổi thành số được.
-? "101" + 101 gây ra lỗi nào?
+? Câu 2. Lệnh này gây ra lỗi nào? {ve-29-101}
 a TypeError
 a NameError
 a IndexError
 a Không có lỗi
-E Không cộng được chữ với số. Phải đổi về cùng một kiểu.
-?? Các câu sau đúng hay sai?
-d Chương trình có lỗi cú pháp thì không chạy dòng nào.
-s Chương trình không báo lỗi thì chắc chắn đúng.
-d int("1.5") gây ra ValueError.
-s Lỗi lôgic được Python báo bằng mã LogicError.
-E Lỗi lôgic không có mã lỗi. Phải tự kiểm tra kết quả mới biết.
-== [Vận dụng] Lệnh này có an toàn không?
-> Tính trung bình: **sum(A) / len(A)**. Khi nào lệnh này báo lỗi?
-* [box] A là danh sách rỗng :: len(A) bằng 0 nên chia cho 0.
-* [text] A có phần tử là chữ :: Không cộng được số với chữ.
-= Lần lượt là ZeroDivisionError và TypeError.
-R Ba loại: lỗi cú pháp, lỗi ngoại lệ, lỗi lôgic.
-R Đọc dòng cuối của thông báo để biết loại lỗi.
-R Không báo lỗi chưa chắc đã đúng.
-# 30|Kiểm thử và gỡ lỗi chương trình|search+bug|nv-hijab+search+bug+wrench+check|Chương trình của em chạy đúng một lần. Đã chắc là đúng chưa?
-G Chọn được bộ dữ liệu để thử chương trình
-G Dùng print() để tìm chỗ sai
-G Sửa được một chương trình có lỗi
-== [Khởi động] Thử giày trước khi mua {steps}
-! Mua giày, em chỉ đứng im rồi trả tiền, hay đi lại, chạy nhảy thử vài bước?
-= Phải thử nhiều kiểu mới biết có vừa không. Chương trình cũng cần thử nhiều trường hợp.
-== Kiểm thử và gỡ lỗi khác nhau thế nào?
-< [flask] Kiểm thử (test) :: Cho chương trình chạy với dữ liệu biết trước đáp án ;; Mục đích: **phát hiện** có lỗi ;; Ai cũng làm được, kể cả bạn cùng lớp
-< [wrench] Gỡ lỗi (debug) :: Lần theo từng dòng xem sai ở đâu ;; Mục đích: **tìm chỗ sai và sửa** ;; Người viết chương trình làm
-N [bug] **Em có biết?** Bug nghĩa là con bọ. Năm 1947, nhóm của Grace Hopper từng gắp được một con bướm đêm kẹt trong máy tính Harvard Mark II.
-== Nên thử những trường hợp nào?
-> Ví dụ: chương trình tìm số lớn nhất.
-| Loại | Dữ liệu thử | Vì sao
-| Bình thường | 3, 9, 5 | Hay gặp nhất
-| Bằng nhau | 4, 4, 4 | Dễ bị bỏ quên
-| Ở biên | Chỉ có một số | Dãy ngắn nhất
-| Dễ sai | −5, −2, −9 | Toàn số âm
-== [Hoạt động] Viết bộ thử cho bài xếp loại
-> Quy định: từ 8 là Tốt, từ 6.5 là Khá, từ 5 là Đạt, dưới 5 là Chưa đạt.
-| Điểm thử | Phải ra | Thử để làm gì?
-| 9 | Tốt | Trường hợp bình thường
-| 8 và 7.9 | Tốt, Khá | Ngay mốc 8
-| 6.5 và 6.4 | Khá, Đạt | Ngay mốc 6.5
-| 5 và 4.9 | Đạt, Chưa đạt | Ngay mốc 5
-| −1 và 11 | Báo nhập sai | Ngoài khoảng cho phép
-N Lỗi hay trốn ngay ở các mốc, ví dụ viết nhầm > thay cho >=.
-== Lỗi trốn trong số âm
+E Không cộng được chữ với số.
+?? Câu 3. Đúng hay sai?
+d [ve-29-cuphap] Lỗi cú pháp thì không chạy dòng nào.
+s [ve-29-khongbao] Không báo lỗi là chắc chắn đúng.
+d [ve-29-t2] int("1.5") gây ra ValueError.
+s [ve-29-logic] Lỗi lôgic có mã LogicError.
+E Lỗi lôgic không có mã. Phải tự kiểm tra kết quả.
+=== Vận dụng|5|
+== Khi nào sum(A) / len(A) báo lỗi?
+* [ve-29-rong] Danh sách rỗng
+* [ve-29-cochu] Có phần tử là chữ
+= ZeroDivisionError và TypeError
+% Tính trung bình: sum(A) / len(A). Khi nào lệnh này báo lỗi?
+% A là danh sách rỗng: len(A) bằng 0 nên chia cho 0.
+% A có phần tử là chữ: Không cộng được số với chữ.
+% Lần lượt là ZeroDivisionError và TypeError.
+== Việc về nhà
+* [ve-29-v1] Cố ý tạo 5 lỗi
+* [ve-29-v2] Ghi lại mã lỗi
+* [ve-doc-30] Đọc trước Bài 30
+% Mỗi lần tạo lỗi thì ghi lại mã lỗi và cách sửa. Bài 30 là Kiểm thử và gỡ lỗi chương trình.
+R [ve-29-cuphap] Cú pháp: viết sai luật
+R [ve-29-ngoaile] Ngoại lệ: đang chạy thì dừng
+R [ve-29-logic] Lôgic: chạy hết mà sai
+R [ve-29-index] Đọc dòng cuối trước
+# 30|Kiểm thử và gỡ lỗi chương trình|search+bug|ve-30-bia|Chương trình của em chạy đúng một lần. Đã chắc là đúng chưa?
+G [ve-30-thuong] Chọn dữ liệu để thử
+G [ve-30-c1] Dùng print() tìm chỗ sai
+G [ve-30-debug] Sửa chương trình có lỗi
+=== Kiểm tra bài cũ|5|
+? Câu 1. Lệnh này gây ra lỗi nào? {ve-29-muoi}
+a ValueError
+a SyntaxError
+a IndexError
+a ZeroDivisionError
+E “mười” là chữ, không đổi thành số được.
+? Câu 2. Lệnh này gây ra lỗi nào? {ve-29-101}
+a TypeError
+a NameError
+a IndexError
+a Không có lỗi
+E Không cộng được chữ với số.
+? Câu 3. Chạy hết nhưng kết quả sai là lỗi gì? {ve-29-ketqua}
+a Lỗi lôgic
+a Lỗi cú pháp
+a Lỗi ngoại lệ
+a Không phải lỗi
+E Máy không báo gì, mình phải tự kiểm tra.
+=== Khởi động|5|
+== Thử giày trước khi mua {ve-30-giay}
+! Em đứng im rồi trả tiền, hay đi thử vài bước?
+= Thử nhiều kiểu mới biết có vừa không
+% Chương trình cũng cần thử nhiều trường hợp.
+=== Hình thành kiến thức|20|
+== 1. Kiểm thử và gỡ lỗi
+< [ve-30-test] Kiểm thử :: Biết trước đáp án;;Để phát hiện lỗi
+< [ve-30-debug] Gỡ lỗi :: Lần theo từng dòng;;Để tìm chỗ sai và sửa
+% Kiểm thử (test): Cho chương trình chạy với dữ liệu biết trước đáp án; Mục đích: phát hiện có lỗi; Ai cũng làm được, kể cả bạn cùng lớp.
+% Gỡ lỗi (debug): Lần theo từng dòng xem sai ở đâu; Mục đích: tìm chỗ sai và sửa; Người viết chương trình làm.
+% Em có biết? Bug nghĩa là con bọ. Năm 1947, nhóm của Grace Hopper từng gắp được một con bướm đêm kẹt trong máy tính Harvard Mark II.
+== Vì sao gọi lỗi là “bug”? {ve-30-buom}
+! Bug là **con bọ**.
+= Một con bướm đêm từng kẹt trong máy tính
+% Năm 1947, nhóm của Grace Hopper gắp được một con bướm đêm kẹt trong máy tính Harvard Mark II và dán vào sổ ghi chép.
+== 2. Tìm số lớn nhất, thử gì?
+* [ve-30-thuong] Bình thường
+* [ve-30-bang] Bằng nhau
+* [ve-30-bien] Chỉ một số
+* [ve-30-am] Toàn số âm
+% Ví dụ: chương trình tìm số lớn nhất.
+% Bình thường: dữ liệu thử 3, 9, 5; vì sao Hay gặp nhất.
+% Bằng nhau: dữ liệu thử 4, 4, 4; vì sao Dễ bị bỏ quên.
+% Ở biên: dữ liệu thử Chỉ có một số; vì sao Dãy ngắn nhất.
+% Dễ sai: dữ liệu thử −5, −2, −9; vì sao Toàn số âm.
+== Bài xếp loại: thử ngay ở mốc {ve-30-moc}
+! Mốc 8 thì thử cả 8 và 7.9.
+= Thử thêm −1 và 11
+% Quy định: từ 8 là Tốt, từ 6.5 là Khá, từ 5 là Đạt, dưới 5 là Chưa đạt.
+% 9: phải ra Tốt; thử để làm gì? Trường hợp bình thường.
+% 8 và 7.9: phải ra Tốt, Khá; thử để làm gì? Ngay mốc 8.
+% 6.5 và 6.4: phải ra Khá, Đạt; thử để làm gì? Ngay mốc 6.5.
+% 5 và 4.9: phải ra Đạt, Chưa đạt; thử để làm gì? Ngay mốc 5.
+% −1 và 11: phải ra Báo nhập sai; thử để làm gì? Ngoài khoảng cho phép.
+% Lỗi hay trốn ngay ở các mốc, ví dụ viết nhầm > thay cho >=.
+== Lỗi trốn trong số âm {ve-30-soam}
 ```
 A = [-5, -2, -9]
 lon = 0
@@ -1837,14 +2479,17 @@ for x in A:
         lon = x
 print("Lớn nhất:", lon)
 ```
-N Phải ra −2 mới đúng. Sửa dòng thứ hai thành **lon = A[0]**.
-== Bốn cách tìm lỗi
-* [eye] In ra xem :: Đặt print() ở chỗ nghi ngờ.
-* [stop] Điểm dừng :: Cho chương trình dừng tại một dòng.
-* [steps] Chạy từng dòng :: Xem biến đổi thế nào.
-* [chat] Kể lại :: Giải thích từng dòng cho bạn nghe.
-== In giá trị trung gian để theo dõi
-> Tìm ước chung lớn nhất bằng cách trừ dần. Thêm một dòng print() để nhìn m, n thay đổi.
+% Phải ra −2 mới đúng. Sửa dòng thứ hai thành lon = A[0].
+== 3. Bốn cách tìm lỗi
+* [ve-30-c1] In ra xem
+* [ve-30-c2] Đặt điểm dừng
+* [ve-30-c3] Chạy từng dòng
+* [ve-30-c4] Kể lại cho bạn
+% In ra xem: Đặt print() ở chỗ nghi ngờ.
+% Điểm dừng: Cho chương trình dừng tại một dòng.
+% Chạy từng dòng: Xem biến đổi thế nào.
+% Kể lại: Giải thích từng dòng cho bạn nghe.
+== In giá trị trung gian {ve-30-inra}
 ```
 m, n = 20, 16
 k = 0
@@ -1857,19 +2502,29 @@ while m != n:
         m = m - n
 print("Đáp số:", m)
 ```
-N Tìm được lỗi rồi thì xoá dòng print() dùng để theo dõi.
-== Dùng điểm dừng (breakpoint)
-+ [target] Đặt điểm dừng :: Bấm cạnh số dòng, hiện chấm đỏ
-+ [bug] Chạy gỡ lỗi :: Chọn Debug, máy dừng ở chấm đỏ
-+ [steps] Đi từng dòng :: Bấm Step để chạy một dòng
-+ [eye] Xem biến :: So giá trị thật với giá trị em nghĩ
-N Thonny, PyCharm, Visual Studio Code đều có. Nút **Từng dòng** trên trang này cũng làm việc tương tự.
+% Tìm ước chung lớn nhất bằng cách trừ dần. Thêm một dòng print() để nhìn m, n thay đổi.
+% Tìm được lỗi rồi thì xoá dòng print() dùng để theo dõi.
+== Dùng điểm dừng
++ [ve-30-d1] 1. Đặt chấm đỏ
++ [ve-30-d2] 2. Bấm Debug
++ [ve-30-d3] 3. Đi từng dòng
++ [ve-30-d4] 4. Xem biến
+% Đặt điểm dừng: Bấm cạnh số dòng, hiện chấm đỏ
+% Chạy gỡ lỗi: Chọn Debug, máy dừng ở chấm đỏ
+% Đi từng dòng: Bấm Step để chạy một dòng
+% Xem biến: So giá trị thật với giá trị em nghĩ
+% Thonny, PyCharm, Visual Studio Code đều có. Nút Từng dòng trên trang này cũng làm việc tương tự.
 == Bốn bước sửa lỗi
-+ [loop] Làm lại lỗi :: Dữ liệu nào thì bị sai?
-+ [search] Khoanh vùng :: Sai từ dòng nào?
-+ [pen] Sửa một chỗ :: Mỗi lần chỉ sửa một thứ
-+ [check] Thử lại :: Chạy lại mọi bộ dữ liệu
-== [Thực hành] Vì sao 3 + 4 ra 34?
++ [ve-30-b1] 1. Làm lại lỗi
++ [ve-30-b2] 2. Khoanh vùng
++ [ve-30-b3] 3. Sửa một chỗ
++ [ve-30-b4] 4. Thử lại
+% Làm lại lỗi: Dữ liệu nào thì bị sai?
+% Khoanh vùng: Sai từ dòng nào?
+% Sửa một chỗ: Mỗi lần chỉ sửa một thứ
+% Thử lại: Chạy lại mọi bộ dữ liệu
+=== Luyện tập|10|
+== Vì sao 3 + 4 ra 34? {ve-30-34}
 ```fix
 m = input("m = ")
 n = input("n = ")
@@ -1879,8 +2534,8 @@ m = int(input("m = "))
 n = int(input("n = "))
 print("Tổng:", m + n)
 ```
-= input() trả về chữ nên dấu + nối hai chữ lại.
-== [Thực hành] Chặn lỗi chia cho 0
+% input() trả về chữ nên dấu + nối hai chữ lại.
+== Chặn lỗi chia cho 0 {ve-29-chia0}
 ```fix
 a = int(input("a = "))
 b = int(input("b = "))
@@ -1893,27 +2548,27 @@ if b == 0:
 else:
     print(a / b)
 ```
-= Đoán trước dữ liệu xấu và xử lí bằng if thì chương trình không bị dừng giữa chừng.
-? Chương trình chia a cho b. Nhất định phải thử trường hợp nào?
+% Đoán trước dữ liệu xấu và xử lí bằng if thì chương trình không bị dừng giữa chừng.
+? Câu 1. Nhất định phải thử trường hợp nào? {ve-30-ab}
 a b = 0
 a a = 10, b = 2
 a a = b
 a Không cần thử
 E Chia cho 0 sẽ gây lỗi, nên phải kiểm tra trước.
-? Thử đúng với mọi bộ dữ liệu em nghĩ ra. Có chắc chương trình hết lỗi không?
-a Không, vì có thể còn trường hợp chưa thử
+? Câu 2. Thử đúng ba lần. Hết lỗi chưa? {ve-30-hetloi}
+a Chưa chắc, còn trường hợp chưa thử
 a Chắc chắn hết lỗi
-a Chỉ cần thử một lần là đủ
-a Máy sẽ tự báo nếu còn lỗi
-E Thử nhiều giúp ta yên tâm hơn, nhưng không chứng minh được là hết lỗi.
-?? Các câu sau đúng hay sai?
-d Khi thử phải biết trước kết quả đúng là gì.
-s Chỉ cần thử với dữ liệu bình thường là đủ.
-d Đặt print() trong vòng lặp giúp thấy biến thay đổi.
-s Nên sửa nhiều chỗ một lúc cho nhanh.
-E Phải thử cả ở mốc và dữ liệu xấu. Mỗi lần sửa một chỗ thì mới biết chỗ nào làm hết lỗi.
-== [Vận dụng] Chương trình sắp xếp này có hai lỗi
-> Mục tiêu: xếp dãy từ nhỏ đến lớn.
+a Một lần là đủ rồi
+a Máy sẽ tự báo
+E Thử nhiều giúp yên tâm hơn, không chứng minh được là hết lỗi.
+?? Câu 3. Đúng hay sai?
+d [ve-30-biettruoc] Khi thử phải biết trước đáp án.
+s [ve-30-thuong] Chỉ cần thử dữ liệu bình thường.
+d [ve-30-inra] print() giúp thấy biến thay đổi.
+s [ve-30-nhieucho] Nên sửa nhiều chỗ một lúc.
+E Mỗi lần sửa một chỗ thì mới biết chỗ nào làm hết lỗi.
+=== Vận dụng|5|
+== Chương trình này có hai lỗi {ve-30-sapxep}
 ```fix
 A = [10, 1, 5, 2, 8, 0, 4]
 for i in range(len(A) - 1):
@@ -1931,23 +2586,60 @@ for i in range(len(A)):
         j = j - 1
 print(A)
 ```
-R Thử cả trường hợp bình thường, đặc biệt và ở biên.
-R In giá trị biến ra để tìm chỗ sai.
-R Sửa từng chỗ một, rồi thử lại từ đầu.
-# 31|Thực hành viết chương trình đơn giản|code|nv-may+code+pencil+target+boba|Có đề bài trong tay, em bắt đầu viết chương trình từ đâu?
-G Phân tích được đề bài trước khi gõ mã
-G Viết được ba chương trình nhỏ
-G Tự thử được chương trình của mình
-== [Khởi động] Nấu mì theo từng bước {steps}
-! Kể lại các bước nấu một gói mì sao cho người chưa nấu bao giờ cũng làm được.
-= Cần gì, làm gì trước, làm gì sau, thế nào là xong. Viết chương trình cũng nghĩ như vậy.
-== Bốn bước từ đề bài đến chương trình
-+ [search] Hiểu đề :: Cho gì? Cần tìm gì?
-+ [list] Nêu các bước :: Viết ra giấy bằng lời
-+ [code] Viết mã :: Viết ít, chạy thử ngay
-+ [check] Thử lại :: Ít nhất ba bộ dữ liệu
-== [Thực hành] Bài 1. Tính tiền taxi
-> Giá ví dụ: 1 km đầu 12 nghìn đồng, mỗi km sau 10 nghìn đồng.
+% Mục tiêu: xếp dãy từ nhỏ đến lớn.
+% Lỗi thứ nhất: range(len(A) - 1) bỏ sót số cuối. Lỗi thứ hai: j > 1 làm số đầu tiên không bao giờ được so sánh.
+== Việc về nhà
+* [ve-30-v1] Viết 5 bộ thử
+* [ve-30-v2] Nhờ bạn thử giúp
+* [ve-doc-31] Đọc trước Bài 31
+% Chọn một chương trình đã viết, soạn 5 bộ dữ liệu thử, trong đó có trường hợp ở biên và dữ liệu xấu. Bài 31 là Thực hành viết chương trình đơn giản.
+R [ve-30-am] Thử cả trường hợp đặc biệt
+R [ve-30-c1] In biến ra để tìm chỗ sai
+R [ve-30-b3] Sửa từng chỗ một
+R [ve-30-b4] Sửa xong phải thử lại
+# 31|Thực hành viết chương trình đơn giản|code|ve-31-bia|Có đề bài trong tay, em bắt đầu viết chương trình từ đâu?
+G [ve-31-b1] Phân tích đề trước khi viết
+G [ve-31-b3] Viết ba chương trình nhỏ
+G [ve-31-b4] Tự thử chương trình
+=== Kiểm tra bài cũ|5|
+? Câu 1. Nhất định phải thử trường hợp nào? {ve-30-ab}
+a b = 0
+a a = 10, b = 2
+a a = b
+a Không cần thử
+E b bằng 0 thì chương trình bị dừng.
+? Câu 2. Thử đúng ba lần. Hết lỗi chưa? {ve-30-hetloi}
+a Chưa chắc, còn trường hợp chưa thử
+a Chắc chắn hết lỗi
+a Một lần là đủ rồi
+a Máy sẽ tự báo
+E Vẫn có thể còn trường hợp chưa nghĩ tới.
+? Câu 3. Sửa lỗi bắt đầu từ bước nào?
+a [ve-30-b1] Làm lại lỗi
+a [ve-30-b2] Khoanh vùng
+a [ve-30-b3] Sửa một chỗ
+a [ve-30-b4] Thử lại
+E Làm lại lỗi, khoanh vùng, sửa một chỗ, rồi thử lại.
+=== Khởi động|5|
+== Kể các bước nấu mì {ve-31-mi}
+! Kể sao cho người chưa nấu bao giờ cũng làm được.
+= Cần gì? Làm gì trước? Khi nào xong?
+% Viết chương trình cũng nghĩ như vậy: cần gì, làm gì trước, làm gì sau, thế nào là xong.
+=== Hình thành kiến thức|20|
+== 1. Bốn bước từ đề bài
++ [ve-31-b1] 1. Hiểu đề
++ [ve-31-b2] 2. Nêu các bước
++ [ve-31-b3] 3. Viết mã
++ [ve-31-b4] 4. Thử lại
+% Hiểu đề: Cho gì? Cần tìm gì?
+% Nêu các bước: Viết ra giấy bằng lời
+% Viết mã: Viết ít, chạy thử ngay
+% Thử lại: Ít nhất ba bộ dữ liệu
+== 2. Bài 1: tiền taxi {ve-31-duong}
+! Đi 6.5 km hết bao nhiêu?
+= 12 + 5.5 × 10 = 67 nghìn
+% Giá ví dụ: 1 km đầu 12 nghìn đồng, mỗi km sau 10 nghìn đồng.
+== Viết chương trình tính tiền {ve-31-taxi}
 ```
 km = float(input("Số km: "))
 if km <= 1:
@@ -1957,8 +2649,10 @@ else:
 print("Tiền:", tien, "nghìn đồng")
 <<6.5
 ```
-== [Thực hành] Bài 2. Ước chung lớn nhất
-> Lấy a chia b được số dư. Thay a bằng b, thay b bằng số dư. Lặp đến khi b bằng 0.
+== 3. Bài 2: ước chung lớn nhất {ve-31-chiadu}
+! Chia lấy dư cho đến khi b bằng 0.
+% Lấy a chia b được số dư. Thay a bằng b, thay b bằng số dư. Lặp đến khi b bằng 0.
+== Viết chương trình tìm ƯCLN {ve-31-ucln}
 ```
 a = int(input("a = "))
 b = int(input("b = "))
@@ -1968,8 +2662,14 @@ print("ƯCLN:", a)
 <<48
 <<18
 ```
-== [Thực hành] Phân tích ra thừa số nguyên tố
-> 100 = 2 × 2 × 5 × 5. Tìm ước nhỏ nhất, chia ra, rồi lặp lại đến khi còn 1.
+== 4. Phân tích ra thừa số nguyên tố {ve-31-cay}
+! Tìm ước nhỏ nhất, chia ra, lặp lại đến khi còn 1.
+% 1: k 2; m trước khi chia 100; NT [2].
+% 2: k 2; m trước khi chia 50; NT [2, 2].
+% 3: k 5; m trước khi chia 25; NT [2, 2, 5].
+% 4: k 5; m trước khi chia 5; NT [2, 2, 5, 5].
+% Sau vòng 4, m bằng 1 nên dừng. Kẻ bảng như thế này là cách hiểu một vòng lặp nhanh nhất.
+== Viết chương trình phân tích {ve-31-100}
 ```
 n = int(input("n = "))
 m = n
@@ -1985,14 +2685,9 @@ if len(NT) == 1:
     print(n, "là số nguyên tố")
 <<100
 ```
-== Theo dõi từng bước với n = 100
-| Vòng | k | m trước khi chia | NT
-| 1 | 2 | 100 | [2]
-| 2 | 2 | 50 | [2, 2]
-| 3 | 5 | 25 | [2, 2, 5]
-| 4 | 5 | 5 | [2, 2, 5, 5]
-N Sau vòng 4, m bằng 1 nên dừng. Kẻ bảng như thế này là cách hiểu một vòng lặp nhanh nhất.
-== [Thực hành] Bài 3. Thống kê điểm của lớp
+% 100 = 2 × 2 × 5 × 5. Tìm ước nhỏ nhất, chia ra, rồi lặp lại đến khi còn 1.
+=== Luyện tập|10|
+== Bài 3: thống kê điểm {ve-31-diem}
 ```
 A = [7, 9, 4, 8, 10, 3]
 dat = 0
@@ -2002,26 +2697,7 @@ for d in A:
 print("Trung bình:", round(sum(A) / len(A), 2))
 print("Số bạn đạt:", dat)
 ```
-? Việc đầu tiên khi giải một bài toán bằng máy tính là gì?
-a Xác định cho gì và cần tìm gì
-a Mở Python rồi gõ lệnh
-a Chọn màu cho giao diện
-a Chạy thử
-E Hiểu đề trước thì mới chọn đúng cách làm.
-? Trong bài tìm ƯCLN, khi b bằng 0 thì kết quả là gì?
-a a
-a 0
-a a % b
-a 1
-E Khi không còn số dư, a chính là ước chung lớn nhất.
-?? Các câu sau đúng hay sai?
-d Nên viết các bước bằng lời trước khi gõ mã.
-s Viết xong toàn bộ rồi mới chạy thử một lần.
-d 37 chỉ có một thừa số nguyên tố là chính nó.
-s delta nhỏ hơn 0 thì phương trình có nghiệm kép.
-E Viết ít, thử ngay thì dễ tìm lỗi. delta nhỏ hơn 0 là vô nghiệm, bằng 0 mới là nghiệm kép.
-== [Vận dụng] Giải phương trình bậc nhất
-> Giải bx + c = 0. Nghiệm là −c : b, nhưng phải xét trường hợp b = 0.
+== Giải phương trình bậc nhất {ve-31-bac1}
 ```
 b = float(input("b = "))
 c = float(input("c = "))
@@ -2034,14 +2710,36 @@ else:
 <<2
 <<-8
 ```
-== [Vận dụng] Phương trình bậc hai: xét đủ trường hợp
-> Giải ax² + bx + c = 0 với a khác 0. Tính delta = b² − 4ac trước.
-| delta | Số nghiệm | Công thức
-| Lớn hơn 0 | Hai nghiệm phân biệt | (−b ± √delta) : (2a)
-| Bằng 0 | Nghiệm kép | −b : (2a)
-| Nhỏ hơn 0 | Vô nghiệm | Không tính
-N Nếu a = 0 thì đây là phương trình bậc nhất, quay lại bài trước.
-== [Vận dụng] Viết chương trình giải bậc hai
+% Giải bx + c = 0. Nghiệm là −c : b, nhưng phải xét trường hợp b = 0.
+? Câu 1. Việc đầu tiên cần làm là gì? {ve-31-hoidau}
+a Tìm hiểu cho gì, cần tìm gì
+a Mở Python rồi gõ lệnh
+a Chọn màu giao diện
+a Chạy thử
+E Hiểu đề trước thì mới chọn đúng cách làm.
+? Câu 2. Tìm ƯCLN, cuối cùng in gì? {ve-31-khib0}
+a a
+a b
+a a % b
+a 1
+E Khi b bằng 0, a chính là ước chung lớn nhất.
+?? Câu 3. Đúng hay sai?
+d [ve-31-b2] Nên nêu các bước trước khi viết mã.
+s [ve-31-vietxongthu] Viết xong hết rồi mới chạy thử một lần.
+d [ve-31-37] 37 chỉ có một thừa số là chính nó.
+s [ve-31-dam] delta nhỏ hơn 0 thì có nghiệm kép.
+E Viết ít, thử ngay thì dễ tìm lỗi. delta nhỏ hơn 0 là vô nghiệm.
+=== Vận dụng|5|
+== Phương trình bậc hai: ba trường hợp
+* [ve-31-d1] delta > 0: hai nghiệm
+* [ve-31-d0] delta = 0: nghiệm kép
+* [ve-31-dam] delta < 0: vô nghiệm
+% Giải ax² + bx + c = 0 với a khác 0. Tính delta = b² − 4ac trước.
+% Lớn hơn 0: số nghiệm Hai nghiệm phân biệt; công thức (−b ± √delta) : (2a).
+% Bằng 0: số nghiệm Nghiệm kép; công thức −b : (2a).
+% Nhỏ hơn 0: số nghiệm Vô nghiệm; công thức Không tính.
+% Nếu a = 0 thì đây là phương trình bậc nhất, quay lại bài trước.
+== Viết chương trình giải bậc hai {ve-31-bac2}
 ```
 s = input("a b c: ").split()
 a, b, c = float(s[0]), float(s[1]), float(s[2])
@@ -2055,46 +2753,98 @@ else:
     print("Vô nghiệm")
 <<1 -3 2
 ```
-N Căn bậc hai của d viết là d ** 0.5. Chương trình này cần a khác 0.
-== [Vận dụng] Chọn một thử thách
-* [=1] Dễ :: In bảng cửu chương của số n.
-* [=2] Vừa :: Đếm số từ trong một câu.
-* [=3] Khó :: Trò chơi đoán số, máy báo “lớn hơn” hay “nhỏ hơn”.
-: 15
-R Hiểu đề, nêu các bước, viết mã, thử lại.
-R Viết từng phần nhỏ và chạy thử ngay.
-R Đặt tên biến có nghĩa để dễ đọc.
-R Xét đủ các trường hợp đặc biệt: bằng 0, số âm, dãy rỗng.
-# 32|Ôn tập lập trình Python|trophy|nv-wow+trophy+party+snake+medal|Em đã đi qua 16 bài Python. Giờ ghép tất cả lại xem làm được gì?
-G Nhớ lại các lệnh đã học
-G Chọn đúng lệnh cho từng việc
-G Viết được chương trình có hàm và danh sách
-== [Khởi động] Nối việc với lệnh {puzzle}
-! Hỏi mật khẩu đến khi đúng. Lưu điểm 40 bạn. Chọn đi chơi hay ở nhà. Mỗi việc dùng gì?
-= Lần lượt là while, danh sách và if.
-== Bảng tra nhanh
-| Em cần | Em dùng | Bài
-| Lưu một giá trị | Biến và dấu = | 17
-| Nhập, in | input(), print() | 18
-| Chọn hướng đi | if, elif, else | 19
-| Lặp lại | for, while | 20, 21
-| Lưu nhiều giá trị | Danh sách | 22, 23
-| Xử lí chữ | split(), join(), find() | 24, 25
-| Dùng lại đoạn mã | Hàm | 26, 27, 28
-== Sáu khung mẫu cần nhớ
-> Quên cú pháp thì mở lại slide này.
-* [branch] Rẽ nhánh :: if điều kiện: ... elif điều kiện: ... else: ...
-* [loop] Lặp biết số lần :: for i in range(n): ...
-* [refresh] Lặp theo điều kiện :: while điều kiện: ... nhớ đổi biến
-* [list] Duyệt danh sách :: for x in A: ...
-* [puzzle] Tạo hàm :: def ten_ham(x): ... return kết quả
-* [keys] Nhập số :: n = int(input("n = "))
-== Bốn lỗi hay gặp nhất
-* [==] Nhầm = với == :: = là gán, == là so sánh.
-* [keys] Quên int() :: input() luôn trả về chữ.
-* [=−1] Lệch một đơn vị :: range(n) dừng ở n − 1.
-* [=0] Quên đặt ban đầu :: Biến tổng, biến đếm phải bắt đầu bằng 0.
-== [Thực hành] Bài 1. Đếm số chẵn, số lẻ
+% Căn bậc hai của d viết là d ** 0.5. Chương trình này cần a khác 0.
+== Chọn một thử thách
+* [ve-31-t1] Dễ: bảng cửu chương
+* [ve-31-t2] Vừa: đếm số từ
+* [ve-31-t3] Khó: đoán số
+: 5
+% Dễ: In bảng cửu chương của số n.
+% Vừa: Đếm số từ trong một câu.
+% Khó: Trò chơi đoán số, máy báo “lớn hơn” hay “nhỏ hơn”
+== Việc về nhà
+* [ve-31-t3] Làm xong thử thách
+* [ve-31-v1] Xét trường hợp đặc biệt
+* [ve-doc-32] Đọc trước Bài 32
+% Trường hợp đặc biệt: bằng 0, số âm, dãy rỗng. Bài 32 là Ôn tập lập trình Python.
+R [ve-31-b1] Hiểu đề trước
+R [ve-31-b2] Nêu các bước
+R [ve-31-b3] Viết ít, chạy thử ngay
+R [ve-31-b4] Thử đủ trường hợp
+# 32|Ôn tập lập trình Python|trophy|ve-32-bia|Em đã học 16 bài Python. Ghép lại thì làm được gì?
+G [ve-32-io] Nhớ lại các lệnh đã học
+G [ve-32-if] Chọn đúng lệnh cho từng việc
+G [ve-32-ham] Viết chương trình có hàm
+=== Kiểm tra bài cũ|5|
+? Câu 1. Việc đầu tiên cần làm là gì? {ve-31-hoidau}
+a Tìm hiểu cho gì, cần tìm gì
+a Mở Python rồi gõ lệnh
+a Chọn màu giao diện
+a Chạy thử
+E Hiểu đề, nêu các bước, viết mã, thử lại.
+? Câu 2. Tìm ƯCLN, cuối cùng in gì? {ve-31-khib0}
+a a
+a b
+a a % b
+a 1
+E Khi b bằng 0 thì dừng, a là kết quả.
+? Câu 3. delta nhỏ hơn 0 thì sao?
+a [ve-31-dam] Vô nghiệm
+a [ve-31-d1] Hai nghiệm
+a [ve-31-d0] Nghiệm kép
+a [ve-31-bac1] Một nghiệm
+E Đồ thị không cắt trục ngang nên vô nghiệm.
+=== Khởi động|5|
+== Mỗi việc dùng lệnh nào?
+* [ve-32-mk] Hỏi mật khẩu đến khi đúng
+* [ve-32-40] Lưu điểm cả lớp
+* [ve-32-choi] Chọn đi chơi hay ở nhà
+= while, danh sách, if
+% Hỏi mật khẩu đến khi đúng. Lưu điểm 40 bạn. Chọn đi chơi hay ở nhà. Mỗi việc dùng gì?
+% Lần lượt là while, danh sách và if.
+=== Hình thành kiến thức|20|
+== 1. Em cần gì, dùng gì?
+* [ve-32-luu] Lưu giá trị: biến
+* [ve-32-io] input(), print()
+* [ve-32-if] Chọn: if, elif, else
+* [ve-32-lap] Lặp: for, while
+% Lưu một giá trị: em dùng Biến và dấu =; bài 17.
+% Nhập, in: em dùng input(), print(); bài 18.
+% Chọn hướng đi: em dùng if, elif, else; bài 19.
+% Lặp lại: em dùng for, while; bài 20, 21.
+% Lưu nhiều giá trị: em dùng Danh sách; bài 22, 23.
+% Xử lí chữ: em dùng split(), join(), find(); bài 24, 25.
+% Dùng lại đoạn mã: em dùng Hàm; bài 26, 27, 28.
+== Em cần gì, dùng gì? (tiếp)
+* [ve-32-ds] Nhiều giá trị: danh sách
+* [ve-32-chu] Chữ: split(), join()
+* [ve-32-ham] Dùng lại: hàm
+== 2. Khung mẫu: rẽ nhánh và lặp
+* [ve-32-m1] Rẽ nhánh
+* [ve-32-m2] Biết số lần
+* [ve-32-m3] Theo điều kiện
+% Quên cú pháp thì mở lại slide này.
+% Rẽ nhánh: if điều kiện: ... elif điều kiện: ... else: ..
+% Lặp biết số lần: for i in range(n): ..
+% Lặp theo điều kiện: while điều kiện: ... nhớ đổi biến
+% Duyệt danh sách: for x in A: ..
+% Tạo hàm: def ten_ham(x): ... return kết quả
+% Nhập số: n = int(input("n = "))
+== Khung mẫu: danh sách và hàm
+* [ve-32-m4] Duyệt danh sách
+* [ve-32-m5] Tạo hàm
+* [ve-32-m6] Nhập số
+== 3. Bốn lỗi hay gặp nhất
+* [ve-32-l1] Nhầm = với ==
+* [ve-32-l2] Quên int()
+* [ve-32-l3] Lệch một đơn vị
+* [ve-32-l4] Quên đặt bằng 0
+% Nhầm = với ==: = là gán, == là so sánh.
+% Quên int(): input() luôn trả về chữ.
+% Lệch một đơn vị: range(n) dừng ở n − 1.
+% Quên đặt ban đầu: Biến tổng, biến đếm phải bắt đầu bằng 0.
+=== Luyện tập|10|
+== Đếm số chẵn, số lẻ {ve-32-chan}
 ```
 def dem_chan(A):
     dem = 0
@@ -2107,7 +2857,7 @@ A = [3, 8, 12, 5, 6]
 c = dem_chan(A)
 print("Chẵn:", c, "Lẻ:", len(A) - c)
 ```
-== [Thực hành] Bài 2. Lấy tên từ họ tên
+== Lấy tên từ họ tên {ve-32-ten}
 ```
 def ten(ho_ten):
     return ho_ten.split()[-1]
@@ -2116,8 +2866,7 @@ ds = ["Lê Văn Tú", "Trần An", "Phạm Thu Hà"]
 for h in ds:
     print(ten(h))
 ```
-== [Thực hành] Bài 3. Em nặng bao nhiêu trên Mặt Trăng? {moon}
-> Trọng lực trên mỗi hành tinh khác nhau. Trái Đất là 9.8, Mặt Trăng chỉ 1.62.
+== Em nặng bao nhiêu trên Mặt Trăng? {ve-32-trang}
 ```
 ten = ["Mặt Trăng", "Hoả tinh", "Mộc tinh"]
 g = [1.62, 3.711, 24.79]
@@ -2126,8 +2875,9 @@ for i in range(len(ten)):
     print(ten[i], ":", round(P * g[i] / 9.8, 1), "N")
 <<490
 ```
-N 490 N là trọng lượng của người có khối lượng 50 kg trên Trái Đất.
-== [Thực hành] Bài 4. Ngày này có thật không? {calendar}
+% Trọng lực trên mỗi hành tinh khác nhau. Trái Đất là 9.8, Mặt Trăng chỉ 1.62.
+% 490 N là trọng lượng của người có khối lượng 50 kg trên Trái Đất.
+== Ngày này có thật không? {ve-32-ngay}
 ```
 thang = [31,28,31,30,31,30,31,31,30,31,30,31]
 def nhuan(n):
@@ -2143,38 +2893,38 @@ else:
     print("Không có ngày này")
 <<29-02-2026
 ```
-? s = 0, for i in range(3): s = s + i. Cuối cùng s bằng bao nhiêu?
+? Câu 1. Cuối cùng s bằng bao nhiêu? {ve-32-s}
 a 3
 a 6
 a 0
 a 4
 E i lần lượt là 0, 1, 2. Cộng lại được 3.
-? Biểu thức nào lấy từ cuối cùng của xâu s?
+? Câu 2. Lấy từ cuối cùng của s bằng lệnh nào? {ve-32-cuoi}
 a s.split()[-1]
 a s[-1]
 a s.find(-1)
 a s.join()
-E s[-1] chỉ lấy một kí tự cuối. Phải tách thành các từ trước.
-? Hàm nào viết đúng?
+E s[-1] chỉ lấy một kí tự cuối.
+? Câu 3. Hàm nào viết đúng? {ve-32-q3}
 a def f(x): return x + 1
 a def f(x) return x + 1
 a function f(x): x + 1
 a f(x) = x + 1
 E Cần có def, dấu hai chấm và return.
-? A = [1, 2, 3]. Sau A.append(4) và del A[0], A là gì?
+? Câu 4. Cuối cùng A là gì? {ve-32-A}
 a [2, 3, 4]
 a [1, 2, 3, 4]
 a [1, 2, 3]
 a [2, 3]
-E Thêm 4 vào cuối được [1, 2, 3, 4], rồi xoá phần tử đầu tiên.
-?? Ôn nhanh: đúng hay sai?
-d input() luôn trả về chữ.
-s range(1, 5) có số 5.
-d Biến tạo trong hàm không dùng được ở ngoài.
-s "a b".split() cho kết quả "ab".
-E range(1, 5) gồm 1, 2, 3, 4. split() cho danh sách ['a', 'b'].
-== [Vận dụng] Bao nhiêu ngày thì đủ vắc xin? {vaccine}
-> Cần 200 liều, kho có 50. Mỗi ngày xưởng A làm 20 liều, xưởng B làm 35 liều.
+E Thêm 4 vào cuối, rồi xoá phần tử đầu tiên.
+?? Câu 5. Đúng hay sai?
+d [ve-32-input] input() luôn trả về chữ.
+s [ve-32-15] range(1, 5) có số 5.
+d [ve-28-mat] Biến trong hàm không dùng được ở ngoài.
+s [ve-32-ab] "a b".split() cho kết quả "ab".
+E range(1, 5) gồm 1, 2, 3, 4. split() cho một danh sách.
+=== Vận dụng|5|
+== Bao nhiêu ngày thì đủ vắc xin? {ve-32-vx}
 ```
 can, co = 200, 50
 a, b = 20, 35
@@ -2185,13 +2935,23 @@ while co < can:
     print("Hết ngày", ngay, "có", co, "liều")
 print("Đủ sau", ngay, "ngày")
 ```
-== [Vận dụng] Dự án nhỏ của nhóm em {rocketman}
-> Chọn một ý tưởng, chia việc, mỗi bạn viết ít nhất một hàm.
-* [quote] Đố vui :: Lưu câu hỏi vào danh sách, chấm điểm người chơi.
-* [money] Sổ thu chi :: Nhập khoản thu, khoản chi, in số tiền còn lại.
-* [chart] Thống kê điểm :: Nhập điểm cả tổ, in trung bình và cao nhất.
-* [key] Kiểm tra mật khẩu :: Đủ 8 kí tự, có chữ hoa và chữ số thì đạt.
-: 20
-R Biết số lần lặp thì for, chưa biết thì while.
-R Nhiều dữ liệu thì dùng danh sách, nhiều lần làm lại thì viết hàm.
-R Viết xong luôn thử vài trường hợp.
+% Cần 200 liều, kho có 50. Mỗi ngày xưởng A làm 20 liều, xưởng B làm 35 liều.
+== Dự án nhỏ của nhóm em
+* [ve-32-p1] Đố vui
+* [ve-32-p2] Sổ thu chi
+* [ve-32-p3] Thống kê điểm
+* [ve-32-p4] Kiểm tra mật khẩu
+% Chọn một ý tưởng, chia việc, mỗi bạn viết ít nhất một hàm.
+% Đố vui: Lưu câu hỏi vào danh sách, chấm điểm người chơi.
+% Sổ thu chi: Nhập khoản thu, khoản chi, in số tiền còn lại.
+% Thống kê điểm: Nhập điểm cả tổ, in trung bình và cao nhất.
+% Kiểm tra mật khẩu: Đủ 8 kí tự, có chữ hoa và chữ số thì đạt.
+== Việc về nhà
+* [ve-32-v1] Hoàn thành dự án nhóm
+* [ve-32-ham] Mỗi bạn viết một hàm
+* [ve-doc-33] Đọc trước Bài 33
+% Bài 33 là Nghề thiết kế đồ hoạ máy tính.
+R [ve-32-lap] Biết số lần: for. Chưa biết: while
+R [ve-32-ds] Nhiều dữ liệu: danh sách
+R [ve-32-ham] Làm nhiều lần: viết hàm
+R [ve-30-b4] Viết xong luôn thử lại

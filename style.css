@@ -261,4 +261,14 @@ figcaption{font-size:1.12em;text-align:center}.imgs .ip{position:static}
 .don:is(.k-cover,.k-sec){grid-template-columns:minmax(0,1fr) 738px}.don:is(.k-cover,.k-sec) .art{grid-area:1/2;margin:0;align-self:end;height:600px;padding:0}.don:is(.k-cover,.k-sec) .art .pic{width:738px;height:600px;flex:none}
 .don.k-sec .cv{grid-area:1/1;padding:62px 0 0 64px;z-index:1}.don.k-sec h1{font-size:3.9em;line-height:1.14;color:var(--deep)}.don.k-sec .hook{font-size:1.5em;margin-top:.6em}.phut{font-size:1.6em;font-weight:600;margin-top:.7em;width:max-content}
 .don.k-cover .cv{grid-area:1/1;z-index:1;padding-right:0}.don.k-cover .cd{color:var(--mut)}.don .no{background:none;border:0;box-shadow:none;padding:0;margin-bottom:.4em;border-radius:0}.don .no p{font-size:1.7em;font-weight:700;color:var(--deep)}.don.k-cover h1{font-size:3.4em}
+/* mã Python: nền sáng, từ khoá xanh đậm; tranh và màn hình nằm cột bên phải */
+.don .src{background:#f5f8fd;border:2px solid var(--vien);box-shadow:none;border-radius:14px}.don .src pre{color:var(--ink);padding:.7em 0}.don .src pre div::before,.don .src textarea::placeholder{color:#7a879d}.don .src textarea{caret-color:var(--ink)}
+.don .src .k{color:var(--deep);font-weight:700}.don .src .s{color:#9a3f1c}.don .src .f,.don .src .d{color:var(--ink)}.don .src .q{color:#5b6475}
+.don .src pre div.now{background:var(--px);color:var(--ink)}.don .src pre div.bad{background:#fbdfd9;color:#8f2214}
+.don .io>div{border:2px solid var(--vien);box-shadow:none;border-radius:14px}.don .io h3{font-size:.85em}.don .vars span b{background:var(--px)}
+.don.coma .pn{padding-right:500px;max-height:190px}.don.coma .pn .pic{right:64px;top:92px;width:400px;height:300px}.don.coma .bd{position:static;padding:20px 500px 58px 64px;justify-content:flex-start}
+.don.coma .code,.don.coma .code.wide{display:flex}.don.coma :is(.bd>:not(.code),.code>:not(.io)){position:relative}.don.coma .code .io{display:contents}.don.coma.m-thumb :is(.row,.io>div:not(.scr)){display:none}.don.coma .io>div{position:relative;font-size:calc(20px*min(var(--k),1.15))}.don.coma .io>.scr{font-size:calc(20px*var(--ki,1));position:absolute;right:64px;top:408px;width:400px;height:254px}
+/* mã sai và mã đúng: tranh nhỏ ở góc phải */
+.don.cohinh:not(.coma) .pn{min-height:252px;padding-right:300px}.don.cohinh:not(.coma) .pn .pic{right:64px;top:84px;width:212px;height:159px}.don.cohinh:not(.coma) .bd{justify-content:flex-start}.don .half h3{font-size:1.25em;font-weight:700}
+.don .node p{font-size:calc(1.4em*var(--n,1))}
 .don .btn{border-radius:8px}
