@@ -1,12 +1,14 @@
 /* var(--L,màu sáng) var(--D,màu tối): đúng một trong hai có hiệu lực.
    Giao diện theo nền sáng tối của máy; slide (.s) có nền riêng do người soạn chọn, để trang và tệp PowerPoint giống nhau.
    Mỗi bộ màu có: --c màu chính, --px màu nhấn, --ia màu thứ ba, --soft màu nhạt, --deep màu chữ nhấn. Chữ trên ba màu đầu luôn là --on, chữ trên khối mực --muc là trắng hoặc --px. */
-:root{color-scheme:light dark;--L:initial;--D: ;--fh:Lexend,"Be Vietnam Pro",system-ui,sans-serif;--fb:"Be Vietnam Pro",system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,Consolas,monospace}
+:root{color-scheme:light dark;--L:initial;--D: ;--fb:"Be Vietnam Pro",system-ui,sans-serif;--fh:var(--fb);--fm:"JetBrains Mono",ui-monospace,Consolas,monospace}
 @media(prefers-color-scheme:dark){:root{--L: ;--D:initial}}
 :root[data-theme=light],.s{color-scheme:light;--L:initial;--D: }
 :root[data-theme=dark],.s.dk.f-l{color-scheme:dark;--L: ;--D:initial}
-:root,.s{--on:#1c1530;--bg:var(--L,#f4f3fa) var(--D,#17122b);--ink:var(--L,#1c1530) var(--D,#f4f3fa);--mut:var(--L,#5d566f) var(--D,#b9b2cf);--card:var(--L,#fff) var(--D,#251e41);--line:var(--L,#dcd8ea) var(--D,#3d3560);--muc:var(--L,#1c1530) var(--D,#392e63);--vien:var(--L,#1c1530) var(--D,#0a0716);--ok:var(--L,#0a7a43) var(--D,#4fd890);--no:var(--L,#c22318) var(--D,#ff8a7d)}
-:root,.tim{--c:#cdbbff;--px:#d9f25c;--ia:#ff6b47;--soft:var(--L,#e9e1ff) var(--D,#322858);--deep:var(--L,#4527b8) var(--D,#d3c4ff)}
+:root{--on:#1d2433;--bg:var(--L,#fff) var(--D,#141821);--ink:var(--L,#1d2433) var(--D,#eef2f9);--mut:var(--L,#5b6475) var(--D,#aab4c6);--card:var(--L,#f5f7fb) var(--D,#1d2330);--line:var(--L,#d5dbe6) var(--D,#353f52);--muc:var(--L,#1b4f9c) var(--D,#2c62b5);--vien:var(--L,#c3cbd9) var(--D,#414c61);--ok:var(--L,#0a7a43) var(--D,#4fd890);--no:var(--L,#c22318) var(--D,#ff8a7d);--c:#cfdff7;--px:#fff;--ia:#e3e7ee;--soft:var(--L,#eaf1fc) var(--D,#23324e);--deep:var(--L,#1b4f9c) var(--D,#a9c8ff)}
+/* tám bộ màu dưới đây chỉ dành cho slide kiểu cũ (bài giáo viên đã lưu trước khi có kiểu .don) */
+.s{--fh:Lexend,"Be Vietnam Pro",system-ui,sans-serif;--on:#1c1530;--bg:var(--L,#f4f3fa) var(--D,#17122b);--ink:var(--L,#1c1530) var(--D,#f4f3fa);--mut:var(--L,#5d566f) var(--D,#b9b2cf);--card:var(--L,#fff) var(--D,#251e41);--line:var(--L,#dcd8ea) var(--D,#3d3560);--muc:var(--L,#1c1530) var(--D,#392e63);--vien:var(--L,#1c1530) var(--D,#0a0716);--ok:var(--L,#0a7a43) var(--D,#4fd890);--no:var(--L,#c22318) var(--D,#ff8a7d)}
+.tim{--c:#cdbbff;--px:#d9f25c;--ia:#ff6b47;--soft:var(--L,#e9e1ff) var(--D,#322858);--deep:var(--L,#4527b8) var(--D,#d3c4ff)}
 .xanh{--c:#a8cbff;--px:#ffe45c;--ia:#ff8a5c;--soft:var(--L,#ddeaff) var(--D,#1f3158);--deep:var(--L,#1b4bb8) var(--D,#b3d0ff)}
 .ngoc{--c:#9fe5d6;--px:#ffd95a;--ia:#ff8585;--soft:var(--L,#d8f5ee) var(--D,#173f3a);--deep:var(--L,#0b6355) var(--D,#a5eadb)}
 .hong{--c:#ffb8d2;--px:#d9f25c;--ia:#ab9dff;--soft:var(--L,#ffe4ee) var(--D,#4a2036);--deep:var(--L,#a3174f) var(--D,#ffc2d8)}
@@ -180,7 +182,7 @@ figcaption{font-size:1.12em;text-align:center}.imgs .ip{position:static}
 .opt>b{font:700 1.5em/1.3 var(--fh);min-width:1.3em;color:var(--deep)}
 .m-edit .opt.key,.m-ghost .opt.key,.opt.right{background:var(--px)}
 .m-edit .opt>b{cursor:pointer}
-:is(.m-edit,.m-ghost) .opt.key::after,.opt.right::after{content:"";position:absolute;right:16px;top:16px;width:40px;height:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%231c1530'/%3E%3Cpath d='M7 12.500l3.300 3.300 6.700-7' fill='none' stroke='%23fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+:is(.m-edit,.m-ghost) .opt.key::after,.opt.right::after{content:"";position:absolute;right:16px;top:.8em;width:2em;height:2em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%231c1530'/%3E%3Cpath d='M7 12.500l3.300 3.300 6.700-7' fill='none' stroke='%23fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .ex{position:relative;background:#1c1530;color:#fff;border-radius:1em;padding:.8em 1.4em}.ex p{font-size:1.2em;line-height:1.45}.ex b{color:var(--px)}
 .tf{position:relative;list-style:none;padding:0;display:grid;gap:.75em;grid-auto-rows:minmax(min-content,1fr);max-height:24em}
 .tf li{background:#fff;color:#1c1530;border-radius:1em;padding:.6em 1.3em;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2em;align-items:center}
@@ -220,7 +222,7 @@ figcaption{font-size:1.12em;text-align:center}.imgs .ip{position:static}
 .phan{position:absolute;left:64px;right:64px;top:0;height:62px;display:flex;gap:44px;font-size:17px;line-height:62px;font-weight:500;color:var(--mut);white-space:nowrap}
 .phan a{cursor:pointer}.phan .on{color:var(--deep);font-weight:700;box-shadow:inset 0 -4px 0 var(--deep)}
 .don .ft{left:64px;right:64px;top:682px;color:var(--mut);font-weight:500;justify-content:flex-end}.don .ft b{font-weight:600}
-.don .pn{padding:92px 64px 0;max-height:300px;gap:.35em}.don .pn h2{font-size:2.3em;line-height:1.2}.don .pn .lead{font-size:1.25em;color:var(--mut)}
+.don .pn{padding:92px 64px 0;max-height:300px;gap:.35em}.don .pn h2{font-size:2.3em;line-height:1.2}.don .pn .lead{font-size:1.25em;color:var(--mut)}.don .pn>.lead:empty{display:none}.don .pn:focus-within>.lead:empty{display:block;position:absolute;left:64px;top:var(--dn,9em);z-index:2}.don:has(.pn>.lead:not(:empty)) .cards.n2 .ip{width:76%!important;align-self:center}
 .don .bd{padding:22px 64px 58px;gap:1.1em;justify-content:center}
 .don :is(.note,.big,.opt,.ex,.time,.demo),.don .tf li{border:2px solid var(--vien);box-shadow:none;border-radius:14px}
 .don :is(.cards,.vs,.flow)>div{border:0;box-shadow:none;border-radius:0;background:none;color:var(--ink);padding:0;min-height:0}
@@ -246,9 +248,9 @@ figcaption{font-size:1.12em;text-align:center}.imgs .ip{position:static}
 .don .big.da{background:var(--deep);color:#fff;border:0;padding:.8em 1.2em}.don .big.da p{font-size:1.75em;font-weight:700}.don .big.da b{color:#fff}
 .don .time{padding:.55em 1em}
 /* câu hỏi */
-.don:is(.k-quiz,.k-tf){padding:92px 64px 58px;gap:1.3em;grid-template-rows:auto auto auto;align-content:start}.don .ask h2{text-wrap:pretty;font-size:2.3em;line-height:1.2}.don .ask:has(.pic>*){min-height:0;padding-right:0}
+.don:is(.k-quiz,.k-tf){padding:92px 64px 58px;gap:1.3em;grid-template-rows:auto auto auto;align-content:start}.don .ask h2{text-wrap:pretty;font-size:2.3em;line-height:1.2}.don .ask:has(.pic>*){min-height:0;padding-right:0}.don.m-edit .ask .pic:empty{width:3.2em;height:2.5em;top:0}
 .don .quiz{height:auto;max-height:none;gap:.9em;grid-auto-rows:minmax(6.2em,auto)}.don .opt{padding:.7em 72px .7em 1.3em}.don .opt p,.don .opt>b{font-size:1.6em;line-height:1.35}.don .opt>b{min-width:1em}
-.don .opt.right,.don.m-edit .opt.key,.don.m-ghost .opt.key{background:var(--px);border-color:var(--deep)}.don .opt.wrong{background:var(--ia)}.don .opt.key::after,.don .opt.right::after{top:calc(50% - 20px)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%231b4f9c'/%3E%3Cpath d='M7 12.500l3.300 3.300 6.700-7' fill='none' stroke='%23fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important}
+.don .opt.right,.don.m-edit .opt.key,.don.m-ghost .opt.key{background:var(--px);border-color:var(--deep)}.don .opt.wrong{background:var(--ia)}.don .opt.key::after,.don .opt.right::after{top:calc(50% - 1em)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%231b4f9c'/%3E%3Cpath d='M7 12.500l3.300 3.300 6.700-7' fill='none' stroke='%23fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important}
 .don .ex{background:var(--soft);color:var(--ink);border:0;padding:.75em 1.1em}.don .ex p{font-size:1.4em;font-weight:500}.don .ex b{color:var(--deep)}
 /* câu hỏi có một tranh lớn */
 .don.kem .ask{position:static}.don.kem .ask h2{position:relative;margin-right:682px}.don.kem .ask .pic:not(:empty){left:auto;right:64px;top:100px;width:650px;height:528px}.don.kem .quiz{grid-template-columns:minmax(0,1fr);margin-right:682px;grid-auto-rows:minmax(3.7em,auto);gap:.7em}.don.kem .ex{margin-right:682px}.don.kem .ex p{font-size:1.3em}
@@ -259,7 +261,7 @@ figcaption{font-size:1.12em;text-align:center}.imgs .ip{position:static}
 .don .tf{max-height:none;gap:.65em;grid-auto-rows:auto}.don .tf li{padding:.4em 1em .4em .4em}.don .tf li:has(>.ip){grid-template-columns:auto minmax(0,1fr) auto}.don .tf li>.ip{width:6.3em;aspect-ratio:4/3;border-radius:9px;background:var(--soft)}.don .tf li>.ip .px{width:100%;height:100%}.don .tf p{font-size:1.5em}.don .tf li:not(:has(>.ip)){padding:.75em 1.2em}.don .ds button{background:#fff;border:1.5px solid var(--vien);font-size:1.15em}
 /* bìa và slide mở phần: nền xanh nhạt liền với tranh, tranh sát mép dưới */
 .don:is(.k-cover,.k-sec){grid-template-columns:minmax(0,1fr) 738px}.don:is(.k-cover,.k-sec) .art{grid-area:1/2;margin:0;align-self:end;height:600px;padding:0}.don:is(.k-cover,.k-sec) .art .pic{width:738px;height:600px;flex:none}
-.don.k-sec .cv{grid-area:1/1;padding:62px 0 0 64px;z-index:1}.don.k-sec h1{font-size:3.9em;line-height:1.14;color:var(--deep)}.don.k-sec .hook{font-size:1.5em;margin-top:.6em}.phut{font-size:1.6em;font-weight:600;margin-top:.7em;width:max-content}
+.don.k-sec .cv{grid-area:1/1;padding:62px 0 0 64px;z-index:1}.don.k-sec h1{font-size:3.9em;line-height:1.14;color:var(--deep)}.don.k-sec .hook{font-size:1.5em;margin-top:.6em}.phut{font-size:1.6em;font-weight:600;margin-top:.7em;width:max-content}.phut .btn{background:#fff;min-width:2.3em}
 .don.k-cover .cv{grid-area:1/1;z-index:1;padding-right:0}.don.k-cover .cd{color:var(--mut)}.don .no{background:none;border:0;box-shadow:none;padding:0;margin-bottom:.4em;border-radius:0}.don .no p{font-size:1.7em;font-weight:700;color:var(--deep)}.don.k-cover h1{font-size:3.4em}
 /* mã Python: nền sáng, từ khoá xanh đậm; tranh và màn hình nằm cột bên phải */
 .don .src{background:#f5f8fd;border:2px solid var(--vien);box-shadow:none;border-radius:14px}.don .src pre{color:var(--ink);padding:.7em 0}.don .src pre div::before,.don .src textarea::placeholder{color:#7a879d}.don .src textarea{caret-color:var(--ink)}
