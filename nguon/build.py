@@ -1,5 +1,5 @@
-"""Đọc noi-dung/*.txt, chạy thật các đoạn Python để ghi vết, sinh data.js của trang web và hai bản gộp thành một tệp: ban-mot-tep/index.html, ban-claude/index.html."""
-import sys, re, json, random, pathlib, zipfile, base64, html
+"""Đọc noi-dung/*.txt, chạy thật các đoạn Python để ghi vết, sinh data.js của trang web. Thêm chữ mot-tep sau lệnh thì dựng cả hai bản gộp: ban-mot-tep/index.html để bấm đúp là mở, ban-claude/ để đưa lên claude.ai."""
+import sys, re, json, random, pathlib, zipfile, base64, html, io, shutil
 R = pathlib.Path(__file__).parent
 ANH = {f.stem: f for f in sorted((R.parent / "hinh").glob("*.webp"))}  # hình minh hoạ: tên hình là tên tệp
 TOPICS = [  # tên chủ đề, bộ màu trong style.css
@@ -133,12 +133,30 @@ def ti(f):  # rộng chia cao của một tệp webp có nền trong
     assert b[12:16] == b"VP8X", f; return round((int.from_bytes(b[24:27], "little") + 1) / (int.from_bytes(b[27:30], "little") + 1), 3)
 data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "ve": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("ve-")}, "ten": TEN, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
 (site / "data.js").write_text(data, "utf8")
+print(len(lessons), "bài,", sum(len(l["s"]) + 3 for l in lessons), "slide,", nq, "câu hỏi")
+
+# ---- Phần còn lại chỉ chạy khi gọi "python3 nguon/build.py mot-tep": cả trang nằm trong một tệp HTML. Cần cài Pillow và numpy. ----
+if "mot-tep" not in sys.argv: sys.exit()
+from concurrent.futures import ThreadPoolExecutor
+from PIL import Image
+import numpy as np
+GOC = [bytes.fromhex(x) + b"\xff" for x in "1d2433 1b4f9c cfdff7 eaf1fc ffffff e0533d 8fa3c4 ffd257 ffdcc2 4caf6a".split()] + [bytes(4)]  # các màu của thu-vien.js và nền trong
+def nhe(f):  # tranh ve-*: thu nhỏ rồi đưa về ít màu, cả nghìn tranh gộp lại vẫn dưới 16 MB mà nét không nhoè, tệp PowerPoint cũng nhẹ
+    if not f.stem.startswith("ve-"): return f.read_bytes()
+    i = Image.open(f).convert("RGBA"); w = 480 if i.width <= 800 else 800
+    a = np.array(i.resize((w, round(w * i.height / i.width)), Image.LANCZOS)); a[..., 3] = (a[..., 3].astype(int) + 25) // 51 * 51; a[a[..., 3] == 0] = 0
+    mau, vi_tri, dem = np.unique(a.reshape(-1, 4).view(np.uint32).reshape(-1), return_inverse=True, return_counts=True)
+    goc = np.frombuffer(b"".join(GOC), np.uint32); goc = goc[np.isin(goc, mau[dem > 40])]  # màu gốc nào có trong tranh thì giữ đúng
+    chon = np.unique(np.concatenate([goc, mau[np.argsort(-dem)[:14]]]))
+    A, B = (x.view(np.uint8).reshape(-1, 4).astype(np.int32) for x in (mau, chon)); gan = ((A ** 2).sum(1)[:, None] + (B ** 2).sum(1)[None] - 2 * A @ B.T).argmin(1)
+    b = io.BytesIO(); Image.fromarray(chon[gan][vi_tri].view(np.uint8).reshape(a.shape), "RGBA").save(b, "WEBP", lossless=True, quality=60, method=4); return b.getvalue()
+with ThreadPoolExecutor() as P: NHE = dict(zip(ANH, P.map(nhe, ANH.values())))
 h = (site / "index.html").read_text("utf8")
 for css in ["style.css", "app.css"]:
     h = h.replace(f'<link rel="stylesheet" href="{css}">', "<style>\n" + (site / css).read_text("utf8") + "</style>")
 for js in JS:
     t = (site / js).read_text("utf8"); assert "</script" not in t.lower(), js
-    if js == "data.js": t += "DATA.anh=" + json.dumps({k: "data:image/webp;base64," + base64.b64encode(f.read_bytes()).decode() for k, f in ANH.items()}) + ";\n"  # bản một tệp mang theo mọi hình
+    if js == "data.js": t += "DATA.anh=" + json.dumps({k: "data:image/webp;base64," + base64.b64encode(x).decode() for k, x in NHE.items()}) + ";\n"  # bản một tệp mang theo mọi hình
     h = h.replace(f'<script src="{js}"></script>', "<script>\n" + t + "</script>")
 assert 'href="app.css"' not in h and '<script src="' not in h
 
@@ -150,10 +168,6 @@ MA = set("__init__ aliases ascii charmap cp437 cp1252 cp1258 idna latin_1 mbcs p
 with zipfile.ZipFile(R / "py/python_stdlib.zip") as z:
     m = [[i.filename, z.read(i).decode("utf8")] for i in z.infolist() if not i.is_dir() and i.filename.split("/")[0] not in BO and not (i.filename.startswith("encodings/") and i.filename[10:-3] not in MA)]
 (site / "py/stdlib.json").write_text("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in m) + "\n]\n", "utf8")
-# Tệp đính kèm trên claude.ai không nhận .wasm: viết nó thành JSON, mỗi dòng 3/4 MB dạng base64
-w = (site / "py/pyodide.asm.wasm").read_bytes(); K = 3 << 18
-(R / "py/wasm.json").write_text("[\n" + ",\n".join(json.dumps(base64.b64encode(w[i:i + K]).decode()) for i in range(0, len(w), K)) + "\n]\n", "utf8")
-
 WEB = re.search(r'og:url" content="([^"]+)"', h)[1]  # địa chỉ trang web, ghi trong index.html
 def bo(x, ten): y = re.sub(rf"<!--{ten}-->.*?<!--/{ten}-->\n?", "", x, flags=re.S); assert y != x, ten; return y  # bỏ phần chỉ dành cho một bản
 def mot_tep(thu_muc, goi, claude=False):  # goi: tệp của Pyodide lấy ở đâu, xem GOI trong python.js
@@ -163,6 +177,10 @@ def mot_tep(thu_muc, goi, claude=False):  # goi: tệp của Pyodide lấy ở �
     (site / thu_muc).mkdir(exist_ok=True); (site / thu_muc / "index.html").write_text(x, "utf8")
 CO = {t: (site / "py" / t).stat().st_size for t in ["pyodide.js", "pyodide.asm.js", "pyodide.asm.wasm", "pyodide-lock.json"]} | {"python_stdlib.zip": (R / "py/python_stdlib.zip").stat().st_size}
 mot_tep("ban-mot-tep", {t: [f"https://cdn.jsdelivr.net/npm/pyodide@0.27.7/{t}", n] for t, n in CO.items()})  # mở thẳng từ máy hay đặt lên trang riêng
-if (R / "py/dinh-kem.json").exists():  # địa chỉ tệp đính kèm sau khi đã đưa lên claude.ai
-    mot_tep("ban-claude", json.loads((R / "py/dinh-kem.json").read_text("utf8")), True)
-print(len(lessons), "bài,", sum(len(l["s"]) + 3 for l in lessons), "slide,", nq, "câu hỏi,", len(h) // 1024, "KB")
+# Bản trên claude.ai: Pyodide nằm cạnh trang. Nơi đó không nhận .wasm nên viết nó thành JSON, mỗi dòng 3/4 MB dạng base64.
+P2 = site / "ban-claude/py"; P2.mkdir(parents=True, exist_ok=True)
+for t in ["pyodide.js", "pyodide.asm.js", "pyodide-lock.json", "stdlib.json"]: shutil.copy(site / "py" / t, P2 / t)
+w = (site / "py/pyodide.asm.wasm").read_bytes(); K = 3 << 18
+(P2 / "wasm.json").write_text("[\n" + ",\n".join(json.dumps(base64.b64encode(w[i:i + K]).decode()) for i in range(0, len(w), K)) + "\n]\n", "utf8")
+mot_tep("ban-claude", {t: [f"py/{n}", (P2 / n).stat().st_size] for t, n in {"pyodide.js": "pyodide.js", "pyodide.asm.js": "pyodide.asm.js", "pyodide.asm.wasm": "wasm.json", "python_stdlib.zip": "stdlib.json", "pyodide-lock.json": "pyodide-lock.json"}.items()}, True)
+print("một tệp:", len(h) // 1024, "KB")

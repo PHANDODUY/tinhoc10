@@ -176,7 +176,7 @@ const Pptx = (() => {
   /* ---- Đi qua slide, gom thành các hình; bước hiện dần nằm trong T.seq ---- */
   async function khoi(T, e, out) {
     const name = e.dataset?.bx, step = e.classList?.contains("st");
-    if (!e.offsetWidth && !(e instanceof SVGElement)) return;
+    if (!e.offsetWidth && !(e instanceof SVGElement) && getComputedStyle(e).display !== "contents") return;
     const con = async (kids) => { const a = []; for (const k of kids) await khoi(T, k, a); return a; };
     const day = o => { if (!o) return; out.push(o); if (e.matches(".da")) T.seq.push([o.id]); }; // chỉ lời giải và đáp án đợi bấm mới hiện
     if (e.nodeName === "svg") { if (e.classList.contains("px")) out.push(await ve(T, e)); return; }

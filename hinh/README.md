@@ -1,12 +1,12 @@
 # Hình minh hoạ
 
-356 hình, mỗi hình một tệp `.webp` nền trong. Tên tệp là tên dùng trong nội dung bài và trong ô chọn hình của trang.
+1933 hình, mỗi hình một tệp `.webp` nền trong. Tên tệp là tên dùng trong nội dung bài và trong ô chọn hình của trang.
 
 | Nhóm | Nguồn | Giấy phép |
 | --- | --- | --- |
 | 16 nhân vật, tên bắt đầu bằng `nv-` | Open Peeps của Pablo Stanley, https://www.openpeeps.com | CC0 |
 | 29 ô vuông màu có nét trắng: `chip`, `tablet`, `server`, `nodes`, `branch`, `layers`, `align`, `grid`, `code`, `toggle`, `shapes`, `curve`, `rect`, `oval`, `lang`, `crop`, `scan`, `qr`, `math`, `sort`, `terminal`, `table`, `wave`, `but`, `blend`, `combine`, `contrast`, `stamp`, `hash` | Nét vẽ của bộ Lucide, https://lucide.dev, đặt lên nền màu do trang này vẽ | ISC, một phần MIT |
-| 67 tranh nét mực và xanh, tên bắt đầu bằng `ve-` | Vẽ riêng cho trang này bằng `nguon/ve/ve.js`, người trong tranh lấy từ Open Peeps | CC0 cho phần người |
+| 1644 tranh nét mực và xanh, tên bắt đầu bằng `ve-` | Vẽ riêng cho trang này bằng `nguon/ve/ve.js`, người trong tranh lấy từ Open Peeps | CC0 cho phần người |
 | 244 hình 3D còn lại | Fluent Emoji của Microsoft, https://github.com/microsoft/fluentui-emoji | MIT |
 
 `down` là hình `up` của Fluent Emoji lật ngược.

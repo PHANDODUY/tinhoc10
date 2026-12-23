@@ -170,7 +170,7 @@ function fit(el) {
   if (!el || !el.offsetWidth) return; const z = parseFloat(el.style.getPropertyValue("--z")) || 1, bd = $(".bd", el), pn = $(".pn", el), cd = $(".code", el); let ok = true;
   if (pn) ok = !!vua(pn, "--kp", .5, 1, () => lot(pn));
   if (bd && cd && el.matches(".coma")) { // mã bên trái, tranh và màn hình bên phải: mỗi bên một cỡ chữ
-    const k = vua(bd, "--k", .5, 1.6 * z, () => lot(bd) || tran($("pre", cd))); ok = !!k && !!vua(bd, "--ki", .5, 1.25 * z, () => tran($(".scr", cd))) && ok;
+    const k = vua(bd, "--k", .5, 1.6 * z, () => lot(bd) || tran($("pre", cd))); ok = !!k && !!vua(bd, "--ki", .5, 1.25 * z, () => tran($(".scr", cd)) || lot($(".scr", cd))) && ok;
   } else if (bd && cd) { // mã: thử cỡ chữ từ lớn xuống, ô kết quả nằm dưới hoặc nằm bên phải, lấy cỡ lớn nhất còn vừa
     const pre = $("pre", cd), many = [true, false]; let best = 0, wide = many[0];
     for (const w of many) { cd.classList.toggle("wide", w); const k = vua(bd, "--k", .5, 1.3 * z, () => lot(bd) || tran(pre, ...$$(".io>div", cd))); if (k > best + .05) { best = k; wide = w; } }
