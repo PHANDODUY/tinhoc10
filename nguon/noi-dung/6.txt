@@ -1,181 +1,319 @@
-# 33|Nghề thiết kế đồ hoạ máy tính|palette|nv-vay+artist+palette+laptop+tshirt|Vỏ hộp sữa, logo, ứng dụng em dùng hôm nay do ai vẽ ra?
-G Biết người thiết kế đồ hoạ làm gì
-G Biết nghề này cần kiến thức, kĩ năng nào
-G Biết học ở đâu, làm ở đâu
-== [Khởi động] Nhìn quanh lớp học {eye}
-! Trong hai phút, tìm năm thứ quanh em có bàn tay của người thiết kế.
+# 33|Nghề thiết kế đồ hoạ máy tính|palette|ve-33-bia|Vỏ hộp sữa, logo, ứng dụng em dùng hôm nay do ai vẽ ra?
+G [ve-33-logo] Biết người thiết kế làm gì
+G [ve-33-matdep] Biết nghề cần kĩ năng nào
+G [ve-33-truong] Biết học ở đâu, làm ở đâu
+=== Kiểm tra bài cũ|5|
+? Câu 1. Cuối cùng s bằng bao nhiêu? {ve-32-s}
+a 3
+a 6
+a 0
+a 4
+E 0 + 1 + 2 = 3.
+? Câu 2. Lấy từ cuối cùng của s bằng lệnh nào? {ve-32-cuoi}
+a s.split()[-1]
+a s[-1]
+a s.find(-1)
+a s.join()
+E Tách thành các từ trước, rồi lấy phần tử cuối.
+? Câu 3. Chưa biết trước số lần lặp thì dùng gì? {ve-32-mk-to}
+a while
+a for
+a if
+a def
+E Hỏi mật khẩu đến khi đúng thì dùng while.
+=== Khởi động|5|
+== Nhìn quanh lớp học {ve-33-lop}
+! Tìm năm thứ có bàn tay của người thiết kế.
 : 2
 % Gợi ý: bìa sách, nhãn chai nước, logo trên áo, áp phích, giao diện điện thoại, bao bì bánh kẹo.
-== Người thiết kế đồ hoạ làm gì?
-> Họ dùng **hình, màu và chữ** để nói với người xem một điều gì đó.
-* [star] Thương hiệu :: Vẽ logo, chọn bộ màu, làm bao bì.
-* [horn] Quảng cáo :: Áp phích, ảnh bìa, video ngắn.
-* [phone] Giao diện :: Trang web, ứng dụng điện thoại.
-* [book] Xuất bản :: Bìa sách, tạp chí, tranh thông tin.
-== Thiết kế đẹp mang lại điều gì?
-* [medal] Hình ảnh chuyên nghiệp :: Logo, danh thiếp, trang mạng xã hội cùng một phong cách.
-* [starface] Người xem thích thú :: Nhìn là muốn dừng lại đọc tiếp.
-* [chart] Bán được hàng :: Bao bì, quảng cáo bắt mắt giúp khách nhớ lâu.
-* [flag] Truyền được thông điệp :: Áp phích phòng dịch, an toàn giao thông ai xem cũng hiểu.
-== Bốn mẹo để thiết kế nào cũng dễ nhìn
-* [contrast] Tương phản :: Chữ đậm trên nền nhạt. Tiêu đề to hơn hẳn phần còn lại.
-* [align] Thẳng hàng :: Các phần bám vào cùng một mép, không đặt bừa.
-* [layers] Lặp lại :: Dùng đi dùng lại vài màu, một hoặc hai kiểu chữ.
-* [magnet] Gần nhau :: Thứ liên quan thì đặt cạnh nhau, chừa khoảng trống giữa các nhóm.
-N Áp dụng thử với chính bài thuyết trình của em: sửa một slide theo bốn mẹo này.
-== Một ngày của người thiết kế {clock}
-| Lúc | Việc làm
-| 8 giờ 30 | Họp nhanh, nhận góp ý của khách về áp phích
-| 9 giờ | Phác thảo ba phương án ra giấy
-| 10 giờ 30 | Dựng phương án tốt nhất trên máy
-| 14 giờ | Chọn màu, chọn chữ, tìm ảnh có bản quyền
-| 16 giờ | Xuất tệp in và tệp đăng mạng, gửi khách duyệt
-N Lịch trên là ví dụ. Mỗi công ty, mỗi người làm tự do lại có nhịp riêng.
+=== Hình thành kiến thức|20|
+== 1. Người thiết kế làm gì?
+* [ve-33-logo] Logo, bao bì
+* [ve-33-apphich] Áp phích
+* [ve-33-giaodien] Giao diện
+* [ve-33-bia2] Bìa sách
+% Họ dùng hình, màu và chữ để nói với người xem một điều gì đó.
+% Thương hiệu: Vẽ logo, chọn bộ màu, làm bao bì.
+% Quảng cáo: Áp phích, ảnh bìa, video ngắn.
+% Giao diện: Trang web, ứng dụng điện thoại.
+% Xuất bản: Bìa sách, tạp chí, tranh thông tin.
+== Thiết kế đẹp để làm gì?
+* [ve-33-chuyen] Trông chuyên nghiệp
+* [ve-33-thich] Người xem thích
+* [ve-33-ban] Bán được hàng
+* [ve-33-thongdiep] Truyền thông điệp
+% Hình ảnh chuyên nghiệp: Logo, danh thiếp, trang mạng xã hội cùng một phong cách.
+% Người xem thích thú: Nhìn là muốn dừng lại đọc tiếp.
+% Bán được hàng: Bao bì, quảng cáo bắt mắt giúp khách nhớ lâu.
+% Truyền được thông điệp: Áp phích phòng dịch, an toàn giao thông ai xem cũng hiểu.
+== 2. Bốn mẹo cho dễ nhìn
+* [ve-33-m1] Tương phản
+* [ve-33-m2] Thẳng hàng
+* [ve-33-m3] Lặp lại
+* [ve-33-m4] Gần nhau
+% Tương phản: Chữ đậm trên nền nhạt. Tiêu đề to hơn hẳn phần còn lại.
+% Thẳng hàng: Các phần bám vào cùng một mép, không đặt bừa.
+% Lặp lại: Dùng đi dùng lại vài màu, một hoặc hai kiểu chữ.
+% Gần nhau: Thứ liên quan thì đặt cạnh nhau, chừa khoảng trống giữa các nhóm.
+% Áp dụng thử với chính bài thuyết trình của em: sửa một slide theo bốn mẹo này.
 == Một sản phẩm ra đời thế nào?
-+ [chat] Nghe yêu cầu :: Khách cần gì, cho ai xem?
-+ [pen] Phác thảo :: Vẽ nhanh nhiều ý tưởng
-+ [monitor] Dựng trên máy :: Dùng phần mềm đồ hoạ
-+ [check] Sửa và giao :: Góp ý, chỉnh, xuất tệp
-== Nghề này cần gì?
-* [palette] Mắt thẩm mĩ :: Biết phối màu, sắp xếp, chọn chữ.
-* [monitor] Phần mềm :: Inkscape, Illustrator, Photoshop, Figma.
-* [chat] Giao tiếp :: Hiểu ý khách, giải thích được ý mình.
-* [bulb] Tự học :: Công cụ đổi liên tục, có cả AI vẽ tranh.
-== Phần mềm nào dùng để làm gì?
-| Việc | Phần mềm | Miễn phí?
-| Vẽ logo, biểu tượng | Inkscape | Có
-| Vẽ logo, biểu tượng | Illustrator, CorelDRAW | Không
-| Chỉnh sửa ảnh | GIMP | Có
-| Chỉnh sửa ảnh | Photoshop | Không
-| Dàn trang sách, tạp chí | Scribus | Có
-| Dàn trang sách, tạp chí | InDesign | Không
-== [Hoạt động] Em có hợp với nghề này không?
-> Đếm xem em có mấy điều dưới đây.
-- [eye] Em hay để ý màu sắc, kiểu chữ của đồ vật xung quanh
-- [pencil] Em thích vẽ, cắt ghép, trang trí vở hoặc trang cá nhân
-- [chat] Em nghe góp ý rồi sửa lại mà không nản
-- [bulb] Em thích tự mày mò phần mềm mới
-= Từ hai điều trở lên thì rất đáng thử. Còn thiếu thì học dần được, không ai giỏi ngay từ đầu.
++ [ve-33-nghe] 1. Nghe yêu cầu
++ [ve-33-phacthao] 2. Phác thảo
++ [ve-33-dung] 3. Dựng trên máy
++ [ve-33-giao] 4. Sửa và giao
+% Nghe yêu cầu: Khách cần gì, cho ai xem?
+% Phác thảo: Vẽ nhanh nhiều ý tưởng
+% Dựng trên máy: Dùng phần mềm đồ hoạ
+% Sửa và giao: Góp ý, chỉnh, xuất tệp
+== Một ngày làm việc
+* [ve-33-hop] 8:30 họp
+* [ve-33-phacthao] 9:00 phác thảo
+* [ve-33-dung] 10:30 dựng máy
+* [ve-33-mau] 14:00 chọn màu
+* [ve-33-xuat] 16:00 xuất tệp
+% 8 giờ 30: việc làm Họp nhanh, nhận góp ý của khách về áp phích.
+% 9 giờ: việc làm Phác thảo ba phương án ra giấy.
+% 10 giờ 30: việc làm Dựng phương án tốt nhất trên máy.
+% 14 giờ: việc làm Chọn màu, chọn chữ, tìm ảnh có bản quyền.
+% 16 giờ: việc làm Xuất tệp in và tệp đăng mạng, gửi khách duyệt.
+% Lịch trên là ví dụ. Mỗi công ty, mỗi người làm tự do lại có nhịp riêng.
+== 3. Nghề này cần gì?
+* [ve-33-matdep] Mắt thẩm mĩ
+* [ve-33-phanmem] Phần mềm
+* [ve-33-giaotiep] Giao tiếp
+* [ve-33-tuhoc] Tự học
+% Mắt thẩm mĩ: Biết phối màu, sắp xếp, chọn chữ.
+% Phần mềm: Inkscape, Illustrator, Photoshop, Figma.
+% Giao tiếp: Hiểu ý khách, giải thích được ý mình.
+% Tự học: Công cụ đổi liên tục, có cả AI vẽ tranh.
+== Phần mềm miễn phí nên thử
+* [ve-33-inkscape] Vẽ logo
+* [ve-33-gimp] Sửa ảnh
+* [ve-33-scribus] Dàn trang
+% Vẽ logo, biểu tượng: phần mềm Inkscape; miễn phí? Có.
+% Vẽ logo, biểu tượng: phần mềm Illustrator, CorelDRAW; miễn phí? Không.
+% Chỉnh sửa ảnh: phần mềm GIMP; miễn phí? Có.
+% Chỉnh sửa ảnh: phần mềm Photoshop; miễn phí? Không.
+% Dàn trang sách, tạp chí: phần mềm Scribus; miễn phí? Có.
+% Dàn trang sách, tạp chí: phần mềm InDesign; miễn phí? Không.
 == Học ở đâu, làm ở đâu?
-< [cap] Ngành học :: Thiết kế đồ hoạ ;; Truyền thông đa phương tiện ;; Mĩ thuật ứng dụng
-< [bag] Nơi làm việc :: Công ty quảng cáo, truyền thông ;; Nhà xuất bản, toà soạn ;; Làm tự do tại nhà
-== Chuẩn bị từ lớp 10
-* [palette] Mĩ thuật :: Bố cục, phối màu, vẽ cơ bản.
-* [laptop] Tin học :: Bài 12 đến 15: vẽ hình và chữ bằng Inkscape.
-* [book] Ngữ văn :: Hiểu yêu cầu, viết câu quảng cáo ngắn gọn.
-* [lang] Tiếng Anh :: Xem hướng dẫn, đọc tên lệnh trong phần mềm.
-N Tìm việc và thông tin nghề: gõ từ khoá “thiết kế đồ hoạ”, “nhận diện thương hiệu”, “thiết kế giao diện” trên LinkedIn, VietnamWorks.
-? Hồ sơ sản phẩm (portfolio) dùng để làm gì?
-a Cho người khác xem mình làm được gì
+< [ve-33-truong] Ngành học :: Thiết kế đồ hoạ;;Truyền thông đa phương tiện
+< [ve-33-lamviec] Nơi làm việc :: Công ty quảng cáo;;Nhà xuất bản;;Làm tự do
+% Ngành học: Thiết kế đồ hoạ; Truyền thông đa phương tiện; Mĩ thuật ứng dụng.
+% Nơi làm việc: Công ty quảng cáo, truyền thông; Nhà xuất bản, toà soạn; Làm tự do tại nhà.
+=== Luyện tập|10|
+== Em có hợp với nghề này không?
+* [ve-33-deyi] Để ý màu, chữ
+* [ve-33-thichve] Thích vẽ, trang trí
+* [ve-33-suakhong] Góp ý thì sửa
+* [ve-33-maymo] Thích phần mềm mới
+= Có từ hai điều thì rất đáng thử
+% Đếm xem em có mấy điều dưới đây.
+% Em hay để ý màu sắc, kiểu chữ của đồ vật xung quanh
+% Em thích vẽ, cắt ghép, trang trí vở hoặc trang cá nhân
+% Em nghe góp ý rồi sửa lại mà không nản
+% Em thích tự mày mò phần mềm mới
+% Từ hai điều trở lên thì rất đáng thử. Còn thiếu thì học dần được, không ai giỏi ngay từ đầu.
+? Câu 1. Hồ sơ sản phẩm dùng để làm gì? {ve-33-hoso}
+a Cho thấy mình làm được gì
 a Lưu mật khẩu
-a Thay cho mọi loại bằng cấp
+a Thay cho mọi bằng cấp
 a Tính tiền công
 E Nhà tuyển dụng thường xem sản phẩm thật trước tiên.
-? Nên làm gì trước khi mở phần mềm thiết kế?
-a Tìm hiểu yêu cầu và phác thảo ý tưởng
+? Câu 2. Trước khi mở phần mềm, làm gì? {ve-33-batdau}
+a Hiểu yêu cầu, phác thảo
 a Chọn hiệu ứng đẹp
 a Xuất tệp PNG
 a In thử
 E Phần mềm chỉ là công cụ. Phải biết mình muốn nói gì đã.
-?? Các câu sau đúng hay sai?
-s Chỉ cần vẽ đẹp là đủ để làm nghề thiết kế.
-d Bìa sách, tờ rơi, trang web đều là sản phẩm thiết kế đồ hoạ.
-s Phải học đại học mới được làm nghề này.
-d Lấy ảnh trên mạng vào sản phẩm phải xem giấy phép sử dụng.
-E Còn cần giao tiếp, phần mềm và sáng tạo. Có thể học ở trường nghề, trung tâm rồi tích luỹ sản phẩm.
-== [Vận dụng] Bắt đầu ngay từ hôm nay
-+ [eye] Ngắm :: Lưu lại thiết kế em thích
-+ [loop] Làm lại :: Tập vẽ lại để học cách làm
-+ [image] Làm thật :: Áp phích cho lớp, cho câu lạc bộ
-+ [folder] Gom lại :: Chọn 5 đến 10 sản phẩm đẹp nhất
-R Thiết kế đồ hoạ là nói bằng hình, màu và chữ.
-R Cần thẩm mĩ, phần mềm và giao tiếp.
-R Hồ sơ sản phẩm rất quan trọng khi xin việc.
-# 34|Nghề phát triển phần mềm|laptop|nv-hoodie+coder+rocket+phone+gear|Một ứng dụng em dùng mỗi ngày cần bao nhiêu nghề khác nhau để làm ra?
-G Biết phần mềm được làm ra qua những bước nào
-G Kể được các vị trí trong nhóm làm phần mềm
-G Biết học ở đâu, làm ở đâu
-== [Khởi động] Ai làm ra trò chơi em thích? {game}
-! Một người làm hết, hay cần nhiều người? Kể những việc phải làm.
-= Cần cả nhóm: người nghĩ ý tưởng, người vẽ, người viết mã, người chơi thử tìm lỗi.
-== Phát triển phần mềm không chỉ là viết mã
-> Giống như xây nhà: có người khảo sát, người vẽ, người xây, người kiểm tra và người sửa chữa.
-< [code] Lập trình viên :: Giống **thợ xây** ;; Viết mã theo bản thiết kế ;; Tham gia thử và sửa lỗi
-< [building] Kĩ sư phần mềm :: Giống **kiến trúc sư** ;; Phân tích yêu cầu, thiết kế tổng thể ;; Có thể tổ chức, dẫn dắt nhóm
-N Kĩ sư phần mềm vẫn cần hiểu lập trình thì mới thiết kế tốt.
-== Phần mềm được làm ra thế nào?
-| Công đoạn | Làm gì | Ví dụ: ứng dụng đặt đồ ăn ở căng tin
-| Khảo sát | Hỏi người dùng cần gì | Hỏi học sinh, cô căng tin
-| Phân tích, thiết kế | Vẽ màn hình, dự kiến dữ liệu | Màn hình chọn món, giỏ hàng
-| Lập trình | Viết mã | Tính tiền, gửi đơn cho bếp
-| Kiểm thử | Tìm và sửa lỗi | Đặt 0 món thì sao?
-| Chuyển giao | Cài đặt, hướng dẫn dùng | Chỉ cô căng tin cách nhận đơn
-| Bảo trì | Sửa lỗi, thêm tính năng | Thêm mục món chay
-== Xong rồi lại bắt đầu vòng mới
-+ [chat] Nghe góp ý :: Người dùng thích gì, bực gì?
-+ [list] Chọn việc :: Việc nào cần làm trước?
-+ [code] Làm và thử :: Vài tuần một lần
-+ [rocket] Ra bản mới :: Đó là lúc ứng dụng báo “cập nhật”
-N Phát triển phần mềm là một vòng lặp, không phải làm một lần rồi thôi.
-== Ai làm việc gì trong nhóm?
-* [chat] Người phân tích :: Hỏi người dùng cần gì, viết thành yêu cầu.
-* [palette] Người thiết kế :: Làm cho ứng dụng đẹp và dễ dùng.
-* [code] Lập trình viên :: Viết mã cho ứng dụng chạy.
-* [bug] Người kiểm thử :: Thử mọi cách để tìm ra lỗi.
-* [clock] Quản lí dự án :: Chia việc và giữ đúng tiến độ.
+?? Câu 3. Đúng hay sai?
+s [ve-33-chidep] Chỉ cần vẽ đẹp là đủ.
+d [ve-33-3sp] Bìa sách, tờ rơi, trang web đều cần thiết kế.
+s [ve-33-daihoc] Phải học đại học mới làm được nghề này.
+d [ve-33-giayphep] Dùng ảnh trên mạng phải xem giấy phép.
+E Còn cần giao tiếp, phần mềm. Có thể học trường nghề, trung tâm.
+=== Vận dụng|5|
+== Chuẩn bị từ lớp 10
+* [ve-33-mithuat] Mĩ thuật
+* [ve-33-tin] Tin học, Bài 12–15
+* [ve-33-van] Ngữ văn
+* [ve-33-anh] Tiếng Anh
+% Mĩ thuật: Bố cục, phối màu, vẽ cơ bản.
+% Tin học: Bài 12 đến 15: vẽ hình và chữ bằng Inkscape.
+% Ngữ văn: Hiểu yêu cầu, viết câu quảng cáo ngắn gọn.
+% Tiếng Anh: Xem hướng dẫn, đọc tên lệnh trong phần mềm.
+% Tìm việc và thông tin nghề: gõ từ khoá “thiết kế đồ hoạ”, “nhận diện thương hiệu”, “thiết kế giao diện” trên LinkedIn, VietnamWorks.
+== Bắt đầu ngay hôm nay
++ [ve-33-ngam] 1. Ngắm
++ [ve-33-lamlai] 2. Làm lại
++ [ve-33-lamthat] 3. Làm thật
++ [ve-33-gom] 4. Gom lại
+% Ngắm: Lưu lại thiết kế em thích
+% Làm lại: Tập vẽ lại để học cách làm
+% Làm thật: Áp phích cho lớp, cho câu lạc bộ
+% Gom lại: Chọn 5 đến 10 sản phẩm đẹp nhất
+== Việc về nhà
+* [ve-33-ngam] Sưu tầm 3 thiết kế đẹp
+* [ve-33-m2] Sửa một slide theo 4 mẹo
+* [ve-doc-34] Đọc trước Bài 34
+% Bài 34 là Nghề phát triển phần mềm.
+R [ve-33-giaodien] Nói bằng hình, màu, chữ
+R [ve-33-m1] Bốn mẹo cho dễ nhìn
+R [ve-33-matdep] Thẩm mĩ, phần mềm, giao tiếp
+R [ve-33-gom] Giữ lại sản phẩm đẹp
+# 34|Nghề phát triển phần mềm|laptop|ve-34-bia|Một ứng dụng em dùng mỗi ngày cần bao nhiêu nghề để làm ra?
+G [ve-34-b3] Biết phần mềm được làm ra thế nào
+G [ve-34-nhom] Kể tên các vị trí
+G [ve-33-truong] Biết học ở đâu, làm ở đâu
+=== Kiểm tra bài cũ|5|
+? Câu 1. Hồ sơ sản phẩm dùng để làm gì? {ve-33-hoso}
+a Cho thấy mình làm được gì
+a Lưu mật khẩu
+a Thay cho mọi bằng cấp
+a Tính tiền công
+E Người tuyển dụng xem sản phẩm thật trước.
+? Câu 2. Trước khi mở phần mềm, làm gì? {ve-33-batdau}
+a Hiểu yêu cầu, phác thảo
+a Chọn hiệu ứng đẹp
+a Xuất tệp PNG
+a In thử
+E Hiểu yêu cầu trước, phần mềm chỉ là công cụ.
+? Câu 3. Đâu là “tương phản”?
+a [ve-33-m1] Chữ nổi trên nền
+a [ve-33-m2] Bám cùng một mép
+a [ve-33-m3] Dùng lại một màu
+a [ve-33-m4] Xếp theo nhóm
+E Chữ đậm trên nền nhạt, hoặc chữ trắng trên nền đậm.
+=== Khởi động|5|
+== Ai làm ra trò chơi em thích? {ve-34-game}
+! Một người làm hết được không?
+= Cần cả nhóm
+% Một người làm hết, hay cần nhiều người? Kể những việc phải làm.
+% Cần cả nhóm: người nghĩ ý tưởng, người vẽ, người viết mã, người chơi thử tìm lỗi.
+=== Hình thành kiến thức|20|
+== 1. Không chỉ là viết mã
+< [ve-34-ltv] Lập trình viên :: Giống thợ xây;;Viết mã, sửa lỗi
+< [ve-34-ks] Kĩ sư phần mềm :: Giống kiến trúc sư;;Phân tích, thiết kế
+% Giống như xây nhà: có người khảo sát, người vẽ, người xây, người kiểm tra và người sửa chữa.
+% Lập trình viên: Giống thợ xây; Viết mã theo bản thiết kế; Tham gia thử và sửa lỗi.
+% Kĩ sư phần mềm: Giống kiến trúc sư; Phân tích yêu cầu, thiết kế tổng thể; Có thể tổ chức, dẫn dắt nhóm.
+% Kĩ sư phần mềm vẫn cần hiểu lập trình thì mới thiết kế tốt.
+== 2. Làm ứng dụng đặt món căng tin
++ [ve-34-b1] 1. Khảo sát
++ [ve-34-b2] 2. Thiết kế
++ [ve-34-b3] 3. Lập trình
+% Khảo sát: làm gì Hỏi người dùng cần gì; ví dụ: ứng dụng đặt đồ ăn ở căng tin Hỏi học sinh, cô căng tin.
+% Phân tích, thiết kế: làm gì Vẽ màn hình, dự kiến dữ liệu; ví dụ: ứng dụng đặt đồ ăn ở căng tin Màn hình chọn món, giỏ hàng.
+% Lập trình: làm gì Viết mã; ví dụ: ứng dụng đặt đồ ăn ở căng tin Tính tiền, gửi đơn cho bếp.
+% Kiểm thử: làm gì Tìm và sửa lỗi; ví dụ: ứng dụng đặt đồ ăn ở căng tin Đặt 0 món thì sao?
+% Chuyển giao: làm gì Cài đặt, hướng dẫn dùng; ví dụ: ứng dụng đặt đồ ăn ở căng tin Chỉ cô căng tin cách nhận đơn.
+% Bảo trì: làm gì Sửa lỗi, thêm tính năng; ví dụ: ứng dụng đặt đồ ăn ở căng tin Thêm mục món chay.
+== Viết mã xong chưa phải là hết
++ [ve-34-b4] 4. Kiểm thử
++ [ve-34-b5] 5. Chuyển giao
++ [ve-34-b6] 6. Bảo trì
+% Kiểm thử: đặt 0 món thì sao? Chuyển giao: chỉ cô căng tin cách nhận đơn. Bảo trì: sửa lỗi, thêm mục món chay.
+== Xong rồi lại bắt đầu vòng mới {ve-34-vong}
+! Đó là lúc ứng dụng báo **“cập nhật”**.
+% Nghe góp ý: Người dùng thích gì, bực gì?
+% Chọn việc: Việc nào cần làm trước?
+% Làm và thử: Vài tuần một lần
+% Ra bản mới: Đó là lúc ứng dụng báo “cập nhật”
+% Phát triển phần mềm là một vòng lặp, không phải làm một lần rồi thôi.
+== 3. Ai làm việc gì?
+* [ve-34-tm1] Phân tích
+* [ve-34-tm2] Thiết kế
+* [ve-34-tm3] Lập trình
+* [ve-34-tm4] Kiểm thử
+* [ve-34-tm5] Quản lí dự án
+% Người phân tích: Hỏi người dùng cần gì, viết thành yêu cầu.
+% Người thiết kế: Làm cho ứng dụng đẹp và dễ dùng.
+% Lập trình viên: Viết mã cho ứng dụng chạy.
+% Người kiểm thử: Thử mọi cách để tìm ra lỗi.
+% Quản lí dự án: Chia việc và giữ đúng tiến độ.
 == Nghề này cần gì?
-* [math] Tư duy :: Chia việc lớn thành việc nhỏ.
-* [code] Lập trình :: Python, Java, JavaScript, C++.
-* [lang] Tiếng Anh :: Đọc được tài liệu và thông báo lỗi.
-* [users] Làm việc nhóm :: Phần mềm lớn không ai làm một mình.
-== AI viết được mã, có cần lập trình viên không?
-> AI viết được nhiều đoạn mã. Nhưng vẫn cần người hiểu bài toán, kiểm tra kết quả và chịu trách nhiệm.
-! Hỏi đúng câu, kiểm tra kĩ câu trả lời: hai kĩ năng ngày càng quý.
-== Phần mềm có nhiều mảng, em thích mảng nào?
-* [phone] Ứng dụng di động :: Ứng dụng chạy trên điện thoại, máy tính bảng.
-* [globe] Trang web :: Mạng xã hội, trang bán hàng, trang học tập.
-* [game] Trò chơi :: Kết hợp mã, hình ảnh, âm thanh, cốt truyện.
-* [brain] Trí tuệ nhân tạo :: Dạy máy nhận dạng, dự đoán, trò chuyện.
-* [palette] Giao diện người dùng :: Làm cho phần mềm dễ dùng, dễ nhìn.
-* [server] Hệ thống :: Máy chủ, dữ liệu, bảo mật.
+* [ve-34-tuduy] Tư duy
+* [ve-34-lt] Lập trình
+* [ve-34-ta] Tiếng Anh
+* [ve-34-nhom] Làm việc nhóm
+% Tư duy: Chia việc lớn thành việc nhỏ.
+% Lập trình: Python, Java, JavaScript, C++.
+% Tiếng Anh: Đọc được tài liệu và thông báo lỗi.
+% Làm việc nhóm: Phần mềm lớn không ai làm một mình.
+== AI viết mã, còn cần người không? {ve-34-ai}
+! AI viết, còn người thì …
+= hiểu bài toán, kiểm tra, chịu trách nhiệm
+% AI viết được nhiều đoạn mã. Nhưng vẫn cần người hiểu bài toán, kiểm tra kết quả và chịu trách nhiệm.
+% Hỏi đúng câu, kiểm tra kĩ câu trả lời: hai kĩ năng ngày càng quý.
+== Em thích mảng nào?
+* [ve-34-m1] Di động
+* [ve-34-m2] Trang web
+* [ve-34-m3] Trò chơi
+* [ve-34-m4] Trí tuệ nhân tạo
+* [ve-34-m5] Giao diện
+* [ve-34-m6] Hệ thống
+% Ứng dụng di động: Ứng dụng chạy trên điện thoại, máy tính bảng.
+% Trang web: Mạng xã hội, trang bán hàng, trang học tập.
+% Trò chơi: Kết hợp mã, hình ảnh, âm thanh, cốt truyện.
+% Trí tuệ nhân tạo: Dạy máy nhận dạng, dự đoán, trò chuyện.
+% Giao diện người dùng: Làm cho phần mềm dễ dùng, dễ nhìn.
+% Hệ thống: Máy chủ, dữ liệu, bảo mật.
 == Học ở đâu, làm ở đâu?
-< [cap] Ngành học :: Khoa học máy tính ;; Kĩ thuật phần mềm ;; Công nghệ thông tin
-< [bag] Nơi làm việc :: Công ty phần mềm ;; Ngân hàng, bệnh viện, trường học ;; Tự mở công ty, làm từ xa
-== Lộ trình cho một bạn lớp 10
-+ [snake] Lớp 10 :: Học chắc Python trong sách
-+ [puzzle] Tự làm :: Trò đoán số, máy tính điểm
-+ [users] Tham gia :: Câu lạc bộ, cuộc thi tin học
-+ [cap] Chọn trường :: Tìm hiểu ngành, tổ hợp môn xét tuyển
-N Tìm việc và tìm hiểu nhu cầu: TopDev, VietnamWorks, LinkedIn, ngày hội việc làm của các trường.
-? Ai chuyên tìm lỗi trước khi phát hành?
+< [ve-33-truong] Ngành học :: Khoa học máy tính;;Kĩ thuật phần mềm;;Công nghệ thông tin
+< [ve-34-cty] Nơi làm việc :: Công ty phần mềm;;Ngân hàng, bệnh viện;;Làm từ xa
+% Ngành học: Khoa học máy tính; Kĩ thuật phần mềm; Công nghệ thông tin.
+% Nơi làm việc: Công ty phần mềm; Ngân hàng, bệnh viện, trường học; Tự mở công ty, làm từ xa.
+=== Luyện tập|10|
+? Câu 1. Ai chuyên tìm lỗi trước khi phát hành? {ve-34-q1}
 a Người kiểm thử
 a Người dùng
 a Nhân viên bán hàng
 a Kế toán
-E Lập trình viên cũng tự thử, nhưng người kiểm thử làm việc này bài bản hơn.
-? Việc nào làm trước khi viết mã?
-a Phân tích và thiết kế
+E Lập trình viên cũng tự thử, nhưng người kiểm thử làm bài bản hơn.
+? Câu 2. Việc nào làm trước khi viết mã? {ve-34-q2}
+a Phân tích, thiết kế
 a Kiểm thử
 a Bảo trì
 a Phát hành
 E Hiểu rõ cần làm gì thì không phải làm lại từ đầu.
-?? Các câu sau đúng hay sai?
-s Phát triển phần mềm chính là viết mã.
-d Phần mềm đã phát hành vẫn cần bảo trì.
-s Mọi người trong nhóm phần mềm làm việc giống nhau.
-d Quản lí dự án theo sát từ đầu đến cuối.
+?? Câu 3. Đúng hay sai?
+s [ve-34-chima] Phát triển phần mềm chính là viết mã.
+d [ve-34-b6] Phát hành xong vẫn cần bảo trì.
+s [ve-34-nhom] Cả nhóm làm việc giống nhau.
+d [ve-34-tm5] Quản lí dự án theo từ đầu đến cuối.
 E Viết mã chỉ là một công đoạn. Mỗi vị trí cần kĩ năng khác nhau.
-== [Vận dụng] Phỏng vấn một người trong nghề {mic}
-! Nếu gặp một lập trình viên, em sẽ hỏi ba câu gì?
-= Ví dụ: Một ngày làm việc ra sao? Khó nhất là gì? Lớp 10 nên bắt đầu học gì?
-== [Vận dụng] Nhóm em làm một ứng dụng {rocketman}
-> Đóng vai năm vị trí và viết ra giấy trong 15 phút.
-* [chat] Người phân tích :: Ứng dụng giúp ai, việc gì?
-* [palette] Người thiết kế :: Vẽ tay ba màn hình chính.
-* [code] Lập trình viên :: Kể ba hàm cần viết.
-* [bug] Người kiểm thử :: Nghĩ ra ba cách làm nó bị lỗi.
-: 15
-R Phần mềm là sản phẩm của cả nhóm.
-R Phân tích, thiết kế, lập trình, kiểm thử, phát hành.
-R Tư duy và tiếng Anh dùng được lâu hơn một ngôn ngữ cụ thể.
-R Phát hành xong vẫn phải bảo trì và cải tiến.
+=== Vận dụng|5|
+== Phỏng vấn một lập trình viên {ve-34-pv}
+! Em sẽ hỏi ba câu gì?
+% Nếu gặp một lập trình viên, em sẽ hỏi ba câu gì?
+% Ví dụ: Một ngày làm việc ra sao? Khó nhất là gì? Lớp 10 nên bắt đầu học gì?
+== Nhóm em làm một ứng dụng
+* [ve-34-e1] Giúp ai, việc gì?
+* [ve-34-b2] Vẽ ba màn hình
+* [ve-34-e3] Kể ba hàm
+* [ve-34-e4] Nghĩ ba cách gây lỗi
+: 5
+% Đóng vai năm vị trí và viết ra giấy trong 15 phút.
+% Người phân tích: Ứng dụng giúp ai, việc gì?
+% Người thiết kế: Vẽ tay ba màn hình chính.
+% Lập trình viên: Kể ba hàm cần viết.
+% Người kiểm thử: Nghĩ ra ba cách làm nó bị lỗi.
+== Lộ trình cho bạn lớp 10
++ [ve-34-python] 1. Học chắc Python
++ [ve-34-t1] 2. Tự làm trò nhỏ
++ [ve-34-clb] 3. Vào câu lạc bộ
++ [ve-33-truong] 4. Chọn trường
+% Lớp 10: Học chắc Python trong sách
+% Tự làm: Trò đoán số, máy tính điểm
+% Tham gia: Câu lạc bộ, cuộc thi tin học
+% Chọn trường: Tìm hiểu ngành, tổ hợp môn xét tuyển
+% Tìm việc và tìm hiểu nhu cầu: TopDev, VietnamWorks, LinkedIn, ngày hội việc làm của các trường.
+== Việc về nhà
+* [ve-34-v1] Viết ba câu phỏng vấn
+* [ve-34-t1] Làm trò đoán số
+* [ve-doc-ai1] Đọc trước bài AI 1
+% Bài AI 1 là Con người giữ vai trò gì khi dùng AI?
+R [ve-34-nhom] Phần mềm là việc của cả nhóm
+R [ve-34-b2] Thiết kế trước, viết mã sau
+R [ve-34-b4] Kiểm thử rồi mới phát hành
+R [ve-34-b6] Phát hành xong vẫn bảo trì

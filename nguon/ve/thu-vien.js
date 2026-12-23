@@ -9,7 +9,7 @@ const o = (x, y, w, h, r = 8, f = W, k = "") => `<rect x="${x}" y="${y}" width="
 const c = (x, y, r, f = W, k = "") => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${k}/>`;
 const p = (d, f = "none", k = "") => `<path d="${d}" fill="${f}" ${k}/>`;
 const khong = 'stroke="none"', net = (m, w) => `stroke="${m}"${w ? ` stroke-width="${w}"` : ""}`;
-const chu = (x, y, t, sz = 20, f = O, k = "") => `<text x="${x}" y="${y}" font-size="${sz}" fill="${f}" stroke="none" text-anchor="middle" font-weight="700" ${k}>${t}</text>`;
+const chu = (x, y, t, sz = 20, f = O, k = "") => `<text x="${x}" y="${y}" font-size="${sz}" fill="${f}" stroke="none" text-anchor="middle" font-weight="700" ${k}>${String(t).replace(/</g, "&lt;")}</text>`;
 const dong = (x, y, ds, m = M, cao = 16, w = 6) => p(ds.map((d, i) => `M${x} ${y + i * cao}h${d}`).join(""), "none", net(m, w)); // các dòng chữ giả
 
 /* người: thân, tóc, mặt */
