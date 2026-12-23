@@ -67,7 +67,7 @@ const Soan = (() => {
   ds.addEventListener("click", e => { const li = e.target.closest(".th"); if (!li || vuaKeo) return; const m = [...ds.children].indexOf(li); if (e.target.closest("button")) { if (m !== n) chonSlide(m); return menuSlide(e.target.closest("button")); } chonSlide(m); li.focus({ preventScroll: true }); });
   ds.addEventListener("contextmenu", e => { const li = e.target.closest(".th"); if (!li) return; e.preventDefault(); chonSlide([...ds.children].indexOf(li)); menuSlide({ getBoundingClientRect: () => new DOMRect(e.clientX, e.clientY - 8, 0, 0) }); });
   const doiCho = (a, b) => { if (b < 0 || b >= d.s.length || a === b) return; suaBai(d => d.s.splice(b, 0, d.s.splice(a, 1)[0]), b); ds.children[n]?.focus({ preventScroll: true }); };
-  const themVao = (moi, m = n + 1) => suaBai(d => d.s.splice(m, 0, ...moi), m);
+  const themVao = (moi, m = n + 1) => suaBai(d => { if (d.don) for (const s of moi) { s.ph ??= d.s[m - 1]?.ph; if (s.ph === undefined) delete s.ph; } d.s.splice(m, 0, ...moi); }, m); // slide thêm vào thuộc cùng phần với slide đứng trước
   const nhanSlide = () => themVao([{ ...copy(slide()), id: uid() }]);
   function xoaSlide() { if (d.s.length < 2) return toast("Bài phải có ít nhất một slide."); suaBai(d => d.s.splice(n, 1), n); toast("Đã xoá slide.", { act: "Hoàn tác", fn: hoan, cua: "soan" }); }
   const chepSlide = () => { mini.set("bo-nho", slide()); toast("Đã chép slide. Mở bài khác rồi dán vào đó cũng được."); };

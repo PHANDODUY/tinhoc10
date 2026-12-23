@@ -85,88 +85,119 @@ E Internet không của riêng ai. Thiết bị IoT có thể nối với nhau b
 R LAN ở phạm vi nhỏ, Internet phủ toàn cầu.
 R Đám mây là thuê phần mềm, nền tảng hoặc hạ tầng qua Internet.
 R IoT nối đồ vật thông minh để chúng tự gửi dữ liệu.
-# 9|An toàn trên không gian mạng|shield|nv-so+shield+fish+lock+bug|“Bạn đã trúng thưởng, bấm vào đây để nhận.” Em sẽ làm gì?
-G Nhận ra các mối nguy trên mạng
-G Phân biệt được virus, worm và trojan
-G Biết cách bảo vệ máy và tài khoản
-== [Khởi động] Đọc tin nhắn này {mail}
-! “Tài khoản của bạn sắp bị khoá. Bấm vào đường dẫn này trong 5 phút để giữ lại.” Em thấy có gì lạ?
-= Tin tạo cảm giác gấp gáp, bắt bấm đường dẫn lạ. Đây là dấu hiệu lừa đảo.
-== Năm mối nguy hay gặp
-* [mail] Lừa đảo :: Giả làm ngân hàng, công an, người quen để xin tiền, xin mã.
-* [key] Lộ thông tin :: Trang đăng nhập giả, ứng dụng đòi quá nhiều quyền.
-* [horn] Tin giả :: Chuyện bịa lan nhanh, làm nhiều người hoang mang.
-* [sad] Bắt nạt :: Xúc phạm, đe doạ, tung ảnh riêng tư.
-* [phone] Nghiện mạng :: Mất ngủ, học sút, ngại gặp bạn bè ngoài đời.
+# 9|An toàn trên không gian mạng|shield|ve-khien|“Bạn đã trúng thưởng, bấm vào đây để nhận.” Em sẽ làm gì?
+G Kể được các nguy cơ trên mạng và cách tự bảo vệ mình.
+G Phân biệt được virus, worm và trojan.
+G Quét được virus bằng phần mềm có sẵn trên Windows.
+=== Kiểm tra bài cũ|5|Trả lời ba câu về Bài 8. Mạng máy tính trong cuộc sống hiện đại.
+? Câu 1. Mạng LAN khác Internet ở điểm nào?
+a LAN có phạm vi nhỏ và có chủ sở hữu
+a LAN phủ khắp toàn cầu
+a LAN không thuộc về riêng ai
+a LAN chỉ hoạt động khi có Internet
+E LAN nối các máy trong một nhà, một trường, một công ty. Internet phủ toàn cầu và không của riêng ai.
+? Câu 2. Dấu hỏi trong hình là thiết bị nào? {ve-mang}
+a Router (bộ định tuyến)
+a Hub (bộ chia)
+a Máy in
+a Máy chủ
+E Router chuyển dữ liệu từ mạng LAN ra Internet. Hub và switch chỉ chuyển dữ liệu bên trong LAN.
+== Câu 3. Kể tên một dịch vụ đám mây em đang dùng
+> Vì sao em gọi đó là dịch vụ đám mây?
+= Ví dụ Google Drive: em lưu tệp trên máy chủ của Google qua Internet, không cần mua thêm ổ cứng.
+% Gọi hai hoặc ba học sinh trả lời. Chấp nhận Gmail, Google Docs, Canva, iCloud nếu giải thích đúng.
+=== Khởi động|5|Đọc một tin nhắn và tìm chỗ đáng ngờ.
+== Em có bấm vào đường dẫn này không? {ve-tin-nhan}
+> Tìm ít nhất hai chỗ đáng ngờ trong tin nhắn.
+! **Từ số lạ:** “Tài khoản của bạn sắp bị khoá. Bấm vào đường dẫn này trong 5 phút để giữ lại.”
+= Không bấm. Tin đến từ số lạ, giục làm ngay trong 5 phút và đưa đường dẫn không rõ nguồn gốc.
+% Cho học sinh trao đổi theo cặp 2 phút rồi mới mở đáp án.
+=== Hình thành kiến thức|20|Tìm hiểu các nguy cơ trên mạng và phần mềm độc hại.
+== 1. Một số nguy cơ trên mạng
+| Nguy cơ | Biểu hiện
+| Tin giả, tin phản văn hoá | Tin bịa đặt hoặc nội dung độc hại, lan rất nhanh qua mạng xã hội
+| Lừa đảo | Giả làm ngân hàng, công an, người quen để lấy tiền, lấy mã
+| Lộ thông tin cá nhân | Thông tin bị thu thập, đánh cắp rồi đem mua bán
+| Bắt nạt trên mạng | Bị xúc phạm, đe doạ, tung ảnh riêng tư
+| Nghiện mạng | Khó dừng lại, bỏ bê học tập, giấc ngủ và bạn bè
+% Hỏi trước khi mở bảng: khi kết bạn, xem tin tức, tải phần mềm trên mạng, em có thể gặp nguy cơ gì?
+== Bảo vệ thông tin cá nhân
+- [=1] Không ghi thông tin cá nhân, mật khẩu ở nơi người khác đọc được.
+- [=2] Giữ cho máy tính không bị nhiễm phần mềm gián điệp.
+- [=3] Cẩn trọng với wifi công cộng, vì phần lớn không mã hoá thông tin khi truyền.
+- [=4] Dùng xong máy chung thì đăng xuất khỏi mọi tài khoản.
 == Vì sao bắt nạt trên mạng gây tổn thương nặng?
-* [clock] Xảy ra bất cứ lúc nào :: Về đến nhà, nửa đêm vẫn nhận tin nhắn xấu.
-* [mask] Kẻ xấu giấu mặt :: Dùng tài khoản ảo, không biết là ai để đối phó.
-* [users] Rất đông người thấy :: Mỗi lượt chia sẻ, bình luận lại làm nạn nhân đau thêm.
-* [hide] Nạn nhân ngại nói ra :: Dễ tự cô lập, buồn bã kéo dài.
-N [heart] Im lặng không làm mọi chuyện dừng lại. **Nói với người lớn em tin tưởng** là việc nên làm đầu tiên.
-== Khi bị bắt nạt trên mạng
-+ [no] Không đáp trả :: Đừng tranh cãi, đừng trả lời tin nhắn
-+ [cam] Giữ bằng chứng :: Chụp màn hình, lưu đường dẫn, ngày giờ
-+ [hand] Chặn và báo cáo :: Dùng nút báo cáo của ứng dụng
-+ [chat] Nói ra :: Kể với bố mẹ, thầy cô. Nghiêm trọng thì báo công an
-== [Hoạt động] Mật khẩu này đã đủ mạnh chưa?
-> Gõ thử một mật khẩu **bịa ra**. Đừng gõ mật khẩu thật của em.
-@ pass
-== Giữ kín thông tin cá nhân
-* [id] Không đăng giấy tờ :: Ảnh thẻ căn cước, vé máy bay, thẻ học sinh đều chứa thông tin quý.
-* [wifi] Cẩn thận wifi công cộng :: Đừng đăng nhập ngân hàng, đừng nhập mật khẩu quan trọng.
-* [door] Đăng xuất :: Dùng máy ở quán net, phòng máy trường xong thì thoát tài khoản.
-* [key] Mỗi nơi một mật khẩu :: Lộ một chỗ thì những chỗ khác vẫn an toàn.
-== Ba loại phần mềm độc hại {bug}
-| Loại | Là gì | Lây bằng cách nào | Gây hại gì
-| Virus | Đoạn mã bám vào phần mềm khác | Chạy phần mềm đã nhiễm là lây | Làm hỏng phần mềm, xoá dữ liệu
-| Worm | Chương trình hoàn chỉnh | Tự lan qua lỗ hổng, qua đường dẫn lạ | Làm nghẽn mạng, tê liệt máy
-| Trojan | Chương trình giả làm thứ có ích | Lừa người dùng tự cài vào máy | Ăn trộm thông tin, chiếm quyền máy
-N Tên trojan lấy từ chuyện **con ngựa gỗ thành Troy**: quà tặng bên ngoài, quân lính bên trong.
-== Trojan có nhiều mặt nạ
-* [spy] Spyware :: Phần mềm gián điệp, lén lấy thông tin gửi ra ngoài.
-* [keys] Keylogger :: Ghi lại từng phím em gõ, kể cả mật khẩu.
-* [door] Backdoor :: Mở “cửa sau” để kẻ xấu ra vào máy.
-* [hacker] Rootkit :: Chiếm quyền cao nhất của máy và xoá dấu vết.
-N [lock] Còn có **ransomware**: khoá hết dữ liệu của em rồi đòi tiền chuộc. Có bản sao lưu thì không phải sợ.
-== Gặp đường dẫn lạ: bốn bước
-+ [hand] Dừng :: Đừng vội bấm
-+ [search] Xem kĩ :: Ai gửi? Địa chỉ trang có đúng không?
-+ [phone] Hỏi lại :: Gọi theo số chính thức
-+ [flag] Báo :: Chặn, báo cho người lớn
-== Sáu thói quen giữ an toàn
-* [shield] Diệt virus :: Bật phần mềm chống mã độc, cho máy tự cập nhật.
-* [lock] Khoá hai lớp :: Bật xác thực hai bước cho tài khoản.
-* [disk] Sao lưu :: Giữ thêm một bản ở ổ cứng rời hoặc trên đám mây.
-* [link] Không bấm bừa :: Đường dẫn lạ trong thư, tin nhắn thì bỏ qua.
-* [usb] Quét USB lạ :: Quét virus trước khi mở tệp.
-* [hourglass] Đặt giờ dùng mạng :: Giữ thời gian cho giấc ngủ, thể thao, bạn bè.
-? Loại nào tự lan qua mạng mà không cần bám vào tệp khác?
+- [=1] Có thể xảy ra bất cứ lúc nào và kéo dài nhiều ngày.
+- [=2] Người bắt nạt giấu mặt, khó biết là ai.
+- [=3] Rất đông người xem và bình luận, tạo áp lực lớn.
+- [=4] Nạn nhân ngại nói ra, dễ thu mình và buồn bã kéo dài.
+== Khi bị bắt nạt trên mạng, em làm gì?
++ [=1] Không đáp trả :: Không trả lời, không tranh cãi
++ [=2] Giữ bằng chứng :: Chụp màn hình, lưu ngày giờ
++ [=3] Nói ra :: Kể với bố mẹ hoặc thầy cô
++ [=4] Báo công an :: Khi việc nghiêm trọng, kèm bằng chứng
+== 2. Phần mềm độc hại
+> Là phần mềm viết ra với ý đồ xấu, gây hại cho người dùng.
+* [ve-virus] Virus :: Đoạn mã bám vào phần mềm khác. Chạy phần mềm đó thì virus lây tiếp.
+* [ve-worm] Worm (sâu máy tính) :: Phần mềm hoàn chỉnh, tự lan sang máy khác qua lỗ hổng bảo mật.
+* [ve-trojan] Trojan :: Giả làm thứ có ích để em tự cài, rồi lấy trộm thông tin.
+% Tên trojan lấy từ chuyện con ngựa gỗ thành Troy: quà tặng bên ngoài, quân lính nấp bên trong.
+== So sánh virus, worm và trojan
+| Loại | Có hoàn chỉnh không? | Lây bằng cách nào? | Tác hại
+| Virus | Không, phải gắn vào phần mềm khác | Lây khi chạy phần mềm đã nhiễm | Làm hỏng phần mềm, xoá dữ liệu
+| Worm | Có | Qua lỗ hổng bảo mật, hoặc lừa người dùng bấm vào đường dẫn | Lan rất nhanh, làm tê liệt hệ thống
+| Trojan | Có | Ít lây, chủ yếu do người dùng bị lừa cài | Ăn cắp thông tin, chiếm quyền máy
+== Bốn dạng trojan thường gặp
+| Tên | Làm gì trong máy?
+| Spyware | Lén lấy thông tin rồi gửi ra ngoài
+| Keylogger | Ghi lại phím bấm và thao tác chuột, kể cả mật khẩu
+| Backdoor | Mở một “cửa sau” bí mật để kẻ xấu vào máy
+| Rootkit | Chiếm quyền cao nhất của máy và xoá dấu vết
+== Phòng chống phần mềm độc hại
+- [=1] Cẩn trọng khi chép tệp từ USB, thẻ nhớ hoặc tải từ mạng về.
+- [=2] Không mở đường dẫn trong thư, tin nhắn khi không rõ nguồn gốc.
+- [=3] Không để lộ mật khẩu các tài khoản của mình.
+- [=4] Dùng phần mềm chống phần mềm độc hại và cập nhật thường xuyên.
+=== Luyện tập|10|Trả lời ba câu hỏi, sau đó quét virus trên máy.
+? Câu 1. Loại nào là phần mềm hoàn chỉnh, tự lan qua lỗ hổng bảo mật?
 a Worm
 a Virus
 a Trojan
-a Trình duyệt web
-E Worm là chương trình riêng, tự nhân bản qua lỗ hổng của máy.
-? Người lạ xưng là nhân viên ngân hàng, bảo em đọc mã OTP. Em làm gì?
+a Keylogger
+E Worm không cần bám vào phần mềm khác. Virus phải bám, còn trojan chờ người dùng tự cài.
+? Câu 2. Người lạ xưng là nhân viên ngân hàng, bảo em đọc mã OTP. Em làm gì?
 a Không đọc, cúp máy, gọi số chính thức của ngân hàng
 a Đọc mã nếu họ biết đúng tên em
 a Chỉ đọc một nửa mã
 a Gửi mã qua tin nhắn cho an toàn
 E Mã OTP giống như chìa khoá nhà. Không đưa cho bất kì ai.
-?? Các câu sau đúng hay sai?
+?? Câu 3. Các câu sau đúng hay sai?
 s Mọi phần mềm độc hại đều là virus.
 d Nên dùng mật khẩu khác nhau cho các tài khoản khác nhau.
 s Trojan tự nhân bản và lan đi như worm.
-d Sao lưu giúp lấy lại dữ liệu khi máy hỏng hoặc nhiễm mã độc.
-E Virus chỉ là một loại phần mềm độc hại. Trojan không tự lan, nó lừa người dùng tự cài.
-== [Vận dụng] Bạn em bị bắt nạt trên mạng {heart}
-! Trong nhóm chat lớp, một bạn bị chế ảnh và trêu chọc liên tục. Em sẽ làm gì?
-= Không chia sẻ thêm. Lưu lại bằng chứng, hỏi thăm bạn, báo cho thầy cô hoặc bố mẹ. Có thể gọi Tổng đài 111.
+d Khi bị bắt nạt trên mạng, nên lưu lại bằng chứng.
+E Virus chỉ là một loại phần mềm độc hại. Trojan chủ yếu lừa người dùng tự cài vào máy.
+== 3. Thực hành: quét virus bằng Windows Security
++ [=1] Mở :: Bấm Start, gõ Windows Security rồi mở ứng dụng
++ [=2] Chọn mục :: Bấm Virus & threat protection
++ [=3] Chọn kiểu quét :: Mở Scan options, chọn Quick scan
++ [=4] Quét :: Bấm Scan now và đợi kết quả
+N **Quick scan** quét nhanh những nơi hay bị nhiễm. **Full scan** quét toàn bộ máy. **Custom scan** chỉ quét thư mục em chọn.
+% Nếu máy phòng thực hành dùng tiếng Việt, tên các mục sẽ khác. Thầy cô nên mở thử trước giờ dạy.
+=== Vận dụng|5|Dùng điều vừa học để giúp một người bạn.
+== Bạn em bị trêu chọc trong nhóm chat lớp {ve-nhom-chat}
+> Em sẽ làm gì để giúp bạn?
+! Một bạn trong lớp bị chế ảnh. Nhiều người vào bình luận và chia sẻ tiếp.
+= Không chia sẻ thêm. Lưu bằng chứng, hỏi thăm bạn, báo thầy cô hoặc bố mẹ. Có thể gọi Tổng đài 111.
 % Tổng đài điện thoại quốc gia bảo vệ trẻ em: 111, miễn phí, hoạt động 24/7.
-R Dừng lại, xem kĩ, hỏi lại rồi mới bấm.
-R Virus bám vào tệp, worm tự lan, trojan giả dạng.
-R Mật khẩu mạnh, khoá hai lớp, sao lưu.
-R Bị bắt nạt: không đáp trả, giữ bằng chứng, nói với người lớn.
+== Việc về nhà
+- [=1] Tìm trên mạng một loại worm và kể lại tác hại của nó.
+- [=2] Tìm hiểu tấn công từ chối dịch vụ là gì.
+- [=3] Đọc trước Bài 10. Thực hành khai thác tài nguyên trên Internet.
+R Mạng tiện lợi nhưng nhiều nguy cơ. Chỉ vào trang tin cậy, giữ kín thông tin cá nhân.
+R Virus và worm lây lan. Trojan giả dạng để ăn cắp thông tin, chiếm quyền máy.
+R Không rõ nguồn gốc thì không mở, không tải, không cài.
+R Bị bắt nạt thì giữ bằng chứng và nói với người lớn.
 # 10|Thực hành khai thác tài nguyên trên Internet|search|nv-hijab+search+globe+cap+books|Có hàng triệu bài giảng miễn phí ngoài kia. Làm sao tìm đúng cái em cần?
 G Tìm được tài liệu học tập miễn phí
 G Dùng được công cụ dịch tự động

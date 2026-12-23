@@ -211,3 +211,40 @@ figcaption{font-size:1.12em;text-align:center}.imgs .ip{position:static}
 .pr{width:100%;background:var(--bg);border-radius:.6em;padding:1em 1.2em;font-size:1.1em;min-height:7em}
 .pr mark{background:var(--soft);color:inherit;padding:.1em .25em;border-radius:.25em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .unit{width:100%;display:grid;gap:.45em}.unit div{display:grid;grid-template-columns:4em 1fr;align-items:center;gap:.8em}.unit i{display:block;height:1.7em;background:var(--c);border-radius:.25em}.unit p{display:flex;align-items:center;gap:.7em}
+
+/* ================= Kiểu đơn giản =================
+   Nền trắng, chữ đậm, một màu xanh. Không bóng đổ, không hoạ tiết. Dải tên phần nằm trên cùng mọi slide. */
+.s.don{--c:#cfdff7;--px:#cfdff7;--ia:#e3e7ee;--soft:#eef3fb;--deep:#1b4f9c;--on:#1d2433;--bg:#fff;--ink:#1d2433;--mut:#5b6475;--card:#fff;--line:#d5dbe6;--muc:#1b4f9c;--vien:#c3cbd9;--fh:var(--fb);background:#fff}
+.don .nen .tr{fill:#fff}.don .nen .dam{fill:var(--deep)}
+.don h2 b,.don.f-f h2 b{background:none!important;color:var(--deep)!important;padding:0!important;margin:0!important}
+.phan{position:absolute;left:64px;right:64px;top:0;height:62px;display:flex;gap:44px;font-size:17px;line-height:62px;font-weight:500;color:var(--mut);white-space:nowrap}
+.phan a{cursor:pointer}.phan .on{color:var(--deep);font-weight:700;box-shadow:inset 0 -4px 0 var(--deep)}
+.don .ft{left:64px;right:64px;top:682px;color:var(--mut);font-weight:500}.don .ft b{font-weight:600}
+.don .pn{padding:94px 64px 0;max-height:300px;gap:.35em}.don .pn h2{font-size:2.1em;line-height:1.22}.don .pn .lead{font-size:1.25em;color:var(--mut)}
+.don .bd{padding:30px 64px 58px;gap:1.1em;justify-content:flex-start}
+.don.coart{grid-template-columns:minmax(0,1fr) 440px}.don.coart .pn{max-height:320px}.don.coart .bd{padding-right:20px}.don.coart>.art{margin:150px 64px 60px 0}.don.coart>.art .pic{height:100%}
+.don :is(.cards,.vs,.flow)>div,.don :is(.note,.big,.opt,.ex,.time,.demo),.don .tf li{border:1.5px solid var(--vien);box-shadow:none;border-radius:10px}
+/* danh sách: chỉ số thứ tự và chữ */
+.don .list{gap:.35em;max-height:none;flex:0 1 auto;grid-auto-rows:auto}.don .list li{border:0;box-shadow:none;border-radius:0;background:none;padding:.5em 0;gap:.9em}
+.don .list .ip{width:2.1em;height:2.1em;color:var(--deep)}.don .list p{font-size:1.4em}
+/* thẻ: hình vẽ ở trên, chữ ở dưới */
+.don .cards>div{padding:1em;grid-template:auto 1fr/minmax(0,1fr)!important}.don .cards .ip{display:block;background:none;height:9.6em!important;padding:0 0 .4em}.don .cards .ip .px{height:100%!important;width:100%}.don .cards .tx{padding:.3em .2em .2em!important}.don .cards h3,.don .flow h3{color:var(--deep)}.don .cards p{font-size:1.15em}
+.don .flow{gap:1em 2.3em}.don .flow>div{padding:1.2em 1.1em;min-height:12.5em;gap:.9em}.don .tile{width:2.9em;height:2.9em;border-radius:50%;background:var(--deep)!important}.don .tile .ip{width:2.1em;height:2.1em;color:#fff}.don .flow p{font-size:1.14em}
+.don .tw{border:0;box-shadow:none;border-radius:0}.don table{font-size:1.2em}.don th{background:var(--soft);color:var(--deep);font-weight:700}.don td:first-child{color:var(--ink);font-weight:700}.don tr:not(:first-child) td{border-bottom:1.5px solid var(--line)}.don :is(th,td){padding:.78em .9em}
+.don .note{background:var(--soft);border:0;padding:.8em 1.1em}.don .note:not(:has(.ip)){grid-template-columns:minmax(0,1fr)}.don .note:not(:has(.ip)) .tx{grid-column:1}.don .note p{font-size:1.15em}
+.don .big{background:var(--soft);color:var(--ink);border:0;padding:1em 1.2em}.don .big p{font-size:1.4em;font-weight:500;line-height:1.45;text-wrap:pretty}.don .big b{color:var(--deep)}
+.don .big.hero{padding:1.1em 1.3em;border-radius:10px;background:var(--soft)}.don .big.hero p{font-size:1.5em;line-height:1.45}.don.coart .big.hero::before,.don.coart .big.hero::after{display:none}
+.don .big.da{background:#fff;border:2px solid var(--deep)}.don .big.da p{font-size:1.28em}
+.don .time{padding:.55em 1em}
+/* câu hỏi */
+.don:is(.k-quiz,.k-tf){padding:94px 64px 58px;gap:1.2em;grid-template-rows:auto auto auto;align-content:start}.don .ask h2{text-wrap:pretty;font-size:1.9em;line-height:1.28}.don .ask:has(.pic>*){min-height:0;padding-right:0}
+.don .quiz{height:auto;max-height:none;gap:.9em;grid-auto-rows:minmax(6.2em,auto)}.don .opt{padding:.7em 72px .7em 1.3em}.don .opt p{font-size:1.5em;line-height:1.4}.don .opt>b{font-size:1.5em;line-height:1.4;min-width:1em}
+.don .opt.right,.don.m-edit .opt.key,.don.m-ghost .opt.key{background:var(--px);border-color:var(--deep)}.don .opt.wrong{background:var(--ia)}.don .opt.key::after,.don .opt.right::after{top:calc(50% - 20px)!important;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%231b4f9c'/%3E%3Cpath d='M7 12.500l3.300 3.300 6.700-7' fill='none' stroke='%23fff' stroke-width='2.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")!important}
+.don .ex{background:var(--soft);color:var(--ink);border:0}.don .ex p{font-size:1.25em}.don .ex b{color:var(--deep)}
+.don.kem .ask{position:static}.don.kem .ask h2{position:relative}.don.kem .ask .pic:not(:empty){left:auto;right:64px;top:176px;width:430px;height:440px}.don.kem .quiz{grid-template-columns:minmax(0,1fr);margin-right:480px;grid-auto-rows:minmax(4.2em,auto);gap:.7em}.don.kem .ex{margin-right:480px}
+.don .tf{max-height:none;gap:.7em;grid-auto-rows:auto}.don .tf li{padding:.75em 1.2em}.don .tf p{font-size:1.4em}.don .ds button{background:#fff;border:1.5px solid var(--vien)}
+/* mở phần và bìa */
+.don.k-sec{grid-template-columns:minmax(0,1fr);color:#fff}.don.k-sec .cv{padding:62px 64px}.don.k-sec h1{font-size:4.6em;line-height:1.12}.don.k-sec .hook{font-size:1.6em;max-width:34em;margin-top:.7em}.phut{font-size:1.4em;font-weight:700;margin-top:1.4em;width:max-content}
+.don.k-sec .phan{color:#b9cdee}.don.k-sec .phan .on{color:#fff;box-shadow:inset 0 -4px 0 #fff}
+.don.k-cover{grid-template-columns:minmax(0,1fr) 500px}.don.k-cover .cd{color:var(--mut)}.don .no{background:none;border:0;box-shadow:none;padding:0;margin-bottom:.4em;border-radius:0}.don .no p{font-size:1.7em;font-weight:700;color:var(--deep)}.don.k-cover h1{font-size:3.4em}.don.k-cover .art{margin:90px 64px 90px 0}
+.don .btn{border-radius:8px}

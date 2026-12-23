@@ -60,6 +60,8 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
             while lines[i] != "```": src.append(lines[i]); i += 1
             i += 1; ins = [x[2:] for x in src if x.startswith("<<")]; src = [x for x in src if not x.startswith("<<")]
             S["b"].append(trace("\n".join(src), ins))
+        elif ln.startswith("=== "):  # === Tên phần|số phút|câu dẫn: mở một phần của tiết dạy
+            n, ph, dan = dam(ln[4:]).split("|"); S = {"sec": n, "phut": int(ph), "lead": dan}; L["s"].append(S)
         elif ln.startswith("== "):  # == [Nhãn] Tiêu đề {hình}
             m = re.fullmatch(r"== (?:\[(.+?)\] )?(.+?)(?: \{(\S+)\})?", dam(ln)); S = {"t": m[2], "b": []}; L["s"].append(S)
             if m[1]: S["tag"] = m[1]
@@ -70,7 +72,8 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
         elif c == "G": L["goals"].append(rest)
         elif c == "R": L["recap"].append(rest)
         elif ln.startswith("?? "): S = {"tf": {"q": dam(ln[3:]), "v": [], "e": ""}}; L["s"].append(S)
-        elif c == "?": S = {"quiz": {"q": rest, "o": [], "e": ""}}; L["s"].append(S)
+        elif c == "?":  # ? câu hỏi {hình}
+            m = re.fullmatch(r"(.+?)(?: \{(\S+)\})?", rest); S = {"quiz": {"q": m[1], "o": [], "e": ""}, **({"pic": ok(m[2], o)} if m[2] else {})}; L["s"].append(S)
         elif "quiz" in S and c == "a": S["quiz"]["o"].append(rest)
         elif "tf" in S and c in "ds": S["tf"]["v"].append([rest, int(c == "d")])
         elif c == "E": (S.get("quiz") or S["tf"])["e"] = rest
@@ -106,7 +109,7 @@ site = R.parent  # trang web nằm ngoài cùng kho mã, GitHub Pages đọc th�
 JS = ["data.js", "core.js", "demos.js", "slide.js", "store.js", "python.js", "pptx.js", "present.js", "edit.js", "home.js"]
 def ti(f):  # rộng chia cao của một tệp webp có nền trong
     b = f.read_bytes(); assert b[12:16] == b"VP8X", f; return round((int.from_bytes(b[24:27], "little") + 1) / (int.from_bytes(b[27:30], "little") + 1), 3)
-data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
+data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "ve": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("ve-")}, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
 (site / "data.js").write_text(data, "utf8")
 h = (site / "index.html").read_text("utf8")
 for css in ["style.css", "app.css"]:

@@ -110,7 +110,7 @@ kbd{font:500 13px var(--fb);color:var(--mut)}
 #cVe{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}.but #cVe{pointer-events:auto;cursor:crosshair;touch-action:none}
 #cS{position:absolute;left:0;top:0;width:1280px;height:720px;transform-origin:0 0}
 .den>*{visibility:hidden}.den{background:#000!important}.nghi{cursor:none}
-.m-show{animation:in .3s both}
+.m-show:not(.don){animation:in .3s both}#cS.cat{overflow:hidden}#cS.cat>.s{position:absolute;inset:0}#chieu.don #cBar{top:auto;bottom:6px}#chieu.don #cTien{background:#cfdff7}
 .m-show .st{transition:opacity .3s}.m-show .st.off{opacity:0;visibility:hidden}
 .m-show .opt{cursor:pointer;transition:background .25s,opacity .25s}.m-show .opt:not(.right,.wrong,.mo):hover{box-shadow:inset 0 0 0 3px var(--deep)}
 .opt.wrong{background:var(--ia)}.opt:is(.right,.wrong)>b{color:inherit}.opt.mo{opacity:.55;cursor:default}
