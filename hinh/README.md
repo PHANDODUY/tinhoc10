@@ -1,14 +1,17 @@
 # Hình minh hoạ
 
-289 hình, mỗi hình một tệp `.webp` nền trong. Tên tệp là tên dùng trong nội dung bài và trong ô chọn hình của trang.
+356 hình, mỗi hình một tệp `.webp` nền trong. Tên tệp là tên dùng trong nội dung bài và trong ô chọn hình của trang.
 
 | Nhóm | Nguồn | Giấy phép |
 | --- | --- | --- |
 | 16 nhân vật, tên bắt đầu bằng `nv-` | Open Peeps của Pablo Stanley, https://www.openpeeps.com | CC0 |
 | 29 ô vuông màu có nét trắng: `chip`, `tablet`, `server`, `nodes`, `branch`, `layers`, `align`, `grid`, `code`, `toggle`, `shapes`, `curve`, `rect`, `oval`, `lang`, `crop`, `scan`, `qr`, `math`, `sort`, `terminal`, `table`, `wave`, `but`, `blend`, `combine`, `contrast`, `stamp`, `hash` | Nét vẽ của bộ Lucide, https://lucide.dev, đặt lên nền màu do trang này vẽ | ISC, một phần MIT |
+| 67 tranh nét mực và xanh, tên bắt đầu bằng `ve-` | Vẽ riêng cho trang này bằng `nguon/ve/ve.js`, người trong tranh lấy từ Open Peeps | CC0 cho phần người |
 | 244 hình 3D còn lại | Fluent Emoji của Microsoft, https://github.com/microsoft/fluentui-emoji | MIT |
 
 `down` là hình `up` của Fluent Emoji lật ngược.
+
+Sửa hoặc thêm tranh `ve-`: sửa `nguon/ve/bai-*.js`, chạy `node nguon/ve/ve.js`, cách cài ghi ở đầu tệp đó.
 
 Thêm hình mới: đặt tệp `.webp` vuông, nền trong, vào thư mục này rồi thêm tên và vài từ tìm kiếm vào `TEN_HINH` trong `core.js`.
 

@@ -12,7 +12,7 @@ Bài người dùng sửa chỉ lưu trong trình duyệt của họ, không g�
 | --- | --- |
 | Ngoài cùng | Trang web. GitHub Pages đọc thẳng `index.html` và các tệp đi kèm. |
 | `nguon/noi-dung/` | Nội dung 40 bài, viết bằng chữ thường, mỗi chủ đề một tệp. |
-| `hinh/` | 289 hình minh hoạ, trong đó có 16 nhân vật. Tên tệp là tên dùng trong nội dung. |
+| `hinh/` | 356 hình minh hoạ, trong đó có 16 nhân vật. Tên tệp là tên dùng trong nội dung. |
 | `nguon/build.py` | Đọc nội dung, chạy thật các đoạn mã Python để lấy kết quả, rồi ghi ra `data.js`. |
 
 ## Sửa nội dung có sẵn cho mọi người

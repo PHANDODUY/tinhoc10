@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -6 400 406" fill="none" stroke="#1d2433" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" font-family="Be Vietnam Pro" font-weight="600">
-<defs><g id="m"><rect x="-42" y="-34" width="84" height="56" rx="7" fill="#fff"/><path d="M0 22v14M-22 38h44"/></g></defs>
-<path d="M200 112v50M200 232v34M200 290 74 328M200 290v38M200 290l126 38"/>
-<path d="M126 108a34 34 0 0 1-4-68 42 42 0 0 1 76-20 38 38 0 0 1 66 18 35 35 0 0 1 8 70z" fill="#cfdff7"/><text x="198" y="80" text-anchor="middle" font-size="25" fill="#1d2433" stroke="none">Internet</text>
-<rect x="146" y="162" width="108" height="70" rx="12" fill="#1b4f9c" stroke="#1b4f9c"/><text x="200" y="214" text-anchor="middle" font-size="46" font-weight="700" fill="#fff" stroke="none">?</text>
-<rect x="148" y="264" width="104" height="34" rx="7" fill="#fff"/><text x="200" y="288" text-anchor="middle" font-size="20" fill="#1d2433" stroke="none">Switch</text>
-<use href="#m" x="74" y="354"/><use href="#m" x="200" y="354"/><use href="#m" x="326" y="354"/>
-</svg>

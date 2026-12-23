@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" fill="none" stroke="#1d2433" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-<defs><g id="v"><path d="M0-40V40M-40 0H40M-28-28 28 28M28-28-28 28" stroke="#1b4f9c" stroke-width="7"/><circle r="26" fill="#1b4f9c" stroke="#1b4f9c"/><circle cx="-9" cy="-5" r="4.500" fill="#fff" stroke="none"/><circle cx="9" cy="-5" r="4.500" fill="#fff" stroke="none"/><path d="M-9 11q9-7 18 0" stroke="#fff" stroke-width="4"/></g></defs>
-<path d="M34 24h74l40 40v148a10 10 0 0 1-10 10H34a10 10 0 0 1-10-10V34a10 10 0 0 1 10-10z" fill="#fff"/><path d="M108 24v40h40" fill="#cfdff7"/><path d="M50 96h70M50 124h70M50 152h30" stroke="#c3cad6" stroke-width="9"/>
-<path d="M178 122h44m-16-16 16 16-16 16"/>
-<path d="M262 24h74l40 40v148a10 10 0 0 1-10 10H262a10 10 0 0 1-10-10V34a10 10 0 0 1 10-10z" fill="#fff"/><path d="M336 24v40h40" fill="#cfdff7"/><path d="M278 96h70M278 124h70M278 152h30" stroke="#c3cad6" stroke-width="9"/>
-<use href="#v" x="138" y="204"/><use href="#v" x="352" y="204"/>
-</svg>

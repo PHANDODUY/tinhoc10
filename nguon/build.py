@@ -39,6 +39,9 @@ def ok(p, where):  # tên hình: "disk", "nv-may+wifi+globe", "=chữ" hoặc "~
     assert p[0] == "=" and 1 < len(p) < 14 or p[0] == "~" and re.fullmatch("~[A-Z0-9]{1,3}", p) or all(x in ANH for x in p.split("+")), (where, p); return p
 def hinh(s, where):  # "[hình] phần còn lại"
     m = re.match(r"\[(\S+?)\]\s*", s); assert m, (where, "thiếu [hình]", s); return ok(m[1], where), s[m.end():]
+def coh(s, where): return hinh(s, where) if re.match(r"\[ve-", s) else ("", s)  # [ve-…] ở đầu là có hình, không có cũng được
+def lien(s, h):  # nhãn ngắn dưới tranh: dính hai từ cuối bằng dấu cách cứng để không rớt một từ xuống dòng
+    w = s.split(" "); return " ".join(w[:-2]) + " " + "\u00a0".join(w[-2:]) if h.startswith("ve-") and len(w) > 2 and len(w[-1] + w[-2]) < 11 else s
 def dam(s): return re.sub(r"\*\*(\S(?:.*?\S)??)\*\*", "\ue000\\1\ue001", s)  # **đậm**
 lessons = []
 for f in sorted((R / "noi-dung").glob("*.txt")):
@@ -69,13 +72,14 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
         elif c == "#":  # # số|tên|hình|hình lớn trên bìa|câu mở đầu
             n, ti, g, canh, hook = rest.split("|")
             L = {"id": n, "topic": t - 1, "t": ti, "g": ok(g, o), "canh": ok(canh, o), "hook": hook, "goals": [], "s": [], "recap": []}; lessons.append(L)
-        elif c == "G": L["goals"].append(rest)
-        elif c == "R": L["recap"].append(rest)
+        elif c in "GR":  # G mục tiêu, R điều cần nhớ, kiểu đơn giản có thêm [hình]
+            h, x = coh(rest, o); k = "goals" if c == "G" else "recap"; L[k].append(lien(x, h))
+            if h: L.setdefault(k + "H", []).append(h)
         elif ln.startswith("?? "): S = {"tf": {"q": dam(ln[3:]), "v": [], "e": ""}}; L["s"].append(S)
         elif c == "?":  # ? câu hỏi {hình}
             m = re.fullmatch(r"(.+?)(?: \{(\S+)\})?", rest); S = {"quiz": {"q": m[1], "o": [], "e": ""}, **({"pic": ok(m[2], o)} if m[2] else {})}; L["s"].append(S)
-        elif "quiz" in S and c == "a": S["quiz"]["o"].append(rest)
-        elif "tf" in S and c in "ds": S["tf"]["v"].append([rest, int(c == "d")])
+        elif "quiz" in S and c == "a": h, x = coh(rest, o); S["quiz"]["o"].append(x); h and S["quiz"].setdefault("oh", []).append(h)
+        elif "tf" in S and c in "ds": h, x = coh(rest, o); S["tf"]["v"].append([x, int(c == "d")] + ([h] if h else []))
         elif c == "E": (S.get("quiz") or S["tf"])["e"] = rest
         elif c == "%": S["note"] = (S["note"] + "\n" if "note" in S else "") + rest
         elif c == ">": S["b"].append({"k": "lead", "v": rest})
@@ -86,8 +90,8 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
         elif c == "=": S["b"].append({"k": "big", "an": 1, "v": rest})
         elif c == ":": S["b"].append({"k": "time", "v": int(rest)})
         elif c == "-": h, x = hinh(rest, o); block("list", [x, h])
-        elif c == "*": h, x = hinh(rest, o); block("cards", pair(x) + [h])
-        elif c == "+": h, x = hinh(rest, o); block("flow", pair(x) + [h])
+        elif c == "*": h, x = hinh(rest, o); a, b = pair(x); block("cards", [lien(a, h), b, h])
+        elif c == "+": h, x = hinh(rest, o); a, b = pair(x); block("flow", [lien(a, h), b, h])
         elif c == "<": h, x = hinh(rest, o); a, b = pair(x); block("vs", [a, [y.strip() for y in b.split(";;")], h])
         elif c == "|": block("table", [x.strip() for x in rest.split("|")])
         elif c == "~": k, *v = [x.strip() for x in rest.split("|")]; assert k in ("lap", "re") and len(v) == 6, o; S["b"].append({"k": "chart", "kind": k, "v": v})
@@ -96,11 +100,13 @@ rnd = random.Random(10)
 nq = 0
 for L in lessons:
     assert L["goals"] and L["recap"], L["id"]
+    for k in ("goals", "recap"): assert len(L.get(k + "H", L[k])) == len(L[k]), (L["id"], k)
     for s in L["s"]:
         if "tf" in s: nq += 1; assert len(s["tf"]["v"]) >= 3 and s["tf"]["e"], s
         if "quiz" in s:
             q = s["quiz"]; nq += 1; assert len(q["o"]) == 4 and q["e"] and len(set(q["o"])) == 4, q
-            right = q["o"][0]; rnd.shuffle(q["o"]); q["a"] = q["o"].index(right)
+            right = q["o"][0]; tt = dict(zip(q["o"], q.get("oh", []))); rnd.shuffle(q["o"]); q["a"] = q["o"].index(right)
+            if tt: assert len(tt) == 4, q; q["oh"] = [tt[x] for x in q["o"]]
         for b in s.get("b", []):
             if b["k"] == "table": assert len({len(r) for r in b["v"]}) == 1, b
             if b["k"] == "code" and "-v" in sys.argv: print(L["id"], "|", b["out"].replace("\n", " / "), b["err"], len(b["steps"]))
@@ -108,7 +114,9 @@ assert [l["id"] for l in lessons] == [str(i) for i in range(1, 35)] + [f"AI{i}" 
 site = R.parent  # trang web nằm ngoài cùng kho mã, GitHub Pages đọc thẳng
 JS = ["data.js", "core.js", "demos.js", "slide.js", "store.js", "python.js", "pptx.js", "present.js", "edit.js", "home.js"]
 def ti(f):  # rộng chia cao của một tệp webp có nền trong
-    b = f.read_bytes(); assert b[12:16] == b"VP8X", f; return round((int.from_bytes(b[24:27], "little") + 1) / (int.from_bytes(b[27:30], "little") + 1), 3)
+    b = f.read_bytes()
+    if b[12:16] == b"VP8L": n = int.from_bytes(b[21:25], "little"); return round(((n & 16383) + 1) / ((n >> 14 & 16383) + 1), 3)  # nén không mất nét
+    assert b[12:16] == b"VP8X", f; return round((int.from_bytes(b[24:27], "little") + 1) / (int.from_bytes(b[27:30], "little") + 1), 3)
 data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "ve": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("ve-")}, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
 (site / "data.js").write_text(data, "utf8")
 h = (site / "index.html").read_text("utf8")

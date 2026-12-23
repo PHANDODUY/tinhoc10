@@ -19,15 +19,15 @@ const sach = (() => {
   const mot = b => { if (!b || !khoi[b.k]) return null; const r = { k: b.k, ...khoi[b.k](b) }; if (!r.ph) delete r.ph; if (b.k === "code" && b.mau) { const t = TRACE.get(tkey(r)); if (t) Object.assign(r, { out: t.out, err: t.err, steps: t.steps }); } return Array.isArray(r.v) && !r.v.length ? null : r; };
   const slide = s => { if (!s || typeof s !== "object") return null; const c = { id: chu(s.id, 60) || uid(), k: "std", t: chu(s.t), note: chu(s.note, 8000), ...(/^(cover|sec)$/.test(s.k) ? {} : { tag: chu(s.tag, 80) }), ...(Number.isInteger(s.ph) && PHAN[s.ph] ? { ph: s.ph } : {}) }, z = so(s.z, .6, 1.6, 1); if (z !== 1) c.z = z;
     if (s.k === "cover" || s.k === "sec") return { ...c, k: s.k, ...(s.k === "cover" ? { cd: chu(s.cd, 300), no: chu(s.no), cap: chu(s.cap, 600) } : s.phut ? { phut: Math.round(so(s.phut, 1, 90, 5)) } : {}), lead: chu(s.lead), pic: hinh(s.pic) };
-    if (s.k === "quiz") { const o = mang(s.o, 6).map(x => chu(x)); while (o.length < 2) o.push(""); return { ...c, k: "quiz", o, a: Math.round(so(s.a, 0, o.length - 1, 0)), e: chu(s.e), pic: hinh(s.pic) }; }
-    if (s.k === "tf") { const v = mang(s.v, 6).map(x => [chu(x?.[0]), x?.[1] ? 1 : 0]); return { ...c, k: "tf", v: v.length ? v : [["", 1]], e: chu(s.e), pic: hinh(s.pic) }; }
+    if (s.k === "quiz") { const o = mang(s.o, 6).map(x => chu(x)); while (o.length < 2) o.push(""); return { ...c, k: "quiz", o, ...(Array.isArray(s.oh) ? { oh: o.map((_, i) => hinh(s.oh[i])) } : {}), a: Math.round(so(s.a, 0, o.length - 1, 0)), e: chu(s.e), pic: hinh(s.pic) }; }
+    if (s.k === "tf") { const v = mang(s.v, 6).map(x => [chu(x?.[0]), x?.[1] ? 1 : 0, ...(hinh(x?.[2]) ? [hinh(x[2])] : [])]); return { ...c, k: "tf", v: v.length ? v : [["", 1]], e: chu(s.e), pic: hinh(s.pic) }; }
     return { ...c, fr: s.fr === "t" ? "t" : "l", lead: chu(s.lead), pic: hinh(s.pic), b: mang(s.b, 5).map(mot).filter(Boolean) }; };
   return d => { if (!d || typeof d !== "object") return null; const s = mang(d.s, 200).map(slide).filter(Boolean); if (!s.length) return null; const seen = new Set(); for (const x of s) { while (seen.has(x.id)) x.id = uid(); seen.add(x.id); }
     return { id: /^[\w.~:@+-]{2,60}$/.test(d.id) ? d.id : "b-" + uid(), src: lessons.some(L => L.id === d.src) ? d.src : "", t: chu(d.t, 300), cls: PAL.some(p => p[0] === d.cls) ? d.cls : "tim", dk: d.dk ? 1 : 0, ...(d.don ? { don: 1 } : {}), lop: chu(d.lop, 60), u: so(d.u, 0, 9e15, 0), s }; };
 })();
 /* Gói bài để lưu: bỏ kết quả chạy của những đoạn mã trùng bài mẫu */
 const goi = d => { const c = copy(d); for (const s of c.s) for (const b of s.b || []) if (b.k === "code") { const t = TRACE.get(tkey(b)); if (t && t.out === b.out && t.err === b.err) { delete b.out; delete b.err; delete b.steps; b.mau = 1; } } return c; };
-const anhCua = d => { const a = new Set(), p = v => { if (v?.[0] === "#") a.add(v.slice(1)); }; for (const s of d.s) { p(s.pic); for (const b of s.b || []) { if (b.k === "img") b.v.forEach(x => x[0] && a.add(x[0])); else if (b.k === "note") p(b.pic); else if (b.k === "list") b.v.forEach(x => p(x[1])); else if (/^(cards|flow|vs)$/.test(b.k)) b.v.forEach(x => p(x[2])); } } return a; };
+const anhCua = d => { const a = new Set(), p = v => { if (v?.[0] === "#") a.add(v.slice(1)); }; for (const s of d.s) { p(s.pic); s.oh?.forEach(p); if (s.k === "tf") s.v.forEach(x => p(x[2])); for (const b of s.b || []) { if (b.k === "img") b.v.forEach(x => x[0] && a.add(x[0])); else if (b.k === "note") p(b.pic); else if (b.k === "list") b.v.forEach(x => p(x[1])); else if (/^(cards|flow|vs)$/.test(b.k)) b.v.forEach(x => p(x[2])); } } return a; };
 
 /* ---- Kho trong trình duyệt ---- */
 const Db = (() => {
