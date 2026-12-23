@@ -41,6 +41,7 @@ def hinh(s, where):  # "[hình] phần còn lại"
     m = re.match(r"\[(\S+?)\]\s*", s); assert m, (where, "thiếu [hình]", s); return ok(m[1], where), s[m.end():]
 def coh(s, where): return hinh(s, where) if re.match(r"\[ve-", s) else ("", s)  # [ve-…] ở đầu là có hình, không có cũng được
 def lien(s, h):  # nhãn ngắn dưới tranh: dính hai từ cuối bằng dấu cách cứng để không rớt một từ xuống dòng
+    s = re.sub(r"^(\d+\.) ", "\\1\u00a0", s) if h.startswith("ve-") else s  # số thứ tự đi liền với chữ đầu
     w = s.split(" "); return " ".join(w[:-2]) + " " + "\u00a0".join(w[-2:]) if h.startswith("ve-") and len(w) > 2 and len(w[-1] + w[-2]) < 11 else s
 def dam(s): return re.sub(r"\*\*(\S(?:.*?\S)??)\*\*", "\ue000\\1\ue001", s)  # **đậm**
 lessons = []
@@ -96,6 +97,19 @@ for f in sorted((R / "noi-dung").glob("*.txt")):
         elif c == "|": block("table", [x.strip() for x in rest.split("|")])
         elif c == "~": k, *v = [x.strip() for x in rest.split("|")]; assert k in ("lap", "re") and len(v) == 6, o; S["b"].append({"k": "chart", "kind": k, "v": v})
         else: raise SystemExit(f"{o}: {ln}")
+TEN = {}  # tên đọc lên của từng tranh "ve-…" lấy từ chữ đi kèm lần đầu tiên; tên viết tay trong TEN_HINH (core.js) được ưu tiên
+def dat(h, x):
+    if h and h.startswith("ve-"): TEN.setdefault(h[3:], re.sub(r"^\d+\. |^Câu \d+\. |[\ue000\ue001\u00ad]", "", x).replace("\u00a0", " ").rstrip(".?!"))
+for L in lessons:
+    dat(L["canh"], "Tranh bìa " + L["t"])
+    for k in ("goals", "recap"): [dat(*x) for x in zip(L.get(k + "H", []), L[k])]
+    for s in L["s"]:
+        for b in s.get("b", []):
+            if b["k"] in ("cards", "flow", "vs"): [dat(x[2], x[0]) for x in b["v"]]
+        if "tf" in s: [dat(x[2], x[0]) for x in s["tf"]["v"] if len(x) > 2]
+        if "quiz" in s: [dat(*x) for x in zip(s["quiz"].get("oh", []), s["quiz"]["o"])]
+for L in lessons:
+    for s in L["s"]: dat(s.get("pic"), s["quiz"]["q"] if "quiz" in s else s.get("t", ""))
 rnd = random.Random(10)
 nq = 0
 for L in lessons:
@@ -117,7 +131,7 @@ def ti(f):  # rộng chia cao của một tệp webp có nền trong
     b = f.read_bytes()
     if b[12:16] == b"VP8L": n = int.from_bytes(b[21:25], "little"); return round(((n & 16383) + 1) / ((n >> 14 & 16383) + 1), 3)  # nén không mất nét
     assert b[12:16] == b"VP8X", f; return round((int.from_bytes(b[24:27], "little") + 1) / (int.from_bytes(b[27:30], "little") + 1), 3)
-data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "ve": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("ve-")}, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
+data = "window.DATA=" + json.dumps({"topics": TOPICS, "nv": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("nv-")}, "ve": {k[3:]: ti(f) for k, f in ANH.items() if k.startswith("ve-")}, "ten": TEN, "lessons": lessons}, ensure_ascii=False).replace("}, {", "},\n{").replace("</", "<\\/") + ";\n"
 (site / "data.js").write_text(data, "utf8")
 h = (site / "index.html").read_text("utf8")
 for css in ["style.css", "app.css"]:

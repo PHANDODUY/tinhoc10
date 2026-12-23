@@ -1,15 +1,16 @@
-// node nguon/ve/ve.js [tên hình…]: vẽ các tranh trong nguon/ve/bai-*.js thành hinh/ve-*.webp, không ghi tên thì vẽ hết.
+// node nguon/ve/ve.js [tên hình…]: vẽ các tranh trong nguon/ve/ thành hinh/ve-*.webp, không ghi tên thì vẽ hết.
 // Cài một lần, ở ngoài kho mã: npm i react@18 react-dom@18 @opeepsfun/open-peeps playwright, rồi đặt NODE_PATH tới node_modules đó.
 const fs = require("fs"), path = require("path"), { chromium } = require("playwright"), { tranh } = require("./thu-vien.js");
 const RA = path.join(__dirname, "../../hinh"), chon = process.argv.slice(2);
-const T = Object.assign({}, ...fs.readdirSync(__dirname).filter(f => /^bai-.*\.js$/.test(f)).map(f => require("./" + f)));
+const T = require("./tat-ca.js");
 (async () => {
-  const b = await chromium.launch(), pg = await b.newPage({ viewport: { width: 1600, height: 1300 } });
-  await pg.setContent(`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700&display=swap"><style>body{margin:0;background:transparent}svg{display:block}</style><b style="font:700 20px 'Be Vietnam Pro'">Đọc mã ₫ ấ</b><div id="a"></div>`);
-  if (!await pg.evaluate(async () => { await document.fonts.load("700 20px 'Be Vietnam Pro'", "Đọc mã ₫ ấ"); await document.fonts.ready; return [...document.fonts].some(f => f.status === "loaded"); })) throw Error("Chưa tải được phông Be Vietnam Pro");
-  let n = 0;
-  for (const [ten, [w, h, trong]] of Object.entries(T)) {
-    if (chon.length && !chon.includes(ten)) continue;
+  const b = await chromium.launch(), viec = Object.entries(T).filter(([ten]) => !chon.length || chon.some(c => c === ten || c.endsWith("-") && ten.startsWith(c))); let n = 0; // "7-" là mọi tranh của Bài 7
+  await Promise.all([1, 2, 3, 4].map(async () => { // bốn trang vẽ cùng lúc
+  const pg = await b.newPage({ viewport: { width: 1600, height: 1300 } });
+  await pg.setContent(`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700&family=JetBrains+Mono:wght@700&display=swap"><style>body{margin:0;background:transparent}svg{display:block}</style><b style="font:700 20px 'Be Vietnam Pro'">Đọc mã ₫ ấ</b><b style="font:700 20px 'JetBrains Mono'">print("Xin chào")</b><div id="a"></div>`);
+  if (!await pg.evaluate(async () => { await Promise.all(["Be Vietnam Pro", "JetBrains Mono"].map(f => document.fonts.load(`700 20px '${f}'`, "Đọc mã ₫ ấ"))); await document.fonts.ready; return [...document.fonts].some(f => f.status === "loaded"); })) throw Error("Chưa tải được phông Be Vietnam Pro");
+  for (let x; x = viec.shift();) {
+    const [ten, [w, h, trong]] = x;
     await pg.evaluate(([s, r]) => { const a = document.querySelector("#a"); a.innerHTML = s; a.style.width = r + "px"; }, [tranh(w, h, trong), w * (w > 400 ? 2 : 2.5)]);
     /* chất lượng 1 là nén không mất nét: màu phẳng không bị nhiễu, tệp PowerPoint nhẹ */ const png = (await (await pg.$("#a > svg")).screenshot({ omitBackground: true })).toString("base64");
     const u = await pg.evaluate(async x => { const i = new Image; i.src = "data:image/png;base64," + x; await i.decode(); const c = document.createElement("canvas"); c.width = i.width; c.height = i.height; const x2 = c.getContext("2d"); x2.drawImage(i, 0, 0);
@@ -19,5 +20,6 @@ const T = Object.assign({}, ...fs.readdirSync(__dirname).filter(f => /^bai-.*\.j
       x2.putImageData(d, 0, 0); return c.toDataURL("image/webp", 1); }, png);
     fs.writeFileSync(path.join(RA, `ve-${ten}.webp`), Buffer.from(u.split(",")[1], "base64")); n++;
   }
+  }));
   await b.close(); console.log(n, "hình");
 })();
